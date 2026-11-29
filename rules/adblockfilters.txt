@@ -3,9 +3,9 @@
 ! Description: 适用于 AdGuard 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。
 ! Homepage: https://github.com/217heidai/adblockfilters
 ! Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockfilters.txt
-! Version: 20261129004413-73dfb43
-! Last modified: 2026/11/29 00:44:13
-! Blocked Filters: 102572
+! Version: 20261129144307-1c812d4
+! Last modified: 2026/11/29 14:43:07
+! Blocked Filters: 102581
 !
 ###AC_ad
 ###AD_160
@@ -15044,7 +15044,6 @@
 ##div[id^="img_"][x-frame-width="336"][x-frame-height="336"]
 ##div[id^="lazyad-"]
 ##div[id^="mrec-leaderboard-"]
-##div[id^="optidigital-adslot"]
 ##div[id^="photo-header-title-content-text-dall"]
 ##div[id^="rc-widget-"]
 ##div[id^="st"][style^="z-index: 999999999;"]
@@ -15950,6 +15949,7 @@ $~third-party,xmlhttprequest,script,redirect-rule=nooptext,domain=zertalious.xyz
 .gif$third-party,domain=zxc.dongludi.top|m.7ktw.com|922tp.com|cl.wpio.xyz|yasem5.com|1024pa.com|avbebe.com|cb.wpio.xyz
 .gif?Log=
 .gif?mpe=*&mpn=
+.gif?puid=
 .gif?stat=open
 .gif^$domain=xn--y3cta3b5d6a.net
 .gif^$image,domain=dooporn24.com
@@ -26676,6 +26676,7 @@ $~third-party,xmlhttprequest,script,redirect-rule=nooptext,domain=zertalious.xyz
 @@||cdn.engagement.coremedia.cloud^$domain=flytap.com
 @@||cdn.engine.addroplet.com/Scripts/infinity.js.aspx^$domain=mirrored.to
 @@||cdn.evgnet.com/beacon/homedepotofcainc/engage/scripts/evergage.min.js$script,domain=homedepot.ca
+@@||cdn.evgnet.com/beacon/pvrltd/pvr_prod/scripts/evergage.min.js$script,domain=inoxmovies.com
 @@||cdn.evolutionadv.it/money.it/*.mp4$domain=money.it
 @@||cdn.ex.co/player/$domain=reviewjournal.com
 @@||cdn.ex.co/player/*.js$domain=pagesix.com
@@ -27073,6 +27074,7 @@ $~third-party,xmlhttprequest,script,redirect-rule=nooptext,domain=zertalious.xyz
 @@||cloudimg.io/*/analytics.$script,domain=michelinman.com
 @@||cloudinary.com/perimeterx/$image,domain=perimeterx.com
 @@||cloudorchestranova.com/embed/$subdocument,stealth=referrer
+@@||cloudssh.us^$generichide
 @@||cloudvideo.tv/embed-$domain=139.99.120.222
 @@||cloudvideo.tv/embed-$stealth=referrer
 @@||club.tgfcer.com^$generichide
@@ -30019,6 +30021,7 @@ $~third-party,xmlhttprequest,script,redirect-rule=nooptext,domain=zertalious.xyz
 @@||kinogo.*/*.flv$stealth=ip
 @@||kion.ru/api/$stealth=ip
 @@||kissjav.$generichide
+@@||kissmanga.in^$generichide
 @@||kit.fontawesome.com$stealth=referrer,domain=androidacy.com
 @@||kitsune-subs.anime-odcinki.pl/wp-content/themes/fanstrap/lib/js/advertisement.js
 @@||kiwihousesitters.co.nz/members$urlblock
@@ -30802,6 +30805,7 @@ $~third-party,xmlhttprequest,script,redirect-rule=nooptext,domain=zertalious.xyz
 @@||mssl.fwmrm.net/libs/adm/*/AdManager.js$domain=cbs.com
 @@||mssl.fwmrm.net/libs/adm/*/AdManager.js$domain=mtvema.com|mtv.co.uk|mtv.de|mtv.it
 @@||mssl.fwmrm.net/libs/adm/*/AdManager.js$domain=southpark.*|southparkstudios.*
+@@||mssl.fwmrm.net/libs/adm/*/AdManager.js$script,domain=ruutu.fi
 @@||mssl.fwmrm.net/libs/adm/*/LinkTag2.js$domain=play.tv3.lt
 @@||mssl.fwmrm.net/libs/adm/*/LinkTag2.js$domain=tv3play.skaties.lv
 @@||mssl.fwmrm.net/p/abc_live/AdManager.js$domain=abc.go.com
@@ -69236,11 +69240,13 @@ porn4f.org#%#//scriptlet('prevent-fetch', 'adsbygoogle')
 porn4fans.com###spot_player
 porn4fans.com###spot_player_start
 porn4fans.com###swiper1
+porn4fans.com##.ID_live_cam_inner
 porn4fans.com##.desc-animated-banner3-wrap
 porn4fans.com##.models-wrap
 porn4fans.com##.second_avd_index_wrap
 porn4fans.com##.spot-wrap
 porn4fans.com##.top-links-wrap
+porn4fans.com##.top-related-av
 porn4fans.com##footer > div.section:has(>div.container > script[src*="slimespell.com"])
 porn4fans.com#$##spot_player { position: absolute !important; left: -3000px !important; }
 porn4fans.com,bussyhunter.com#%#//scriptlet('trusted-replace-node-text', 'script', 'protect_block', '/protect_block.*?\,/', '')
@@ -78718,6 +78724,7 @@ tie.163.com,uump4.com,uump4.net###top-banner
 tieba.baidu.com##.activity_head
 tieba.baidu.com##.tbui_slideshow_slide
 tieba.baidu.com##.top_toutu_admarks
+tieba.baidu.com##.wake-app-btn
 tieba.baidu.com##.ylh-ad-container
 tieba.baidu.com##.ylh-ad-wrap
 tieba.baidu.com##DIV[id^='aside-ad']
@@ -87116,6 +87123,7 @@ zzzyk.com###Tinfo
 ||ahrefs.com^$third-party
 ||ahuys.net/Runtime/js/
 ||ahuys.net/sys
+||ai-watch.live/__l5e/trackevents
 ||ai-widget.s3.amazonaws.com/fl-ai-widget-sportsguild.js
 ||aibing.cc/vip/img/gou.gif
 ||aichuangfu.cn/jquery/
@@ -92244,6 +92252,7 @@ zzzyk.com###Tinfo
 ||godamanga.online/ad/
 ||gofundme.com/track
 ||gog.cn/sys/online_calc.js
+||gogoanime.is/anclytic-ajax
 ||gogoanime.me/zenny/
 ||gold678.com/news/js/layer/layer.js
 ||goldenbbw.com/*_fe.js
