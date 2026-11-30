@@ -3,9 +3,9 @@
 ! Description: 适用于 InviZible Pro、personalDNSfilter 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 ! Homepage: https://github.com/217heidai/adblockfilters
 ! Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdomainlite.txt
-! Version: 20261129144307-1c812d4
-! Last modified: 2026/11/29 14:43:07
-! Blocked domains: 5889
+! Version: 20261130005039-2936f02
+! Last modified: 2026/11/30 00:50:39
+! Blocked domains: 5902
 !
 kwflvcdn.000dn.com
 img.0279.net
@@ -38,6 +38,7 @@ matomo4397.123245.com
 123cha.com
 bdad.123pan.cn
 ent1.12584.cn
+126.cn
 analytics.126.com
 ir.mail.126.com
 admusicpic.music.126.net
@@ -417,6 +418,7 @@ adfuture.cn
 xadsmartget.adgain.cn
 adhdsb.cn
 sdk.adhuanxiao.com
+adidas-gazelle.fr
 sa.adidas.cn
 adinall.com
 adintl.cn
@@ -500,6 +502,7 @@ smetrics.airasia.com
 t.airasia.com
 bws.airwallex.com
 domain.aishengji.com
+aisnj.cn
 log.aispeech.com
 aivaylaco.com
 lcd.aivote.com
@@ -1027,7 +1030,6 @@ bvmlt.top
 ad.bwton.com
 adimage.bwton.com
 dlogs.bwton.com
-bxsnews.com
 byscy.cn
 dm.bytedance.com
 mssdk.bytedance.com
@@ -1248,6 +1250,7 @@ cobitoy.com
 1.codesdq.com
 reportwest-midas.codmwest.com
 coffeeplantco.shop
+coletelor-fancorier.my
 guif.coloros.com
 guif-eu.coloros.com
 icota-eu.coloros.com
@@ -1494,6 +1497,7 @@ dhcjty.com
 d1.dhgate.com
 sentry.dhgate.com
 sgtm.dhgate.com
+dhl-pl.xyz
 dialogue32.com
 diannaodian.com
 catfront.dianping.com
@@ -1532,6 +1536,7 @@ collect.moomoobull.com.eo.dnse2.com
 track.lenovo.com.cn.eo.dnse2.com
 tracking.ksztone.com.eo.dnse2.com
 ad-static.nxtsun.com.eo.dnse3.com
+posthog.casinoplus.top.eo.dnse3.com
 akamai-apigateway-gio-analytics.tesla.cn.eo.dnse4.com
 akamai-apigateway-sentry.tesla.cn.eo.dnse4.com
 app-posthog.bi-sage.site.eo.dnse5.com
@@ -1678,7 +1683,6 @@ edgeone.app
 addmeononoutllokpositionlist-dpu6dy3fqowd.edgeone.dev
 b12051923-16f0-45ca-b4e8-40012086af5b.edgeone.dev
 b71483581-b6dc-4c59-8712-306f54e8e375.edgeone.dev
-balanced-red-emhnkdfj-dp7g2kvqxx8n.edgeone.dev
 bth-inmotion-relay-dp0gttidu72m.edgeone.dev
 build-flex-ttg-dpgzqjmv7a1i.edgeone.dev
 buildnowandeployprogram-dpkxx50ris3x.edgeone.dev
@@ -1695,7 +1699,6 @@ moudhgsr-dp4lyapywtjw.edgeone.dev
 mxoot-dp3j3hh9ymkp.edgeone.dev
 outlookdformocummentorder-dpd1m72zp826.edgeone.dev
 portalportalportalportalportal.edgeone.dev
-profitable-pink-0y9btnew-dpk6vqe6eheo.edgeone.dev
 rdghjhktgn-dprbztzfr2ic.edgeone.dev
 register-demand-framework-shareholding-capital-dpuvktbvtbq4.edgeone.dev
 suldan-dpgdx8ln8j5x.edgeone.dev
@@ -2093,6 +2096,7 @@ ggw.gusuwang.com
 guzsjdl.cn
 gw7jpuouik.com
 res.gwifi.com.cn
+gwmrb.cn
 gwrpceo.cn
 gxdowell.cn
 gxgbvmg.cn
@@ -2270,6 +2274,7 @@ tracking-data.platform.hihonorcloud.com
 hiido.com
 analytics.shop.hisense.com
 ad-cmp.hismarttv.com
+ad-download.hismarttv.com
 api-4know-em.hismarttv.com
 api-cloudfalcon.hismarttv.com
 api-dynhost.hismarttv.com
@@ -2299,6 +2304,7 @@ auth-phone-ap.hismarttv.com
 auth-sa.hismarttv.com
 boost-cmp.hismarttv.com
 cdn-plugin-sync-upgrade-juui.hismarttv.com
+imp-cmp.hismarttv.com
 loading-cmp.hismarttv.com
 msg-cmp.hismarttv.com
 msg-em.hismarttv.com
@@ -2328,7 +2334,6 @@ metrics.hollisterco.cn
 smetrics.hollisterco.cn
 log.homestyler.com
 w88.hongkongdisneyland.com.cn
-usa01-client-report.honkaiimpact3.com
 ads.honor.com
 ads-adnet-drcn.cloud.honor.com
 hopemobi.net
@@ -2532,6 +2537,7 @@ inmobi.cn
 inmobicdn.cn
 inmobicdn.net
 inping.com
+libjs.inquirerjs.com
 api-data-collection.insta360.cn
 sentry-sg.insta360.com
 institution2.com
@@ -2656,6 +2662,7 @@ jddaw.com
 jdnlynb.cn
 jellamarket.shop
 jesgoo.com
+promotion-quicker.jftechsoft.com
 error-code.jftechws.com
 eventlog-aws.jftechws.com
 jh-lyfz.vercel.app
@@ -2874,6 +2881,7 @@ kuk8.com
 h1.kukuw.com
 ad-log-upload.mihoyo.com.w.kunluncan.com
 adimage.bwton.com.w.kunluncan.com
+common-sentry-api.mihoyo.com.w.kunluncan.com
 dm-hl.toutiao.com.w.kunluncan.com
 p3-ad-sign.byteimg.com.w.kunluncan.com
 tracking-tpadx.kajicam.com.w.kunluncan.com
@@ -3607,6 +3615,7 @@ bd1.pipaw.com
 pitbullsportsq.shop
 stat2.pixpin.cn
 pl53l7tyw.com
+placidocn.com
 load.tbyvvwvv.plasmatreatment.cn
 play-analytics.com
 bdx.playnext.cn
@@ -3653,6 +3662,7 @@ ptmabek.cn
 ptzpaxq7bu.com
 sentry-cn.cs.pudutech.com
 pufhzpt.cn
+puma-france.fr
 pig.pupuapi.com
 pure-baby.shop
 purpose36.com
@@ -3981,6 +3991,7 @@ bc.qunar.com
 log.flight.qunar.com
 qreport.qunar.com
 userimg.qunar.com
+a.qunzou.com
 log.quwentxw.com
 vn-ebay.quxlpuj.cn
 api.qvpublish.com
@@ -4042,6 +4053,7 @@ a8cv.jp.redodopower.com
 images.response.reedexpo.com.cn
 news.reedexpo.com.cn
 solutions.refinitiv.cn
+www2.info.renesas.cn
 ebp.renren.com
 jebe.renren.com
 renwoxingcap.cn
@@ -4862,6 +4874,7 @@ ns2.vicp.net
 hw-p2p-pull.video-voip.com
 tx-p2p-pull.video-voip.com
 ws-p2p-pull.video-voip.com
+videojj.com
 vigyn4gpx.com
 n-st.vip.com
 in.vipliangmei.com
@@ -5158,7 +5171,6 @@ sentry.waterdropfilter.com
 xjkugh.waterdropfilter.com
 ggw.watertu.com
 bd.watu.cn
-wbesryx.cn
 manage.wdfans.cn
 wdp5rczwlp.com
 ctc.weather.com.cn
@@ -5194,6 +5206,7 @@ badjs.weixinbridge.com
 ads.welltalky.cn
 code.wenbanzhu.com
 ad.weplayer.cc
+bugly.weplayer.cc
 crosspromotion.weplayer.cc
 count.west263.com
 crashsight.wetest.net
@@ -5215,6 +5228,7 @@ log.wiodo.tech
 wiyun.com
 wj8i1rlp2b.com
 static.wjxcdn.com
+h1.wk2.com
 wkanx.com
 lm1.wkpcw.cn
 p.wktfkj.com
@@ -5266,7 +5280,6 @@ analytics.95516.com.wscdns.com
 wsds.cn
 mlog.wangsu.com.wswebcdn.com
 cdn-ad.wtzw.com
-cdn-new-ad.wtzw.com
 wukongtongji.com
 wumii.cn
 wumii.com
@@ -5471,6 +5484,7 @@ xmywlyh.cn
 xn--2qu92fhtxsxexqab.xn--fiqs8s
 xn--2qux23cwrdmnaz3gj3w.xn--fiqs8s
 xn--2ss830adjbqy7h.xn--fiqs8s
+xn--m7r781dz66a.cn
 xn--wxtr9fwyxk9c.xn--fiqs8s
 xn--wxtr9fwyxk9co4hbua.xn--fiqs8s
 xn--zw0autp42d.cn
@@ -5597,7 +5611,6 @@ ymmobi.com
 yncjsc.cn
 ad123.ynet.com
 analytics.ynu.edu.cn
-m.yocvn.com
 yodo1.com
 ocd.yodo1api.com
 olc.yodo1api.com
