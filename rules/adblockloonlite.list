@@ -7,8 +7,8 @@
 #!system=iOS, iPadOS
 #!system_version=
 #!loon_version=
-#!date=2026/11/30 00:50:39
-#!support=5902
+#!date=2026/11/30 15:24:47
+#!support=5822
 #!proxy-select=REJECT
 #
 DOMAIN-SUFFIX,kwflvcdn.000dn.com
@@ -574,8 +574,6 @@ DOMAIN-SUFFIX,moduleanalysis.aliexpress.com
 DOMAIN-SUFFIX,pcookie.aliexpress.com
 DOMAIN-SUFFIX,aemetrics.aliexpress.ru
 DOMAIN-SUFFIX,cddp-track.aligames.com
-DOMAIN-SUFFIX,ali-ad.a.yximgs.com.w.alikunlun.com
-DOMAIN-SUFFIX,mparticle.uc.cn.w.alikunlun.com
 DOMAIN-SUFFIX,optimus-ads.amap.com.w.alikunlun.com
 DOMAIN-SUFFIX,acookie.alimama.com
 DOMAIN-SUFFIX,alipansou.com
@@ -623,7 +621,6 @@ DOMAIN-SUFFIX,video231.oss-cn-beijing.aliyuncs.com
 DOMAIN-SUFFIX,www5.oss-cn-hangzhou.aliyuncs.com
 DOMAIN-SUFFIX,wzjs1.oss-accelerate.aliyuncs.com
 DOMAIN-SUFFIX,xpjcg.oss-accelerate.aliyuncs.com
-DOMAIN-SUFFIX,sentry-web.mexdin.mx.3anulwrbcydc.e.aliyunwaf1.com
 DOMAIN-SUFFIX,sentry.heytea-co.com.e.aliyunwaf5.com
 DOMAIN-SUFFIX,conn-service-gl-01.allawntech.com
 DOMAIN-SUFFIX,allcars.cn
@@ -899,7 +896,6 @@ DOMAIN-SUFFIX,wkctj.baidu.com
 DOMAIN-SUFFIX,wm.baidu.com
 DOMAIN-SUFFIX,yingxiao.baidu.com
 DOMAIN-SUFFIX,znsv.baidu.com
-DOMAIN-SUFFIX,tracker.gitee.com-a8151cc7151.baiduads.com
 DOMAIN-SUFFIX,httpdns.baidubce.com
 DOMAIN-SUFFIX,baidustatic.com
 DOMAIN-SUFFIX,baifendian.com
@@ -956,9 +952,6 @@ DOMAIN-SUFFIX,s.bdstatic.com
 DOMAIN-SUFFIX,sofire.bdstatic.com
 DOMAIN-SUFFIX,su.bdstatic.com
 DOMAIN-SUFFIX,zz.bdstatic.com
-DOMAIN-SUFFIX,ads-i3.xhscdn.com.a.bdydns.com
-DOMAIN-SUFFIX,l16-prod-all-sentry-trickcal-sgp.bilibiligame.net.g0.bdydns.com
-DOMAIN-SUFFIX,p5-ad.adukwai.com.a.bdydns.com
 DOMAIN-SUFFIX,ad1.beareyes.com.cn
 DOMAIN-SUFFIX,smetrics.beatsbydre.com
 DOMAIN-SUFFIX,smetrics.beatsbydre.com.cn
@@ -1022,7 +1015,6 @@ DOMAIN-SUFFIX,vstat.borderlessbd.com
 DOMAIN-SUFFIX,noyvyv.bosonshop.com
 DOMAIN-SUFFIX,bowo666.com
 DOMAIN-SUFFIX,bsccdn.net
-DOMAIN-SUFFIX,track.tom.com.bsclink.cn
 DOMAIN-SUFFIX,p9-ad-sign.byteimg.com.bsgslb.com
 DOMAIN-SUFFIX,s.btime.com
 DOMAIN-SUFFIX,btyou.com
@@ -1040,9 +1032,7 @@ DOMAIN-SUFFIX,mssdk.bytedance.com
 DOMAIN-SUFFIX,mssdk-bu.bytedance.com
 DOMAIN-SUFFIX,tnc3-aliec2.bytedance.com
 DOMAIN-SUFFIX,tnc3-bjlgy.bytedance.com
-DOMAIN-SUFFIX,ad.zijieapi.com.bytedns1.com
 DOMAIN-SUFFIX,analytics.oceanengine.com.bytedns1.com
-DOMAIN-SUFFIX,analytics.snssdk.com.bytedns1.com
 DOMAIN-SUFFIX,api-access.pangolin-sdk-toutiao-b.com.bytedns1.com
 DOMAIN-SUFFIX,api-access.pangolin-sdk-toutiao.com.bytedns1.com
 DOMAIN-SUFFIX,api-access.pangolin-sdk-toutiao1.com.bytedns1.com
@@ -1098,13 +1088,8 @@ DOMAIN-SUFFIX,ads5-normal-lf.zijieapi.com.c.dsa.cdnbuild.net
 DOMAIN-SUFFIX,ads5-normal-lq.zijieapi.com.c.dsa.cdnbuild.net
 DOMAIN-SUFFIX,ads5-normal.zijieapi.com.c.dsa.cdnbuild.net
 DOMAIN-SUFFIX,tracker.cdnbye.com
-DOMAIN-SUFFIX,tracker.marinsoftware.com.usgscac.cdnetworks.net
-DOMAIN-SUFFIX,ad.zijieapi.com.w.cdngslb.com
-DOMAIN-SUFFIX,ads-i10.xhscdn.com.w.cdngslb.com
 DOMAIN-SUFFIX,ads-i2.xhscdn.com.w.cdngslb.com
 DOMAIN-SUFFIX,ads-img-al.xhscdn.com.w.cdngslb.com
-DOMAIN-SUFFIX,ads-splash-i2.xhscdn.com.w.cdngslb.com
-DOMAIN-SUFFIX,ads-splash-v2.xhscdn.com.w.cdngslb.com
 DOMAIN-SUFFIX,ads-video-al.xhscdn.com.w.cdngslb.com
 DOMAIN-SUFFIX,ads3-normal-hl.zijieapi.com.w.cdngslb.com
 DOMAIN-SUFFIX,ads3-normal-lf.zijieapi.com.w.cdngslb.com
@@ -1116,26 +1101,14 @@ DOMAIN-SUFFIX,api-access.pangolin-sdk-toutiao.com.w.cdngslb.com
 DOMAIN-SUFFIX,api-access.pangolin-sdk-toutiao1.com.w.cdngslb.com
 DOMAIN-SUFFIX,app-posthog.bi-sage.site.w.cdngslb.com
 DOMAIN-SUFFIX,event-tracking-project.log-global.aliyuncs.com.w.cdngslb.com
-DOMAIN-SUFFIX,haokan-tracking-log.log-global.aliyuncs.com.w.cdngslb.com
 DOMAIN-SUFFIX,log-api.pangolin-sdk-toutiao.com.w.cdngslb.com
 DOMAIN-SUFFIX,matomo.meldingcloud.com.w.cdngslb.com
 DOMAIN-SUFFIX,quan-event-tracking.log-global.aliyuncs.com.w.cdngslb.com
 DOMAIN-SUFFIX,sentry-io.djiops.com.w.cdngslb.com
-DOMAIN-SUFFIX,sentry.amflowbikes.com.w.cdngslb.com
-DOMAIN-SUFFIX,sentry.chametw.com.w.cdngslb.com
-DOMAIN-SUFFIX,track.hujiang.com.w.cdngslb.com
 DOMAIN-SUFFIX,v2-feed-ad.ap4r.com.w.cdngslb.com
-DOMAIN-SUFFIX,analytics.shop.hisense.com.cdngtm.com
 DOMAIN-SUFFIX,sgtm.dhgate.com.cdngtm.com
-DOMAIN-SUFFIX,ad.zijieapi.com.51296c5e.c.cdnhwc2.com
 DOMAIN-SUFFIX,httpdns.c.cdnhwc2.com
 DOMAIN-SUFFIX,httpdns1.cc.cdnhwc5.com
-DOMAIN-SUFFIX,adsimg.kompas.com.0d0007d9.cdnhwc8.cn
-DOMAIN-SUFFIX,p4-ad.adkwai.com.3dce113f.cdnhwchcg02.com
-DOMAIN-SUFFIX,p4-ad.adukwai.com.3dce113f.cdnhwchcg02.com
-DOMAIN-SUFFIX,p66-ad.adkwai.com.3dce113f.cdnhwchcg02.com
-DOMAIN-SUFFIX,v4-ad.adukwai.com.3dce113f.cdnhwcoem01.com
-DOMAIN-SUFFIX,ads-i4.xhscdn.com.057f7a7d.cdnhwcxcy07.com
 DOMAIN-SUFFIX,ad.cdnjm.cn
 DOMAIN-SUFFIX,syh-imp.cdnjtzy.com
 DOMAIN-SUFFIX,cdnmaster.cn
@@ -1178,7 +1151,6 @@ DOMAIN-SUFFIX,union.china.com.cn
 DOMAIN-SUFFIX,feedbackstorage.blob.core.chinacloudapi.cn
 DOMAIN-SUFFIX,pcmactivity.chinacloudsites.cn
 DOMAIN-SUFFIX,analytics.webproxy.idc.chinamobile.com
-DOMAIN-SUFFIX,v96-reading-ad.qznovelvod.com.cdn.chinamobile.com
 DOMAIN-SUFFIX,sdkoptedge.chinanetcenter.com
 DOMAIN-SUFFIX,a2put.chinaz.com
 DOMAIN-SUFFIX,stats.chinaz.com
@@ -1236,7 +1208,6 @@ DOMAIN-SUFFIX,senlog.cmpassport.com
 DOMAIN-SUFFIX,cmpxaup.cn
 DOMAIN-SUFFIX,ggc.cmvideo.cn
 DOMAIN-SUFFIX,ggx.cmvideo.cn
-DOMAIN-SUFFIX,telemetry.canva.cn.cdn.cloudflarecn.net
 DOMAIN-SUFFIX,ad-api.cnblogs.com
 DOMAIN-SUFFIX,analytics.cnblogs.com
 DOMAIN-SUFFIX,adm.cloud.cnfol.com
@@ -1530,42 +1501,23 @@ DOMAIN-SUFFIX,sp.dnqc.com
 DOMAIN-SUFFIX,crash.rnote.com.eo.dnse0.com
 DOMAIN-SUFFIX,vhs.wwstat.com.eo.dnse0.com
 DOMAIN-SUFFIX,zhihu-web-analytics.zhihu.com.eo.dnse0.com
-DOMAIN-SUFFIX,metrics-meituan-android.dreport.meituan.net.eo.dnse1.com
 DOMAIN-SUFFIX,metrics-picture.dreport.meituan.net.eo.dnse1.com
-DOMAIN-SUFFIX,analytics.amarea.cn.eo.dnse2.com
 DOMAIN-SUFFIX,collect-ca.moomoobull.com.eo.dnse2.com
 DOMAIN-SUFFIX,collect-my.moomoobull.com.eo.dnse2.com
 DOMAIN-SUFFIX,collect-sg.moomoobull.com.eo.dnse2.com
 DOMAIN-SUFFIX,collect.moomoobull.com.eo.dnse2.com
-DOMAIN-SUFFIX,track.lenovo.com.cn.eo.dnse2.com
 DOMAIN-SUFFIX,tracking.ksztone.com.eo.dnse2.com
-DOMAIN-SUFFIX,ad-static.nxtsun.com.eo.dnse3.com
 DOMAIN-SUFFIX,posthog.casinoplus.top.eo.dnse3.com
 DOMAIN-SUFFIX,akamai-apigateway-gio-analytics.tesla.cn.eo.dnse4.com
-DOMAIN-SUFFIX,akamai-apigateway-sentry.tesla.cn.eo.dnse4.com
 DOMAIN-SUFFIX,app-posthog.bi-sage.site.eo.dnse5.com
-DOMAIN-SUFFIX,telemetry.farfetch.net.cn.eo.dnse5.com
 DOMAIN-SUFFIX,7zip.top.pages.dnsoe4.com
 DOMAIN-SUFFIX,freeotp.cn.pages.dnsoe4.com
 DOMAIN-SUFFIX,nanazip.cn.pages.dnsoe4.com
 DOMAIN-SUFFIX,www.autohotkey.top.pages.dnsoe4.com
 DOMAIN-SUFFIX,autohotkey.top.pages.dnsoe5.com
 DOMAIN-SUFFIX,www.freeotp.cn.pages.dnsoe6.com
-DOMAIN-SUFFIX,ads-i1.xhscdn.com.cdn.dnsv1.com
-DOMAIN-SUFFIX,ads-splash-i1.xhscdn.com.cdn.dnsv1.com
-DOMAIN-SUFFIX,ads-splash-v1.xhscdn.com.cdn.dnsv1.com
-DOMAIN-SUFFIX,ads-vp5-xhscdn.tliveapp.com.cdn.dnsv1.com
-DOMAIN-SUFFIX,ads.games.laohu.com.cdn.dnsv1.com
-DOMAIN-SUFFIX,beacon-ad.ztgame.com.cdn.dnsv1.com
 DOMAIN-SUFFIX,beacon.cdn.qq.com.cdn.dnsv1.com
-DOMAIN-SUFFIX,beacon.ztgame.com.cdn.dnsv1.com
-DOMAIN-SUFFIX,tx-ad.a.yximgs.com.cdn.dnsv1.com
 DOMAIN-SUFFIX,v1-feed-ad.ap4r.com.cdn.dnsv1.com
-DOMAIN-SUFFIX,v11-reading-ad.qznovelvod.com.cdn.dnsv1.com
-DOMAIN-SUFFIX,analytics.aty.sohu.com.dsa.dnsv1.com.cn
-DOMAIN-SUFFIX,analytics.meituan.net.cdn.dnsv1.com.cn
-DOMAIN-SUFFIX,p1-ad.adukwai.com.cdn.dnsv1.com.cn
-DOMAIN-SUFFIX,track.sohu.com.dsa.dnsv1.com.cn
 DOMAIN-SUFFIX,dnyzbp.cn
 DOMAIN-SUFFIX,do-global.com
 DOMAIN-SUFFIX,stat.doc88.com
@@ -1952,7 +1904,6 @@ DOMAIN-SUFFIX,biz.gexing.com
 DOMAIN-SUFFIX,ggmm777.com
 DOMAIN-SUFFIX,ghsnhjk.cn
 DOMAIN-SUFFIX,gi.cn
-DOMAIN-SUFFIX,beacon-ad.ztgame.com.giantcdn.com
 DOMAIN-SUFFIX,ad.partner.gifshow.com
 DOMAIN-SUFFIX,gdfp.gifshow.com
 DOMAIN-SUFFIX,log-sdk.gifshow.com
@@ -2390,7 +2341,6 @@ DOMAIN-SUFFIX,download.changhong.upgrade2.huan.tv
 DOMAIN-SUFFIX,downloadxml.changhong.upgrade2.huan.tv
 DOMAIN-SUFFIX,livemonitor.huan.tv
 DOMAIN-SUFFIX,log.appstore3.huan.tv
-DOMAIN-SUFFIX,monitor-ads.huan.tv
 DOMAIN-SUFFIX,monitor-ads-test.huan.tv
 DOMAIN-SUFFIX,service.changhong.upgrade2.huan.tv
 DOMAIN-SUFFIX,hy.huangye88.com.cn
@@ -2406,7 +2356,6 @@ DOMAIN-SUFFIX,ads.cloud.huawei.com
 DOMAIN-SUFFIX,hwa.his.huawei.com
 DOMAIN-SUFFIX,sg.nebula-collector.huawei.com
 DOMAIN-SUFFIX,httpdns.huaweicloud.com
-DOMAIN-SUFFIX,repo.huaweicloud.com
 DOMAIN-SUFFIX,uba.huaweicloud.com
 DOMAIN-SUFFIX,inner-hw.huazirc.com
 DOMAIN-SUFFIX,hubcloud.com.cn
@@ -2530,9 +2479,7 @@ DOMAIN-SUFFIX,inad.com
 DOMAIN-SUFFIX,analytics.infility.cn
 DOMAIN-SUFFIX,link.infineon.cn
 DOMAIN-SUFFIX,wol-user-analytics.infoplaza.workers.dev
-DOMAIN-SUFFIX,data-track-global.yingxiong.com.a1.initaa.com
 DOMAIN-SUFFIX,umami.ikxin.com.a1.initdd.com
-DOMAIN-SUFFIX,analytics.apps.seabroadnet.com.a1.initgg.com
 DOMAIN-SUFFIX,trk-esa-ob-sgp-gs-trickcal.bilibiligame.net.a1.initxa.com
 DOMAIN-SUFFIX,apidns.kwd.inkuai.com
 DOMAIN-SUFFIX,httpdns.kwd.inkuai.com
@@ -2793,8 +2740,6 @@ DOMAIN-SUFFIX,kouclo.com
 DOMAIN-SUFFIX,a.koudai.com
 DOMAIN-SUFFIX,b.kouke5.com
 DOMAIN-SUFFIX,kqg8jh8rk.com
-DOMAIN-SUFFIX,p3-ad.adukwai.com.download.ks-cdn.com
-DOMAIN-SUFFIX,v6-reading-ad.qznovelvod.com-1.download.ks-cdn.com
 DOMAIN-SUFFIX,slb-p2p.vcloud.ks-live.com
 DOMAIN-SUFFIX,log-sdk.ksapisrv.com
 DOMAIN-SUFFIX,multi-az-ulog.ksapisrv.com
@@ -2810,7 +2755,6 @@ DOMAIN-SUFFIX,wlog.ksapisrv.com
 DOMAIN-SUFFIX,andmlb.kshwtj.com
 DOMAIN-SUFFIX,w1.kskwai.com
 DOMAIN-SUFFIX,beha.ksmobile.com
-DOMAIN-SUFFIX,dl.cm.ksmobile.com
 DOMAIN-SUFFIX,pgapi.ksmobile.com
 DOMAIN-SUFFIX,ups.ksmobile.net
 DOMAIN-SUFFIX,ws.ksmobile.net
@@ -2883,13 +2827,7 @@ DOMAIN-SUFFIX,webcollects.kugou.com
 DOMAIN-SUFFIX,kuheju.com
 DOMAIN-SUFFIX,kuk8.com
 DOMAIN-SUFFIX,h1.kukuw.com
-DOMAIN-SUFFIX,ad-log-upload.mihoyo.com.w.kunluncan.com
-DOMAIN-SUFFIX,adimage.bwton.com.w.kunluncan.com
-DOMAIN-SUFFIX,common-sentry-api.mihoyo.com.w.kunluncan.com
-DOMAIN-SUFFIX,dm-hl.toutiao.com.w.kunluncan.com
 DOMAIN-SUFFIX,p3-ad-sign.byteimg.com.w.kunluncan.com
-DOMAIN-SUFFIX,tracking-tpadx.kajicam.com.w.kunluncan.com
-DOMAIN-SUFFIX,analytics.yicai.com.w.kunlungr.com
 DOMAIN-SUFFIX,img.adnyg.com.w.kunlungr.com
 DOMAIN-SUFFIX,log.accessflux.com.w.kunlungr.com
 DOMAIN-SUFFIX,log3-normal-c-alisg.tiktokv.com.w.kunlunsl.com
@@ -3614,7 +3552,6 @@ DOMAIN-SUFFIX,abds.pingpingw.com
 DOMAIN-SUFFIX,ac1.pingpingw.com
 DOMAIN-SUFFIX,hk-sentry.pingpongx.com
 DOMAIN-SUFFIX,api.pingstart.com
-DOMAIN-SUFFIX,ad-track.pinxiaobao.cn
 DOMAIN-SUFFIX,bd1.pipaw.com
 DOMAIN-SUFFIX,pitbullsportsq.shop
 DOMAIN-SUFFIX,stat2.pixpin.cn
@@ -3708,7 +3645,6 @@ DOMAIN-SUFFIX,c.qiandao.cn
 DOMAIN-SUFFIX,sentry.qiandao.com
 DOMAIN-SUFFIX,ad.qianfanyun.com
 DOMAIN-SUFFIX,click.qianqian.com
-DOMAIN-SUFFIX,log-h5.imdada.cn.gslb.qianxun.com
 DOMAIN-SUFFIX,jsb.qianzhan.com
 DOMAIN-SUFFIX,game.qidian.com
 DOMAIN-SUFFIX,qdp.qidian.com
@@ -3969,15 +3905,11 @@ DOMAIN-SUFFIX,qucncfo.cn
 DOMAIN-SUFFIX,qudajie.com
 DOMAIN-SUFFIX,ads.bestads.com.queniuaa.com
 DOMAIN-SUFFIX,v3-reading-ad.qznovelvod.com.230b2a2545cfa773.queniubg.com
-DOMAIN-SUFFIX,p2-ad.adkwai.com.queniubm.com
 DOMAIN-SUFFIX,gromore.pangolin-sdk-toutiao.com.230b2a2545cfa773.queniuck.com
 DOMAIN-SUFFIX,ads3-normal-lf.zijieapi.com.queniuiq.com
 DOMAIN-SUFFIX,ads3-normal-lq.zijieapi.com.queniuiq.com
 DOMAIN-SUFFIX,analytics.oceanengine.com.queniuiq.com
 DOMAIN-SUFFIX,api-access.pangolin-sdk-toutiao1.com.queniuiq.com
-DOMAIN-SUFFIX,p2-ad.adukwai.com.queniuiy.com
-DOMAIN-SUFFIX,ali-ad.a.yximgs.com.queniukr.com
-DOMAIN-SUFFIX,ad.zijieapi.com.queniukw.com
 DOMAIN-SUFFIX,is.snssdk.com.queniukw.com
 DOMAIN-SUFFIX,ads3-normal-hl.zijieapi.com.queniurc.com
 DOMAIN-SUFFIX,p3-ad-sign.byteimg.com.queniusy.com
@@ -4551,7 +4483,6 @@ DOMAIN-SUFFIX,gamelogs-ttxq.tataxingqiu.com
 DOMAIN-SUFFIX,all.cnzz.com.danuoyi.tbcache.com
 DOMAIN-SUFFIX,error.taobao.com.danuoyi.tbcache.com
 DOMAIN-SUFFIX,httpdns.danuoyi.tbcache.com
-DOMAIN-SUFFIX,image-ad.sm.cn.danuoyi.tbcache.com
 DOMAIN-SUFFIX,g.tbcdn.cn
 DOMAIN-SUFFIX,a1.tbuz.com.cn
 DOMAIN-SUFFIX,tchkcc.cn
@@ -4705,7 +4636,6 @@ DOMAIN-SUFFIX,tradplusad.com
 DOMAIN-SUFFIX,trafficjam.cn
 DOMAIN-SUFFIX,transplantation.org.cn
 DOMAIN-SUFFIX,analysis.tratao.com
-DOMAIN-SUFFIX,sentry-lb.lenovo.com.cn.trpcdn.net
 DOMAIN-SUFFIX,ta.trs.cn
 DOMAIN-SUFFIX,ad.truerun.com
 DOMAIN-SUFFIX,truly1-sit6.cfd
@@ -4866,8 +4796,6 @@ DOMAIN-SUFFIX,sea-log-rcv.vansound.com
 DOMAIN-SUFFIX,tc.vbnmhjlp.com
 DOMAIN-SUFFIX,log.vcgame.cn
 DOMAIN-SUFFIX,analytics.umetrip.com.c.vedcdnlb.com
-DOMAIN-SUFFIX,sentry-26.meitu.com.c.vedcdnlb.com
-DOMAIN-SUFFIX,sentry.meitu-int.com.c.vedcdnlb.com
 DOMAIN-SUFFIX,g.analytics.versa-ai.com
 DOMAIN-SUFFIX,vhgu5ivtew.com
 DOMAIN-SUFFIX,vhwrju18p.com
@@ -5209,17 +5137,12 @@ DOMAIN-SUFFIX,1.weiheshidai.com
 DOMAIN-SUFFIX,badjs.weixinbridge.com
 DOMAIN-SUFFIX,ads.welltalky.cn
 DOMAIN-SUFFIX,code.wenbanzhu.com
-DOMAIN-SUFFIX,ad.weplayer.cc
-DOMAIN-SUFFIX,bugly.weplayer.cc
-DOMAIN-SUFFIX,crosspromotion.weplayer.cc
 DOMAIN-SUFFIX,count.west263.com
 DOMAIN-SUFFIX,crashsight.wetest.net
 DOMAIN-SUFFIX,perfsight.wetest.net
 DOMAIN-SUFFIX,htrace.wetvinfo.com
 DOMAIN-SUFFIX,mtrace.wetvinfo.com
 DOMAIN-SUFFIX,whaup-whin.shop
-DOMAIN-SUFFIX,sentry-pub-ws.payerplus.ai.whecloud.com
-DOMAIN-SUFFIX,sentry.oihlecz.com.whecloud.com
 DOMAIN-SUFFIX,intl-sdklog.whyrtc.com
 DOMAIN-SUFFIX,log.wifi.com
 DOMAIN-SUFFIX,a.wifi33.com
@@ -5265,7 +5188,6 @@ DOMAIN-SUFFIX,push.wps.cn
 DOMAIN-SUFFIX,spinfo.wps.cn
 DOMAIN-SUFFIX,update.wps.cn
 DOMAIN-SUFFIX,wpsweb-dc.wps.cn
-DOMAIN-SUFFIX,abroad-ad.kingsoft-office-service.com.dns.wps.com
 DOMAIN-SUFFIX,api-ad-adapter.wps.com
 DOMAIN-SUFFIX,api-ad-adapter-ff.wps.com
 DOMAIN-SUFFIX,api-ad-adapter-mb.wps.com
@@ -5605,7 +5527,6 @@ DOMAIN-SUFFIX,logs.yiworld.com
 DOMAIN-SUFFIX,yixui.com
 DOMAIN-SUFFIX,wr.yiyouliao.com
 DOMAIN-SUFFIX,js.yjbys.com
-DOMAIN-SUFFIX,qpb1.sohu.com.cname209.yjs-cdn.com
 DOMAIN-SUFFIX,l.ykimg.com
 DOMAIN-SUFFIX,ykotyeo.cn
 DOMAIN-SUFFIX,ylznwl.cn
@@ -5888,7 +5809,6 @@ DOMAIN-SUFFIX,zoossoft.net
 DOMAIN-SUFFIX,zowralr.cn
 DOMAIN-SUFFIX,zqmhl8lgj.com
 DOMAIN-SUFFIX,zsjxwj.com
-DOMAIN-SUFFIX,beacon-ad.ztgame.com.ztinfoga.com
 DOMAIN-SUFFIX,zu9srbxg0t.com
 DOMAIN-SUFFIX,ad.zui.com
 DOMAIN-SUFFIX,ad.zuimeitianqi.com
