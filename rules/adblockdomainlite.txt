@@ -3,9 +3,9 @@
 ! Description: 适用于 InviZible Pro、personalDNSfilter 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 ! Homepage: https://github.com/217heidai/adblockfilters
 ! Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdomainlite.txt
-! Version: 20261201050103-a26d7f4
-! Last modified: 2026/12/01 05:01:03
-! Blocked domains: 5831
+! Version: 20261201231944-cdb43b3
+! Last modified: 2026/12/01 23:19:44
+! Blocked domains: 5829
 !
 kwflvcdn.000dn.com
 img.0279.net
@@ -1021,6 +1021,7 @@ btyou.com
 xww.bucea.edu.cn
 burnercombustion.org.cn
 buyalwansolar.shop
+buynaturium.shop
 bvmlt.top
 ad.bwton.com
 adimage.bwton.com
@@ -1286,6 +1287,7 @@ cbjg.cqnews.net
 crasheye.cn
 crashlyticsreports-pa.googleapis.com
 crf999.cn
+crgshop.shop
 crobotb.com
 metrics-cloud-gaming.crtrcloud.com
 crustbikesco.shop
@@ -1302,6 +1304,7 @@ zhannei-dm.csdn.net
 kunpeng-sc.csdnimg.cn
 csjplatform.com
 ctags.cn
+ads-marketing-vivofs.vivo.com.cn.ctdns.cn
 doubleclick.ctfile.com
 mydisplay.ctfile.com
 v5-se-bjtc-reading-ad.qznovelvod.com.ctlcdn.cn
@@ -2739,7 +2742,6 @@ api3.ksapisrv.com
 apihb6.ksapisrv.com
 log-sdk.ksapisrv.com
 multi-az-ulog.ksapisrv.com
-sixinpicnew.ksapisrv.com
 ulog.ksapisrv.com
 ulog-hb1az1.v4.ksapisrv.com
 ulog-hb1az3.v4.ksapisrv.com
@@ -3664,7 +3666,6 @@ kf.qingwk.com
 log.qiniuapi.com
 kbae.qiqqh.cn
 qishui-douyln.com.cn
-qishui-gdd.com.cn
 qishui-vip.com.cn
 log3.qishui.com
 log5.qishui.com
@@ -4801,7 +4802,6 @@ ns2.vicp.net
 hw-p2p-pull.video-voip.com
 tx-p2p-pull.video-voip.com
 ws-p2p-pull.video-voip.com
-videojj.com
 vapi.apk.vidmate.net
 vigyn4gpx.com
 n-st.vip.com
@@ -5133,8 +5133,6 @@ weidianyuedu.com
 badjs.weixinbridge.com
 ads.welltalky.cn
 code.wenbanzhu.com
-ad.weplayer.cc
-crosspromotion.weplayer.cc
 count.west263.com
 crashsight.wetest.net
 perfsight.wetest.net
