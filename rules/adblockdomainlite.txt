@@ -3,9 +3,9 @@
 ! Description: 适用于 InviZible Pro、personalDNSfilter 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 ! Homepage: https://github.com/217heidai/adblockfilters
 ! Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdomainlite.txt
-! Version: 20261204015803-cd70f3e
-! Last modified: 2026/12/04 01:58:03
-! Blocked domains: 5870
+! Version: 20261204211622-11f462d
+! Last modified: 2026/12/04 21:16:22
+! Blocked domains: 5892
 !
 kwflvcdn.000dn.com
 img.0279.net
@@ -399,6 +399,7 @@ sifa.aak7.cn
 aaoffice.cn
 securemetrics-cn.v.aaplimg.com
 aapz.com
+aaxdetect.com
 ab7898962261.net
 ab8965471225.net
 ab8965471225.vip
@@ -418,6 +419,7 @@ ad-scope.com.cn
 ad688.com
 ad7.com
 adanxing.com
+adbxb.com
 adcome.cn
 adfunlink.com
 adfuture.cn
@@ -706,7 +708,9 @@ a.armystar.com
 trk.arozone.cn
 arpun.com
 aspwg.cn
+aswlx.cn
 asyn.cn
+atessera.buzz
 aiseet.aa.atianqi.com
 atpanel.com
 attribuly.com
@@ -748,6 +752,7 @@ miui-fxcse.avlyun.com
 sdkconf.avlyun.com
 awyyzx.com
 axbdlox.cn
+azdxypf.cn
 azu0jytzgm.com
 collector.azure.cn
 dc.applicationinsights.azure.cn
@@ -1029,6 +1034,7 @@ p9-ad-sign.byteimg.com.bsgslb.com
 s.btime.com
 btyou.com
 xww.bucea.edu.cn
+bid.buluken.com
 burnercombustion.org.cn
 buyalwansolar.shop
 buynaturium.shop
@@ -1088,6 +1094,7 @@ adv.ccb.com
 imageadv.ccb.com
 ad.ccement.com
 btrace.ysp.cctv.cn
+mtrace.ysp.cctv.cn
 ad.cctv.com
 httpdns.cctv.com
 p.data.cctv.com
@@ -1140,7 +1147,6 @@ ssgg.chazidian.com
 yong.chazidian.com
 load.data.chcnav.com
 bdasd.chdbook.cn
-che.com
 www.checkpics.com
 logs.chelaile.net.cn
 analytics.cherry-ai.com
@@ -1177,6 +1183,7 @@ y66xvgo5i.chuimg.com
 bugly.chujingapp.com
 hpplay.cdn.cibn.cc
 adx.op.cp18.ott.cibntv.net
+pl.cp31.ott.cibntv.net
 stat.v2.cp33.ott.cibntv.net
 valf.atm.cp31.ott.cibntv.net
 vali-g1.cp31.ott.cibntv.net
@@ -1313,7 +1320,6 @@ zhannei-dm.csdn.net
 kunpeng-sc.csdnimg.cn
 csjplatform.com
 ctags.cn
-ads-marketing-vivofs.vivo.com.cn.ctdns.cn
 doubleclick.ctfile.com
 mydisplay.ctfile.com
 v5-se-bjtc-reading-ad.qznovelvod.com.ctlcdn.cn
@@ -1336,6 +1342,7 @@ dabaoku.com
 daccp.cn
 dadde.cn
 dadzz.cn
+daguogroup.com
 dagwi.cn
 daliantong.com.cn
 mcds.dalyfeds.com
@@ -1354,7 +1361,6 @@ sgtm.darryring.com
 console.data4.net
 gate.datacaciques.com
 pv.datacaciques.com
-adsmartget.datads.cn
 datamaster.com.cn
 datanine.com.cn
 matomo.datasanalytics.com
@@ -1491,7 +1497,6 @@ dianru.com
 ad.didi-food.com
 ad-log.didiglobal.com
 ads.didiglobal.com
-omgup.didiglobal.com
 sentry-us.didiglobal.com
 bea-s.dinghuoche.com
 resolver.dingtalk.com
@@ -1550,7 +1555,6 @@ monitor-web-eu.dotfashion.cn
 push.douban.com
 at3.doubanio.com
 log.doubao.com
-opt.doubao.com
 doubleclick-cn.net
 doubleclick.cn
 doubleclick.net
@@ -1661,6 +1665,7 @@ managpoztaopl.edgeone.dev
 moudhgsr-dp4lyapywtjw.edgeone.dev
 outlookdformocummentorder-dpd1m72zp826.edgeone.dev
 portalportalportalportalportal.edgeone.dev
+profitable-pink-0y9btnew-dpk6vqe6eheo.edgeone.dev
 rdghjhktgn-dprbztzfr2ic.edgeone.dev
 register-demand-framework-shareholding-capital-dpuvktbvtbq4.edgeone.dev
 suldan-dpgdx8ln8j5x.edgeone.dev
@@ -1743,7 +1748,6 @@ mshow.fang.com
 ad.fanxingnet.cn
 fanyi-youdao.com.cn
 fanyi100.com.cn
-fanzhuang.net.cn
 telemetry.farfetch.net.cn
 fastapi.net
 matomo.fatda.cn
@@ -1837,6 +1841,7 @@ fqxkj.cn
 trace.free-reels.com
 trace-v1.free-reels.com
 trace-v5.free-reels.com
+fresh-kind.com
 smetrics.frontline.com.cn
 frp8r3le9c.com
 fucnm.com
@@ -2029,6 +2034,7 @@ csi.gstatic.com
 gtags.net
 midas.gtimg.cn
 pgdt.gtimg.cn
+tianshu.gtimg.cn
 splashqqlive.gtimg.com
 tui.gtimg.com
 wa.gtimg.com
@@ -2486,6 +2492,7 @@ inad.com
 analytics.infility.cn
 link.infineon.cn
 wol-user-analytics.infoplaza.workers.dev
+trk.ingersollrandproducts.cn
 umami.ikxin.com.a1.initdd.com
 trk-esa-ob-sgp-gs-trickcal.bilibiligame.net.a1.initxa.com
 apidns.kwd.inkuai.com
@@ -3172,6 +3179,7 @@ se.tv.global.mi.com
 sentry.d.mi.com
 stat.youpin.mi.com
 th.tv.global.mi.com
+tk.d.mi.com
 tr.tv.global.mi.com
 ua.tv.global.mi.com
 us.tv.global.mi.com
@@ -3372,6 +3380,7 @@ qdzip-1476850762.cos.ap-singapore.myqcloud.com
 r7988-8t7jb6-u-1324992141.cos.ap-jakarta.myqcloud.com
 sfsafsadfjbbj-dsafjnb-1321533417.cos.ap-beijing.myqcloud.com
 tdfhdser-1433552157.cos.ap-hongkong.myqcloud.com
+tk-1464303226.cos.ap-guangzhou.myqcloud.com
 vaamsmgfreocmroe-1342087530.cos.sa-saopaulo.myqcloud.com
 www999999asgasg-1327129302.cos.ap-chengdu.myqcloud.com
 www999999safagqwhg-1327129302.cos.ap-chengdu.myqcloud.com
@@ -3630,7 +3639,6 @@ ptmabek.cn
 ptzpaxq7bu.com
 sentry-cn.cs.pudutech.com
 pufhzpt.cn
-puma-france.fr
 pig.pupuapi.com
 purpose36.com
 pushauction.com
@@ -3679,6 +3687,7 @@ haostat.qihoo.com
 js.passport.qihucdn.com
 qijpaih.cn
 roibest-report-sdk.qiliangjia.com
+miniapp.qiluyidian.mobi
 qingcdn.com
 up.qingdaonews.com
 bdcode.qinglue.com
@@ -3809,7 +3818,6 @@ oimsgad.qq.com
 omgid.qq.com
 omgmta1.qq.com
 openapi.guanjia.qq.com
-oss.weread.qq.com
 oth.str.mdt.qq.com
 p.store.qq.com
 p2p.qq.com
@@ -3999,6 +4007,8 @@ eventv1.leidong.rayenergytech.com
 rayjump.com
 bespoke-analytics.razerapi.com
 rcqmvmq.cn
+ads.rctiplus.com
+rdbousn.cn
 reachmax.cn
 iot-cn-logser.realme.com
 sentry.realme.net
@@ -4260,6 +4270,7 @@ gecko.snssdk.com
 ib.snssdk.com
 ic.snssdk.com
 is.snssdk.com
+jsb.snssdk.com
 log.snssdk.com
 log-hl.snssdk.com
 log-lf.snssdk.com
@@ -4602,11 +4613,13 @@ tisszhb.cn
 img2.titan007.com
 a.tiyuxiu.com
 tjnwfjy.cn
+tjsptech.com
 livetech.shopee.com.br.tlivecdn.com
 tlsgq.cn
 err.tmall.com
 site-p2p-ads.tngdigital.com.my
 tnjvz.cn
+hbv.tobeacon.cn
 abtest.todesk.com
 sentry.todesk.com
 st.todesk.com
@@ -4623,6 +4636,7 @@ ato.tooopen.com
 toponad.com
 topsem.com
 torqueebikes.shop
+touch-moblie.com
 touclick.com
 toushibao.com
 ad.toutiao.com
@@ -4659,12 +4673,17 @@ transplantation.org.cn
 analysis.tratao.com
 ta.trs.cn
 ad.truerun.com
+truly0-nisi31.cfd
 truly1-sit6.cfd
+truly3-dolores2.cfd
 truly4-perferendis49.cfd
+truly4-sit45.cfd
 truly4-totam99.cfd
 truly6-sed84.cfd
 truly7-rerum96.cfd
+truly8-alias34.cfd
 truly8-explicabo4.cfd
+truly9-blanditiis50.cfd
 trumerholz-store.shop
 trustutn.org
 ts166.net
@@ -4821,11 +4840,13 @@ log.vcgame.cn
 analytics.umetrip.com.c.vedcdnlb.com
 g.analytics.versa-ai.com
 vhgu5ivtew.com
+web.m182.vhostgo.com
 vhwrju18p.com
 serconsole.vicp.cc
 goldbye.vicp.net
 ns1.vicp.net
 ns2.vicp.net
+vid12060hl.com
 sttc-az-recommend-ui.vidaahub.com
 hw-p2p-pull.video-voip.com
 tx-p2p-pull.video-voip.com
@@ -5001,6 +5022,7 @@ kz-vcode-api.vivoglobal.com
 kz-vcode-od.vivoglobal.com
 kz-vcode-or.vivoglobal.com
 mx-album-api.vivoglobal.com
+mx-cota.vivoglobal.com
 mx-domaincfg.vivoglobal.com
 mx-err-up.vivoglobal.com
 mx-onrt-stsdk.vivoglobal.com
@@ -5316,8 +5338,6 @@ store.xiaohongshu.com
 t2.xiaohongshu.com
 xiaojifly.cn
 adtrack.xiaojukeji.com
-omgup.xiaojukeji.com
-omgup1.xiaojukeji.com
 api.d.xiaomi.com
 api.hybrid.xiaomi.com
 api.installer.xiaomi.com
@@ -5328,6 +5348,7 @@ appstore.cdn.pandora.xiaomi.com
 appstore.pandora.xiaomi.com
 awssgp0-files.fds.api.xiaomi.com
 bigdata-lbs-pri-c3.alb.xiaomi.com
+box.pandora.xiaomi.com
 bss.pandora.xiaomi.com
 cdn-exp-sg-recommend.pt.xiaomi.com
 cdn.exp.xiaomi.com
@@ -5386,7 +5407,6 @@ statistic.xiaoxiezi886.cn
 xiaoxiuapp.com
 xiaoyange.cn
 log.xiaoyi.com
-log.eu.xiaoyi.com
 log.us.xiaoyi.com
 ad-sdk.altamob.xiaoying.co
 viva.api.xiaoying.co
@@ -5571,6 +5591,7 @@ yixui.com
 wr.yiyouliao.com
 js.yjbys.com
 l.ykimg.com
+yklfg.cn
 ykotyeo.cn
 ylznwl.cn
 ymapp.com
@@ -5707,6 +5728,7 @@ z0rto0758.com
 z9sab7vr0b.com
 zaixianvip.cn
 zakladyboleslawiecvalue.shop
+ad.zamae.cn
 zamplus.com
 zantainet.com
 zazhipu.com
