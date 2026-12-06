@@ -3,9 +3,9 @@
 # Description: 适用于 MosDNS 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockmosdnslite.txt
-# Version: 20261206005614-f578680
-# Last modified: 2026/12/06 00:56:14
-# Blocked domains: 6061
+# Version: 20261206144947-4f2f03d
+# Last modified: 2026/12/06 14:49:47
+# Blocked domains: 6068
 #
 kwflvcdn.000dn.com
 008k.com
@@ -561,6 +561,7 @@ akydw.com
 tracker-prd.aldi.com.cn
 smetrics.alfalaval.cn
 dsp.ali213.net
+pbmp.ali213.net
 jpay.aliapp.com
 cdn.ynuf.aliapp.org
 umdc.aliapp.org
@@ -1073,6 +1074,7 @@ gg.blueidea.com
 track.bluexad.ai
 fpbbdx2.bmcx.com
 bncqucpia.com
+bobo.com
 bohemisoulhq.shop
 bohemisoulwear.shop
 click.bokecc.com
@@ -1250,6 +1252,7 @@ valf.atm.cp31.ott.cibntv.net
 vali-g1.cp31.ott.cibntv.net
 yk-ssp-ad.cp31.ott.cibntv.net
 ykad-data.cp31.ott.cibntv.net
+cig.com.cn
 metrics.citi.cn
 metrics.citi.com.cn
 metrics.citibank.cn
@@ -1689,6 +1692,7 @@ sentry-eden.sysop.duowan.com
 stats.v.duowan.com
 vupload.duowan.com
 a-cn.duoyi.com
+adsmis.duxiaoman.com
 analytics-api.dvdfab.cn
 servo-report.dvdfab.cn
 dvtednm.cn
@@ -2763,7 +2767,6 @@ target.ads.jihuoniao.com
 jinbeideutschland.shop
 wuliao.jingyanben.com
 adx-api.jinmo.tech
-www.jipinyouwu.com
 jiuyuntian3.cn
 jknrwe.cn
 jlwz.cn
@@ -2830,6 +2833,7 @@ tracking.kdnet.net
 gateway-bugly.ke.com
 kefuzixun.cn
 analytic.kenhub.cn
+kensatsu-pl.com
 keydot.net
 elq.keysight.com.cn
 sandbox-elq.keysight.com.cn
@@ -3767,6 +3771,7 @@ sf3-ttcdn-tos.pstatp.com
 ptengine.cn
 ptgdb.cn
 ptmabek.cn
+ptmind.com
 ptzpaxq7bu.com
 sentry-cn.cs.pudutech.com
 pufhzpt.cn
@@ -5341,6 +5346,8 @@ weidianyuedu.com
 badjs.weixinbridge.com
 ads.welltalky.cn
 code.wenbanzhu.com
+ad.weplayer.cc
+crosspromotion.weplayer.cc
 count.west263.com
 crashsight.wetest.net
 perfsight.wetest.net
@@ -5641,6 +5648,7 @@ ad.xtdrug.com
 xtianqi.com.cn
 xtjpdfr.cn
 xtqpx.cn
+xuan5.com
 ad.xuanheng03.cn
 xueaaaw.cn
 dove.xueqiu.com
@@ -5949,7 +5957,6 @@ lego.zhuanzhuan.com
 lego-tech.zhuanzhuan.com
 sentry.zhuanzhuan.com
 zhugeapi.com
-u.zhugeapi.net
 zhugeio.com
 fdfda.zhuzhai.com
 zhzzx.com

@@ -3,9 +3,9 @@
 # Description: 适用于 DNSMasq 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdnsmasqlite.txt
-# Version: 20261206005614-f578680
-# Last modified: 2026/12/06 00:56:14
-# Blocked domains: 6061
+# Version: 20261206144947-4f2f03d
+# Last modified: 2026/12/06 14:49:47
+# Blocked domains: 6068
 #
 local=/kwflvcdn.000dn.com/
 local=/008k.com/
@@ -561,6 +561,7 @@ local=/akydw.com/
 local=/tracker-prd.aldi.com.cn/
 local=/smetrics.alfalaval.cn/
 local=/dsp.ali213.net/
+local=/pbmp.ali213.net/
 local=/jpay.aliapp.com/
 local=/cdn.ynuf.aliapp.org/
 local=/umdc.aliapp.org/
@@ -1073,6 +1074,7 @@ local=/gg.blueidea.com/
 local=/track.bluexad.ai/
 local=/fpbbdx2.bmcx.com/
 local=/bncqucpia.com/
+local=/bobo.com/
 local=/bohemisoulhq.shop/
 local=/bohemisoulwear.shop/
 local=/click.bokecc.com/
@@ -1250,6 +1252,7 @@ local=/valf.atm.cp31.ott.cibntv.net/
 local=/vali-g1.cp31.ott.cibntv.net/
 local=/yk-ssp-ad.cp31.ott.cibntv.net/
 local=/ykad-data.cp31.ott.cibntv.net/
+local=/cig.com.cn/
 local=/metrics.citi.cn/
 local=/metrics.citi.com.cn/
 local=/metrics.citibank.cn/
@@ -1689,6 +1692,7 @@ local=/sentry-eden.sysop.duowan.com/
 local=/stats.v.duowan.com/
 local=/vupload.duowan.com/
 local=/a-cn.duoyi.com/
+local=/adsmis.duxiaoman.com/
 local=/analytics-api.dvdfab.cn/
 local=/servo-report.dvdfab.cn/
 local=/dvtednm.cn/
@@ -2763,7 +2767,6 @@ local=/target.ads.jihuoniao.com/
 local=/jinbeideutschland.shop/
 local=/wuliao.jingyanben.com/
 local=/adx-api.jinmo.tech/
-local=/www.jipinyouwu.com/
 local=/jiuyuntian3.cn/
 local=/jknrwe.cn/
 local=/jlwz.cn/
@@ -2830,6 +2833,7 @@ local=/tracking.kdnet.net/
 local=/gateway-bugly.ke.com/
 local=/kefuzixun.cn/
 local=/analytic.kenhub.cn/
+local=/kensatsu-pl.com/
 local=/keydot.net/
 local=/elq.keysight.com.cn/
 local=/sandbox-elq.keysight.com.cn/
@@ -3767,6 +3771,7 @@ local=/sf3-ttcdn-tos.pstatp.com/
 local=/ptengine.cn/
 local=/ptgdb.cn/
 local=/ptmabek.cn/
+local=/ptmind.com/
 local=/ptzpaxq7bu.com/
 local=/sentry-cn.cs.pudutech.com/
 local=/pufhzpt.cn/
@@ -5341,6 +5346,8 @@ local=/1.weiheshidai.com/
 local=/badjs.weixinbridge.com/
 local=/ads.welltalky.cn/
 local=/code.wenbanzhu.com/
+local=/ad.weplayer.cc/
+local=/crosspromotion.weplayer.cc/
 local=/count.west263.com/
 local=/crashsight.wetest.net/
 local=/perfsight.wetest.net/
@@ -5641,6 +5648,7 @@ local=/ad.xtdrug.com/
 local=/xtianqi.com.cn/
 local=/xtjpdfr.cn/
 local=/xtqpx.cn/
+local=/xuan5.com/
 local=/ad.xuanheng03.cn/
 local=/xueaaaw.cn/
 local=/dove.xueqiu.com/
@@ -5949,7 +5957,6 @@ local=/lego.zhuanzhuan.com/
 local=/lego-tech.zhuanzhuan.com/
 local=/sentry.zhuanzhuan.com/
 local=/zhugeapi.com/
-local=/u.zhugeapi.net/
 local=/zhugeio.com/
 local=/fdfda.zhuzhai.com/
 local=/zhzzx.com/
