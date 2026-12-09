@@ -3,9 +3,9 @@
 ! Description: 适用于 InviZible Pro、personalDNSfilter 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 ! Homepage: https://github.com/217heidai/adblockfilters
 ! Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdomainlite.txt
-! Version: 20261208183057-3790c2e
-! Last modified: 2026/12/08 18:30:57
-! Blocked domains: 6141
+! Version: 20261209094456-dbb6fe0
+! Last modified: 2026/12/09 09:44:56
+! Blocked domains: 6171
 !
 kwflvcdn.000dn.com
 008k.com
@@ -115,6 +115,7 @@ match.p4p.1688.com
 16aq.cn
 cvda.17173.com
 log1.17173.com
+scollect.17173.com
 stat.v.17173.com
 vda.17173.com
 web.17173.com
@@ -322,7 +323,6 @@ matomo.5688.cn
 56hj.cn
 57573zubo36833.com
 adshow.58.com
-adtrack.58.com
 advert.58.com
 brandshow.58.com
 jing.58.com
@@ -363,6 +363,7 @@ html.696157.com
 6knlhnjfv.com
 6v4.work
 6v6.work
+6xigema.com
 trail.71baomu.com
 bdcdncnc.inter.71edge.com
 71zrh.cn
@@ -534,6 +535,7 @@ report-europe2.agora.io
 report-north-america.agora.io
 report-oversea.agora.io
 report-oversea2.agora.io
+report-us.agora.io
 report-us2.agora.io
 statscollector-1.agora.io
 statscollector-1-asia.agora.io
@@ -707,7 +709,6 @@ xunyyymdfv.oss-cn-hongkong.aliyuncs.com
 yifayiapp.oss-cn-hongkong.aliyuncs.com
 ziio.oss-ap-southeast-1.aliyuncs.com
 sentry.heytea-co.com.e.aliyunwaf5.com
-allcars.cn
 sensors-log.allfootballapp.com
 stat.allfootballapp.com
 allstarmediagroup.com
@@ -1132,6 +1133,7 @@ p9-ad-sign.byteimg.com.bsgslb.com
 download.bt.cn
 s.btime.com
 btyou.com
+xww.bucea.edu.cn
 bid.buluken.com
 burnercombustion.org.cn
 bvmlt.top
@@ -1139,6 +1141,7 @@ ad.bwton.com
 adimage.bwton.com
 dlogs.bwton.com
 bxsnews.com
+analytics1.bybanking.com
 byscy.cn
 dm.bytedance.com
 mssdk.bytedance.com
@@ -1229,7 +1232,6 @@ cdnmaster.cn
 cdnmaster.com
 cdu.cc
 cdxyb.cn
-ads.cecb2b.com
 log.cece.com
 tvuser-ch.cedock.com
 stats.centbrowser.cn
@@ -1746,6 +1748,7 @@ a-cn.duoyi.com
 adsmis.duxiaoman.com
 analytics-api.dvdfab.cn
 servo-report.dvdfab.cn
+dvoazsr.bond
 dvtednm.cn
 untitled.dwstatic.com
 dxpmedia.com
@@ -2144,6 +2147,7 @@ gojunkclean.cn
 goldwavechina.cn
 prom.gome.com.cn
 gongxifc.com
+gongyichuangyi.net
 google-analytics-cn.com
 google-analytics.com
 ads.google.cn
@@ -2305,7 +2309,6 @@ cl-data-in.ads.heytapmobi.com
 cl-data-sg.ads.heytapmobi.com
 cl-data.ads.heytapmobi.com
 conf-cn.dc.heytapmobi.com
-conf-eu.dc.heytapmobi.com
 conf-in.dc.heytapmobi.com
 conf-sg.dc.heytapmobi.com
 darvin-ec.ads.heytapmobi.com
@@ -2654,6 +2657,7 @@ metrics.ilovematlab.cn
 smetrics.ilovematlab.cn
 imageter.com
 log-h5.imdada.cn
+windriversfiles.imeitools.com
 img001.com
 tj.img4399.com
 imindmap.cc
@@ -2689,6 +2693,7 @@ api-data-collection.insta360.cn
 sentry-sg.insta360.com
 institution2.com
 instreet.cn
+integrityoutpost.shop
 cane.intel.cn
 dogo.intel.cn
 intely.cn
@@ -2838,10 +2843,12 @@ wuliao.jingyanben.com
 adx-api.jinmo.tech
 www.jipinyouwu.com
 jiuyuntian3.cn
+jjyx.com
 jknrwe.cn
 jlwz.cn
 jm3uvitq0.com
 jmgehn.cn
+jmine.cn
 jmlk.co
 jnsz.net.cn
 job592.com
@@ -3664,6 +3671,7 @@ nnuc.cn
 noone.ren
 analytics.notegen.top
 web.novogene.com
+grow.nowcoder.com
 a.nowscore.com
 z.nowscore.com
 npgjij.cn
@@ -3683,6 +3691,7 @@ promotionad.nvcam.net
 ad.nvdvr.cn
 cf1p.nvshengjie.cn
 hd.nvshengjie.cn
+y.nvshengjie.cn
 anews7.nvwu.com
 target.nxp.com.cn
 ad-static.nxtsun.com
@@ -3707,6 +3716,7 @@ apps5.oingo.com
 oj95rctd5.com
 ojg8sflgl.com
 ojmv.cn
+okhan.net
 okmgy.cn
 analytics.okorder.com
 oldulgk.cn
@@ -3876,6 +3886,7 @@ pzkrgcp.cn
 q0m9dkp5c.com
 q1.com
 q1yv4669q6.com
+q36.cn
 q4173l5op.com
 www.q4ee.top
 qawxpzm.cn
@@ -3887,6 +3898,7 @@ qcjslm.com
 bugly.qcloud.com
 log.qvb.qcloud.com
 tracker-00.qvb.qcloud.com
+sentry-ingester.qclxbj.com
 log.game.qcplay.com
 news.qcyz.cn
 tongji.qd8.cn
@@ -3998,6 +4010,7 @@ cfg.imtt.qq.com
 commdata.v.qq.com
 crashsight.qq.com
 d3g.qq.com
+data.qq.com
 dmplog.qq.com
 dnet.mb.qq.com
 dns.weixin.qq.com
@@ -4252,6 +4265,7 @@ renwoxingcap.cn
 renzhen8.cn
 api.revenuads.com
 info.revvity.cn
+info.revvity.com.cn
 sentry.reyee.yun
 track.msadcenter.rfjq.com
 richh.cn
@@ -4347,6 +4361,7 @@ api.shanghailingye.cn
 bid.shanghailingye.cn
 js.shangxueba.com
 shanhutech.cn
+sharesdk.cn
 sc.shayugg.com
 link.shengcekeji.com
 shenke.com.cn
@@ -4380,6 +4395,7 @@ ad.cj.sina.cn
 adblock.sina.cn
 adimg.mobile.sina.cn
 cre.dp.sina.cn
+dmp.sina.cn
 gk.sina.cn
 log.sina.cn
 log2.sina.cn
@@ -4438,6 +4454,7 @@ siqc.cn
 sirsplajp.com
 analytics.sixt.cn
 1.sj33.net
+sjds.net
 sjoy7rq.cn
 ads.skktec.com
 log.skyroam.com.cn
@@ -4497,6 +4514,7 @@ mon.snssdk.com
 mssdk.snssdk.com
 open.snssdk.com
 pangolin.snssdk.com
+pc-mon.snssdk.com
 sdfp.snssdk.com
 stream.snssdk.com
 tbm.snssdk.com
@@ -4570,6 +4588,7 @@ tj.sosomp.com
 click1n.soufun.com
 countubn.light.soufun.com
 tongji.home.soufun.com
+soufy.cn
 ad-r.soulapp.cn
 data-collector.soulapp.cn
 roi.soulapp.cn
@@ -4593,6 +4612,7 @@ trackmarketing.staubli.cn
 ste000u5mk.com
 steamproxy.net
 stg8.com
+goto.stnts.com
 app-analysislog.sto.cn
 studylabs.cn
 autotrack.studyquicks.com
@@ -4776,7 +4796,6 @@ report.meeting.tencent.com
 sensors.cloud.tencent.com
 stat.tips.tencent.com
 stat.tpns.gz2.tencent.com
-stat.tpns.hk.tencent.com
 stat.tpns.sh.tencent.com
 tpns.tencent.com
 tpns.sgp.tencent.com
@@ -4910,6 +4929,7 @@ truly7-rerum96.cfd
 truly8-alias34.cfd
 truly8-explicabo4.cfd
 truly9-blanditiis50.cfd
+truly9-est42.cfd
 truly9-id80.cfd
 truly9-ut41.cfd
 trustutn.org
@@ -5096,6 +5116,7 @@ smetrics.visitsingapore.com.cn
 adlog.vivo.com
 ads-api.vivo.com
 bhwkju.vivo.com
+data-es.vivo.com
 adlog.vivo.com.cn
 adreq.vivo.com.cn
 ads-marketing-vivofs.vivo.com.cn
@@ -5116,7 +5137,6 @@ ort-stsdk.vivo.com.cn
 picanalysis.vivo.com.cn
 pnrt-stsdk.vivo.com.cn
 prt-stsdk.vivo.com.cn
-st-ads-jssdk.vivo.com.cn
 st-sentinel.vivo.com.cn
 stnetsdk.vivo.com.cn
 stpc.vivo.com.cn
@@ -5276,6 +5296,7 @@ mx-vcode-or.vivoglobal.com
 onrt-stsdk.vivoglobal.com
 ru-album-api.vivoglobal.com
 ru-analyzer-appstore.vivoglobal.com
+ru-api-stsdk.vivoglobal.com
 ru-commonitor-stsdk.vivoglobal.com
 ru-comonrt-stsdk.vivoglobal.com
 ru-comort-stsdk.vivoglobal.com
@@ -5355,6 +5376,7 @@ mssdk.volces.com
 qqqwww2222222.tos-cn-shanghai.volces.com
 qqwwaa.tos-cn-hongkong.volces.com
 tab.volces.com
+xolep1.tos-cn-beijing.volces.com
 report.voovmeeting.com
 vorluic.cn
 vpsgu.cn
@@ -5427,6 +5449,7 @@ weidianyuedu.com
 badjs.weixinbridge.com
 ads.welltalky.cn
 code.wenbanzhu.com
+wenxuemi6.com
 count.west263.com
 crashsight.wetest.net
 perfsight.wetest.net
@@ -5444,6 +5467,7 @@ winbaicai.com
 hoverfly.winchdesign.cn
 ad.winrar.com.cn
 log.wiodo.tech
+sentry-v2.wiredcraft.cn
 wiyun.com
 wizkey.io
 wj8i1rlp2b.com
@@ -5499,10 +5523,12 @@ ad.admin.ourgame.com.wscdns.com
 analytics.95516.com.wscdns.com
 wsds.cn
 mlog.wangsu.com.wswebcdn.com
+soft.wsyhn.com
 cdn-ad.wtzw.com
 wukongtongji.com
 wumii.cn
 wumii.com
+wv26d.cn
 h.wvjjnb.cn
 t.wvjjnb.cn
 wwads.cn
@@ -5526,7 +5552,6 @@ xcultur.com
 analytics.xdiarys.com
 analytics1.xdiarys.com
 analytics2.xdiarys.com
-stat.xdplt.com
 xdrig.com
 xdrun.com
 imp.ad.xelements.cn
@@ -5689,7 +5714,6 @@ reactor.xingye.work
 a2.xinhuanet.com
 xinlimaoyi2.xinlimaoyi.cn
 tongji.xinmin.cn
-hi.xiunm.cn
 xiyouence.com
 xjl2ts2q6a.com
 xjx11221ts.com
@@ -5715,6 +5739,7 @@ xn--zw0autp42d.cn
 xolerkr.cn
 xpcwrgy.cn
 www.xpdyqax.cn
+xqblnei.cn
 xryrylt.cn
 bchina-1.xsfaya.com
 xshellcn.com
@@ -5722,6 +5747,7 @@ rdbd.xsread.com
 xssncc2tv.com
 xt8esrr.com
 ad.xtdrug.com
+xtianqi.com.cn
 xtjpdfr.cn
 xuan5.com
 ad.xuanheng03.cn
@@ -5758,7 +5784,7 @@ xycdn.com
 xy-ad.cname.xyniubi.com
 a.xywy.com
 bdmjs.xywy.com
-hao123.xywy.com
+xznkjzx.cn
 xzswn87hm.com
 bmjs.xzw.com
 y0764.cn
@@ -5769,6 +5795,7 @@ yahekby.cn
 advertising.yahoo.com
 yahoo.com.cn
 adtech.yahooinc.com
+cmta.yangkeduo.com
 ta.yangkeduo.com
 img.yangshengtang123.com
 ca.yangshengtv.com
@@ -5955,6 +5982,7 @@ v2-ad.video.yximgs.com
 v3-ad.video.yximgs.com
 ws-p2p-v2.pull.yximgs.com
 ws-p2p.pull.yximgs.com
+pharmacy-tools-image.yxj.org.cn
 yxwg21lyyn.com
 1.yxzw.com.cn
 cloud-log.yy.com
@@ -6043,9 +6071,11 @@ ads3-normal-xh.zijieapi.com
 ads5-normal.zijieapi.com
 ads5-normal-hj.zijieapi.com
 ads5-normal-hl.zijieapi.com
+ads5-normal-jj.zijieapi.com
 ads5-normal-lf.zijieapi.com
 ads5-normal-lq.zijieapi.com
 ads5-normal-xh.zijieapi.com
+ads5-normal-zjg.zijieapi.com
 applog.zijieapi.com
 feedback-c.zijieapi.com
 gecko3-lf.zijieapi.com
