@@ -3,9 +3,9 @@
 # Description: 适用于 MosDNS 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockmosdnslite.txt
-# Version: 20261211155854-c261015
-# Last modified: 2026/12/11 15:58:54
-# Blocked domains: 6178
+# Version: 20261212092403-d4c5291
+# Last modified: 2026/12/12 09:24:03
+# Blocked domains: 6180
 #
 kwflvcdn.000dn.com
 008k.com
@@ -791,7 +791,6 @@ tr.email.archiexpo.com
 a.armystar.com
 trk.arozone.cn
 arpun.com
-asistenciabancaria.click
 aspwg.cn
 aswlx.cn
 asyn.cn
@@ -1014,6 +1013,7 @@ h.baminw.cn
 j.baminw.cn
 n.baminw.com.cn
 q.baminw.com.cn
+log.banjixiaoguanjia.com
 sentry.banjixiaoguanjia.com
 banmamedia.com
 midinfo.baofeng.com
@@ -1027,7 +1027,6 @@ bbbazlp.cn
 bbcoe.cn
 event.bblmw.com
 perf.bblmw.com
-aawwf.hkg.bcebos.com
 ad-ops.cdn.bcebos.com
 baiducom.bj.bcebos.com
 bjh-pixel.cdn.bcebos.com
@@ -1060,7 +1059,6 @@ smetrics.beatsbydre.com
 smetrics.beatsbydre.com.cn
 beelife.top
 beizi.biz
-beneficiosplus.click
 smetrics.benefitcosmetics.com.cn
 bengbeng.com
 benyuanbaina.com
@@ -1129,6 +1127,7 @@ bootcss.com
 vstat.borderlessbd.com
 boryin.net
 noyvyv.bosonshop.com
+bowo666.com
 breitling.net.cn
 bs2site.at
 bsccdn.net
@@ -1179,7 +1178,6 @@ pushmsg.camera360.com
 stratus.campaign-image.com.cn
 zc1.campaign-view.com.cn
 count.candou.com
-canjederecompensas.click
 telemetry.canva.cn
 caomeixz7.xyz
 capcap621.cn
@@ -1323,6 +1321,7 @@ bkt.clouddn.com
 advertise.cloudlinks.cn
 cloudtask.cn
 log.cmbchina.com
+metric-sz.ccd.cmbchina.com
 cmbkgmx.cn
 lcf.cmplay.cmcm.com
 dubapkg.cmcmcdn.com
@@ -1348,7 +1347,6 @@ cnhualing.com
 cnlink8.com
 rf.cnlongshou.com
 hmjs.cnmo-img.com.cn
-webcert.cnmstl.net
 smuc.cnnfootballclub.com
 adp.cnool.net
 clickcount.cnool.net
@@ -1414,6 +1412,7 @@ bdu1.coozhi.cn
 coreldrawchina.com
 sentry.coros.com
 sentry-v2.coros.com
+correoas.bond
 coumie.top
 cp7iys8fp.com
 cpanclean.cn
@@ -1593,7 +1592,6 @@ metrics1-drcn-dt-dbankcloud-cn.gere.dbankedge.cn
 adx-dre-op-hicloud-com-dre.appacc.dbankedge.net
 engine.dcad01.com
 xcx.dcad01.com
-ddapp.cn
 trackercollect.ddxq.mobi
 trackerfeed.ddxq.mobi
 dealmart-eu.shop
@@ -1752,6 +1750,7 @@ vupload.duowan.com
 a-cn.duoyi.com
 adsmis.duxiaoman.com
 analytics-api.dvdfab.cn
+sentry.dvdfab.cn
 servo-report.dvdfab.cn
 dvoazsr.bond
 dvtednm.cn
@@ -2137,6 +2136,7 @@ hnjgdl.geps.glodon.com
 1.glook.cn
 sensorsdata.glowapp.vip
 l.glrcy.cn
+gls-gromup.click
 gls-gronup.click
 glwxw.net
 cpux.gmud.top
@@ -2774,7 +2774,6 @@ wan.ngx.bdy.gray.jcss.iyunxiao.com
 adapi.izuiyou.com
 adstat.izuiyou.com
 jab88.com
-jaccsz.com
 eventlog.jackpot.de
 a3.jandan.net
 japps.cn
@@ -2806,7 +2805,6 @@ mapi.m.jd.com
 mars.jd.com
 mercury.jd.com
 mllog.jd.com
-nfa.jd.com
 orbit.jd.com
 policy.jd.com
 sgm-w.jd.com
@@ -2840,6 +2838,7 @@ ad.open.api.jihuoniao.com
 target.ads.jihuoniao.com
 wuliao.jingyanben.com
 adx-api.jinmo.tech
+www.jipinyouwu.com
 jiuyuntian3.cn
 jjyx.com
 jknrwe.cn
@@ -2910,7 +2909,6 @@ gateway-bugly.ke.com
 kefuzixun.cn
 kefuzixun.net
 analytic.kenhub.cn
-keydot.net
 elq.keysight.com.cn
 sandbox-elq.keysight.com.cn
 kf4kwomxhl.com
@@ -3136,6 +3134,7 @@ banana.le.com
 cherry.le.com
 stat.le.com
 ld-analytics.leadongcdn.com
+ledger-nano.com
 ledger.net.cn
 ads-api-o.api.leiniao.com
 ctv-ads.api.leiniao.com
@@ -3591,6 +3590,7 @@ ad-1258444056.cos.accelerate.myqcloud.com
 adstore-1252524079.file.myqcloud.com
 adstore-index-1252524079.file.myqcloud.com
 app-artifacts-1305923417.cos.ap-guangzhou.myqcloud.com
+bj5y6-0f-9h4-9fgg4-1324992141.cos.ap-bangkok.myqcloud.com
 crashsight-logs-1258344700.cos.ap-shanghai.myqcloud.com
 crashsight-logs-1319323203.cos.accelerate.myqcloud.com
 dianying-1304791696.cos.ap-shanghai.myqcloud.com
@@ -3843,7 +3843,6 @@ pop800.com
 i.popincdn.com
 prod-uk-online-sentry.popmart.com
 fp-it-acc.portal101.cn
-portaldepuntos.click
 webtrack.pospal.cn
 gengxin.poxiaowy.com
 log.cs.pp.cn
@@ -4094,7 +4093,6 @@ safebrowsing.urlsec.qq.com
 scdown.qq.com
 sdkconfig.video.qq.com
 sdksp.video.qq.com
-sec.video.qq.com
 sentry.qt.qq.com
 show-msgch.qq.com
 sngapm.qq.com
@@ -5392,6 +5390,7 @@ vwe5pjt0jq.com
 vwkhdi.cn
 vx2tbw9xin.com
 vxhsj.cn
+vzvvifw.cn
 w8.com.cn
 w97nv5ibv4.com
 tongdun-fingerprint.walmartmobile.cn
@@ -5451,6 +5450,7 @@ ads.welltalky.cn
 code.wenbanzhu.com
 wenxuemi6.com
 ad.weplayer.cc
+bugly.weplayer.cc
 crosspromotion.weplayer.cc
 count.west263.com
 crashsight.wetest.net
@@ -5590,7 +5590,6 @@ xhyktech.com
 cdn.xianchengyou.com
 xianshangzixun.com
 xianshangzixun.net
-xianzhice.com
 xiaobaixitong.com
 cdn.xiaoduoai.com
 adx.xiaodutv.com
@@ -5680,6 +5679,7 @@ tracker.xiaomixiaoai.com
 statistic.xiaoxiezi886.cn
 xiaoxiuapp.com
 xiaoyange.cn
+log.xiaoyi.com
 log.eu.xiaoyi.com
 log.us.xiaoyi.com
 ad-sdk.altamob.xiaoying.co
@@ -5735,6 +5735,7 @@ xmywlyh.cn
 xn--2qu92fhtxsxexqab.xn--fiqs8s
 xn--2qux23cwrdmnaz3gj3w.xn--fiqs8s
 xn--2ss830adjbqy7h.xn--fiqs8s
+xn--jc2a749bpa.com
 xn--m7r781dz66a.cn
 xn--wxtr9fwyxk9c.xn--fiqs8s
 xn--wxtr9fwyxk9co4hbua.xn--fiqs8s
@@ -5877,6 +5878,7 @@ yncjsc.cn
 ad123.ynet.com
 m.ynhuya.cn
 analytics.ynu.edu.cn
+ynztzh.com
 yodo1.com
 ocd.yodo1api.com
 olc.yodo1api.com
