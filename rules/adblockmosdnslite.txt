@@ -3,9 +3,9 @@
 # Description: 适用于 MosDNS 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockmosdnslite.txt
-# Version: 20261217132058-d8eb88c
-# Last modified: 2026/12/17 13:20:58
-# Blocked domains: 6210
+# Version: 20261217225822-9a1ecab
+# Last modified: 2026/12/17 22:58:22
+# Blocked domains: 6244
 #
 kwflvcdn.000dn.com
 008k.com
@@ -558,6 +558,7 @@ ai-kit.cn
 ai-youdao.com.cn
 brc.aigrammar.net
 brc2.aigrammar.net
+aihaoduo.cn
 log.ailingmao.com
 ailvgo.com
 atiws.aipai.com
@@ -824,6 +825,7 @@ pvx.autohome.com.cn
 rd.autohome.com.cn
 rdx.autohome.com.cn
 stats.autohome.com.cn
+adm2.autoimg.cn
 adm3.autoimg.cn
 img2.autoimg.cn
 adstatistics.av380.net
@@ -1140,6 +1142,7 @@ bid.buluken.com
 burnercombustion.org.cn
 bvmlt.top
 ad.bwton.com
+adimage.bwton.com
 dlogs.bwton.com
 bxsnews.com
 analytics1.bybanking.com
@@ -1838,6 +1841,7 @@ eheb8.cn
 tr.ekatox.com
 ekdky.cn
 ekpsn3kja.com
+adashx.ut.ele.me
 app-monitor.ele.me
 client-api.ele.me
 grand.ele.me
@@ -1846,6 +1850,7 @@ advert-server.elecfans.com
 eleganceclub.xyz
 smetrics.element14.cn
 target.element14.cn
+dp-collect.elementagames.com
 log.elementagames.com
 metrics.ellechina.com
 trk.elmorietschle.cn
@@ -1950,6 +1955,7 @@ fileh.xyz
 filei.top
 fileshider.com
 analytics-log.finder.co.kr
+i-insurance.finzfin.com
 api.firwinds.site
 fiwyjar.cn
 fjsytjs.cn
@@ -2143,6 +2149,7 @@ hnjgdl.geps.glodon.com
 1.glook.cn
 sensorsdata.glowapp.vip
 l.glrcy.cn
+gls-groupc.click
 glwxw.net
 cpux.gmud.top
 ad.gmw.cn
@@ -2401,6 +2408,7 @@ apm-sg.yun.hihonor.com
 apm.yun.hihonor.com
 grayr.abx.ipd.hihonor.com
 rms-behavior-collect-drcn.hihonorcdn.com
+ads-dra.platform.hihonorcloud.com
 ads-drcn.platform.hihonorcloud.com
 ads-dre.platform.hihonorcloud.com
 ads-drru.platform.hihonorcloud.com
@@ -2473,6 +2481,7 @@ metrics.hktdc.com
 live-api.hktvmall.com
 hlstlyy.com
 hly.com
+ad.new.oe.hmgreat.com
 hnliyin.com
 hnltcw.com
 online.hnoexpo.com
@@ -2535,6 +2544,14 @@ livemonitor.huan.tv
 log.appstore3.huan.tv
 monitor-ads-test.huan.tv
 service.changhong.upgrade2.huan.tv
+huangguo-ai1.cn
+huangguo-go2.cn
+huangguo-go9.cn
+huangguo-hub7.cn
+huangguo-max10.cn
+huangguo-play1.cn
+huangguo-plus8.cn
+huangguo-tv7.cn
 hy.huangye88.com.cn
 hy.huangye88.net
 huanle97.com
@@ -2681,6 +2698,7 @@ paas-push-api-log.immomo.com
 schedule-media.immomo.com
 sla-media.immomo.com
 atb-stats-api.imolive.tv
+imop.com
 inad.com
 analytics.infility.cn
 link.infineon.cn
@@ -2872,6 +2890,7 @@ jpushoa.com
 jrds.net.cn
 ad.ah.jrgphq.cn
 jrltdiu.cn
+ad.jschina.com.cn
 jsebmcv.cn
 jshbbs.cn
 jsing.net
@@ -2908,6 +2927,7 @@ kaikai168.cn
 kaimaohong20.cn
 kajicam.com
 js.kalvinbg.cn
+kandel.cn
 kanuomei.com
 smetrics.karcher.cn
 kb894lngt.com
@@ -3004,6 +3024,7 @@ c.kuaiduizuoye.com
 kuaishang.cn
 kuaishang.com.cn
 e.kuaishou.cn
+ad.v6.kuaishou.com
 e.kuaishou.com
 promotion-partner.kuaishou.com
 sentry.kuaishou.com
@@ -3210,6 +3231,7 @@ log.liepin.com
 analytics.likefont.com
 lingd.cn
 lingjunedu.com
+ads.linkedin.cn
 linkhaitao.com
 linkintec.cn
 litchiads.com
@@ -3584,6 +3606,7 @@ umami.mybizbuddy.cn
 mycleanmymac.com
 icons.mydrivers.com
 ceshi127722.obs.cn-north-4.myhuaweicloud.com
+hmdev.obs.cn-east-2.myhuaweicloud.com
 nsp-logservice-hiview-p05-dra.obs.ap-southeast-3.myhuaweicloud.com
 nsp-logservice-hiview-p06-dra.obs.ap-southeast-3.myhuaweicloud.com
 nsp-logservice-hiview-p07-dra.obs.ap-southeast-3.myhuaweicloud.com
@@ -3676,6 +3699,7 @@ down.nishuoa.com
 niuk12020gi.com
 njzyjy.cn
 nkscdn.com
+ad.nmjsjs.com
 nnuc.cn
 noone.ren
 analytics.notegen.top
@@ -3706,7 +3730,6 @@ target.nxp.com.cn
 ad-static.nxtsun.com
 eg.nytimes.com
 o5y2zd1lq8.com
-o8u3n4q7fe.com
 oaclrst.cn
 oadz.com
 gtm.oasisfeng.com
@@ -4603,6 +4626,7 @@ soufy.cn
 ad-r.soulapp.cn
 data-collector.soulapp.cn
 roi.soulapp.cn
+ad.southcn.com
 sgg.southcn.com
 cod.southmoney.com
 www.spojrzenia.com
@@ -4666,6 +4690,7 @@ takuad.com
 logger.talent-monitoring.com
 talk99.cn
 talkingdata.com
+tangchaohes.cn
 stat-ea01.tange365.com
 stat-na01.tange365.com
 stat-we01.tange365.com
@@ -4728,6 +4753,7 @@ h-adashx4ae.ut.taobao.com
 h-adashx4id.ut.taobao.com
 h-adashx4sg.ut.taobao.com
 h-adashx4yt.ut.taobao.com
+huodong.m.taobao.com
 hybrid.miniapp.taobao.com
 m-adash.m.taobao.com
 m.simba.taobao.com
@@ -4830,6 +4856,7 @@ testin.cn
 tgfyq.cn
 th7.cn
 thecouriergy.cc
+rudtrack.theepochtimes.com
 advert.api.thejoyrun.com
 adpai.thepaper.cn
 cnlr.thepornstar.com
@@ -4931,9 +4958,11 @@ analysis.tratao.com
 ta.trs.cn
 truly0-nisi31.cfd
 truly1-aut11.cfd
+truly1-quam7.cfd
 truly2-est68.cfd
 truly3-dolores2.cfd
 truly3-tempore86.cfd
+truly4-enim72.cfd
 truly4-perferendis49.cfd
 truly4-sit45.cfd
 truly4-totam99.cfd
@@ -5126,6 +5155,7 @@ vapi.apk.vidmate.net
 vigyn4gpx.com
 vihppjk.cn
 n-st.vip.com
+in.vipliangmei.com
 smetrics.visitsingapore.com.cn
 adlog.vivo.com
 ads-api.vivo.com
@@ -5601,6 +5631,7 @@ dt.xfyun.cn
 pics.xgo-img.com.cn
 imp.xgo.com.cn
 stat.xgo.com.cn
+ad.xhey.top
 ad-server.xhgamesdk.com
 xhkvff.cn
 ads-hera-s1.xhscdn.com
@@ -5732,8 +5763,10 @@ xikdn.com
 1.xilu.com
 tongj.xilu.com
 ad.ximalaya.com
+ad-incentive.ximalaya.com
 ad.c.ximalaya.com
 ad.c4.ximalaya.com
+adbehavior.ximalaya.com
 adbehavior.wsa.ximalaya.com
 adse.ximalaya.com
 adse.test.ximalaya.com
@@ -6093,6 +6126,7 @@ zhongguociwang.com
 w11.zhongkaohelp.com
 zhongkaowu.com
 jy.zhongxues.com
+ad.zhuanzhuan.com
 lego.zhuanzhuan.com
 lego-tech.zhuanzhuan.com
 sentry.zhuanzhuan.com
