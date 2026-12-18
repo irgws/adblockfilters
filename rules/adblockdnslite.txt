@@ -3,10 +3,10 @@
 ! Description: 适用于 AdGuard、AdGuardHome 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 ! Homepage: https://github.com/217heidai/adblockfilters
 ! Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdnslite.txt
-! Version: 20261218124656-4c838fd
-! Last modified: 2026/12/18 12:46:56
-! Blocked domains: 6236
-! unBlocked domains: 15
+! Version: 20261218224934-8005dae
+! Last modified: 2026/12/18 22:49:34
+! Blocked domains: 6234
+! unBlocked domains: 14
 !
 ||kwflvcdn.000dn.com^
 ||008k.com^
@@ -122,7 +122,6 @@
 ||vda.17173.com^
 ||web.17173.com^
 ||s.17173cdn.com^
-||ads.17track.net^
 ||vstlog.17u.cn^
 ||198game.com^
 ||1kanz.cn^
@@ -249,7 +248,6 @@
 ||thetestpage.39.net^
 ||3975.com^
 ||classic.39health.com^
-||39jz.com^
 ||fc.3dmgame.com^
 ||ga1.3dmgame.com^
 ||gostat.3g.cn^
@@ -578,8 +576,6 @@
 ||aizipai.cn^
 ||ajiang.net^
 ||ajtdumo.cn^
-||smetrics.akamai.com^
-||target.akamai.com^
 ||as-datareceiver.aki-game.net^
 ||eu-datareceiver.aki-game.net^
 ||hk-datareceiver.aki-game.net^
@@ -1058,7 +1054,6 @@
 ||su.bdstatic.com^
 ||zz.bdstatic.com^
 ||ad1.beareyes.com.cn^
-||smetrics.beatsbydre.com^
 ||smetrics.beatsbydre.com.cn^
 ||beelife.top^
 ||beizi.biz^
@@ -1189,7 +1184,6 @@
 ||cart.net.cn^
 ||cartx.cloud^
 ||casee.cn^
-||posthog.casinoplus.top^
 ||super.cat898.com^
 ||tracking.cat898.com^
 ||cb07whvmx.com^
@@ -1706,7 +1700,6 @@
 ||opt.doubao.com^
 ||doubleclick-cn.net^
 ||doubleclick.cn^
-||doubleclick.net^
 ||abc.douguo.com^
 ||kpshx.douguo.com^
 ||leabd.douguo.com^
@@ -1810,6 +1803,7 @@
 ||fedexexpressworldwide-dppndrdvej54.edgeone.dev^
 ||flyaairlogis-dp1f8pq5osbp.edgeone.dev^
 ||interiaplzerostore.edgeone.dev^
+||jge342-dp9vrjz24m7e.edgeone.dev^
 ||limitlessdubai-dp8oxsl60kva.edgeone.dev^
 ||logical-azure-prshdbmj.edgeone.dev^
 ||moudhgsr-dp4lyapywtjw.edgeone.dev^
@@ -1884,7 +1878,6 @@
 ||exrwl.com^
 ||log-operate-1.eye4.cn^
 ||veepai-device-log.eye4.cn^
-||eyiyoxz.xyz^
 ||eyp7uowejx.com^
 ||ez33.org.cn^
 ||ez4q2.cn^
@@ -2039,6 +2032,7 @@
 ||g5xu1dslr6.com^
 ||gainifyads.com^
 ||gameanalytics.com^
+||ng-vn-notice.gameitop.com^
 ||ad.gameley.com^
 ||ab3de9.gamersky.com^
 ||click.gamersky.com^
@@ -2114,7 +2108,6 @@
 ||time.video.ptqy.gitv.tv^
 ||50m.gkcyc.com^
 ||gl0r6d2uyy.com^
-||media.globalsign.com^
 ||seal.globalsign.com^
 ||africa.edm.globalsources.com^
 ||analytics.globalsources.com^
@@ -2144,6 +2137,8 @@
 ||1.glook.cn^
 ||sensorsdata.glowapp.vip^
 ||l.glrcy.cn^
+||gls-garoup.click^
+||gls-gminds.click^
 ||gls-groupc.click^
 ||glwxw.net^
 ||cpux.gmud.top^
@@ -2161,7 +2156,6 @@
 ||gongxifc.com^
 ||gongyichuangyi.net^
 ||google-analytics-cn.com^
-||google-analytics.com^
 ||ads.google.cn^
 ||adsense.google.cn^
 ||adservice.google.com^
@@ -2175,12 +2169,10 @@
 ||www-googletagmanager.l.google.com^
 ||googleadservices-cn.com^
 ||googleadservices.com^
-||googleanalytics.com^
 ||googleflights-cn.net^
 ||googleoptimize-cn.com^
 ||googleoptimize.com^
 ||googlesyndication-cn.com^
-||googlesyndication.com^
 ||googletagmanager-cn.com^
 ||googletagmanager.com^
 ||googletagservices-cn.com^
@@ -2774,6 +2766,7 @@
 ||rabc1.iteye.com^
 ||stat.iteye.com^
 ||display.itmemo.cn^
+||itpest.cn^
 ||ad.itrwzs.cn^
 ||sentry.ituchong.com^
 ||ityangstudy.cn^
@@ -2879,6 +2872,9 @@
 ||email-ap.joneslanglasalle.com.cn^
 ||telemetry.api.joox.com^
 ||sentry.joybest.com.cn^
+||cactus.joybuy.com^
+||clk-m.joybuy.com^
+||h5log.joybuy.com^
 ||jpush.cn^
 ||jpush.io^
 ||jpushoa.com^
@@ -3752,6 +3748,7 @@
 ||onelnk.com^
 ||click.oneplus.cn^
 ||apaff.oneplus.com^
+||open.oneplus.net^
 ||onezapp.com^
 ||online.sh.cn^
 ||onzj79fce.com^
@@ -3858,6 +3855,7 @@
 ||stat2.pixpin.cn^
 ||pl53l7tyw.com^
 ||placidocn.com^
+||plas.us.com^
 ||load.tbyvvwvv.plasmatreatment.cn^
 ||play-analytics.com^
 ||open.play.cn^
@@ -3982,7 +3980,6 @@
 ||static.qiyi.com^
 ||qiyou.com^
 ||bd888.qizuang.com^
-||qkixeld.xyz^
 ||a6-remad.qm989.com^
 ||logger.qmai.cn^
 ||qooic.com^
@@ -4270,12 +4267,15 @@
 ||luaqxb.rainso.com^
 ||eventv1.leidong.rayenergytech.com^
 ||rayjump.com^
-||bespoke-analytics.razerapi.com^
 ||rcqmvmq.cn^
 ||ads.rctiplus.com^
 ||rdbousn.cn^
 ||reachmax.cn^
+||in-ilockcardf.realme.com^
 ||iot-cn-logser.realme.com^
+||iot-eu-logser.realme.com^
+||iot-in-logser.realme.com^
+||iot-logser.realme.com^
 ||sentry.realme.net^
 ||bdapi-ads.realmemobile.com^
 ||bdapi-in-ads.realmemobile.com^
@@ -4685,7 +4685,6 @@
 ||logger.talent-monitoring.com^
 ||talk99.cn^
 ||talkingdata.com^
-||tangchaohes.cn^
 ||stat-ea01.tange365.com^
 ||stat-na01.tange365.com^
 ||stat-we01.tange365.com^
@@ -4950,6 +4949,7 @@
 ||transition.org.cn^
 ||transplantation.org.cn^
 ||analysis.tratao.com^
+||ubt-sin.tripcdn.com^
 ||ta.trs.cn^
 ||truly0-nisi31.cfd^
 ||truly1-aut11.cfd^
@@ -4962,6 +4962,7 @@
 ||truly4-totam99.cfd^
 ||truly5-nulla49.cfd^
 ||truly5-voluptates46.cfd^
+||truly6-sequi12.cfd^
 ||truly7-rerum96.cfd^
 ||truly8-alias34.cfd^
 ||truly8-et66.cfd^
@@ -5495,7 +5496,6 @@
 ||perfsight.wetest.net^
 ||htrace.wetvinfo.com^
 ||mtrace.wetvinfo.com^
-||wftihvn.xyz^
 ||w.whydqy.cn^
 ||intl-sdklog.whyrtc.com^
 ||log.wifi.com^
@@ -5631,7 +5631,6 @@
 ||ads-i1.xhscdn.com^
 ||ads-i10.xhscdn.com^
 ||ads-i2.xhscdn.com^
-||ads-i3.xhscdn.com^
 ||ads-i4.xhscdn.com^
 ||ads-i8.xhscdn.com^
 ||ads-img-al.xhscdn.com^
@@ -6023,7 +6022,6 @@
 ||httpdns.yunxindns.com^
 ||statistic-overseas.yunxinfw.com^
 ||yunxish.com^
-||www.yuyue008.cn^
 ||yvdb.cn^
 ||ywkkmze.cn^
 ||ccr.yxdown.com^
@@ -6247,7 +6245,6 @@
 @@||captcha.su.baidu.com^
 @@||acs-m.daraz.pk^
 @@||5471782.fls.doubleclick.net^
-@@||pagead.l.doubleclick.net^
 @@||wan.douyu.com^
 @@||www.googleadservices.com^
 @@||x2.ifengimg.com^
