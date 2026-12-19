@@ -3,9 +3,9 @@
 # Description: 适用于 hosts 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockhostslite.txt
-# Version: 20261219123919-aa3d038
-# Last modified: 2026/12/19 12:39:19
-# Blocked domains: 6234
+# Version: 20261219215745-c3b8a09
+# Last modified: 2026/12/19 21:57:45
+# Blocked domains: 6240
 #
 127.0.0.1	localhost
 127.0.0.1	localhost.localdomain
@@ -29,7 +29,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	o.027eat.com
 0.0.0.0	036e.cn
 0.0.0.0	0471fcw.com
-0.0.0.0	0538ly.cn
 0.0.0.0	0575bbs.com
 0.0.0.0	sitecount.0577site.com
 0.0.0.0	0597kk.com
@@ -136,6 +135,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	vda.17173.com
 0.0.0.0	web.17173.com
 0.0.0.0	s.17173cdn.com
+0.0.0.0	ads.17track.net
 0.0.0.0	vstlog.17u.cn
 0.0.0.0	198game.com
 0.0.0.0	1kanz.cn
@@ -375,6 +375,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	html.696157.com
 0.0.0.0	6ejvq6ykg2.com
 0.0.0.0	6fm4dcpj31.com
+0.0.0.0	6hejing.cn
 0.0.0.0	6iejd9pk0.com
 0.0.0.0	6iiz8ni96v.com
 0.0.0.0	6jtqdplfz7.com
@@ -868,6 +869,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	tjinit-global-register.babybus.com
 0.0.0.0	ime-ad-reporter.badambiz.com
 0.0.0.0	qmlog.baertt.com
+0.0.0.0	bagletantle.top
 0.0.0.0	advertise.baicizhan.com
 0.0.0.0	events.baicizhan.com
 0.0.0.0	a.baidinet.com
@@ -1032,6 +1034,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	a.baomihua.com
 0.0.0.0	djs.baomihua.com
 0.0.0.0	resource.baomihua.com
+0.0.0.0	baracass.com
 0.0.0.0	bartender.cc
 0.0.0.0	telemetry-in.battlenet.com.cn
 0.0.0.0	baycode.cn
@@ -1075,6 +1078,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	benyuanbaina.com
 0.0.0.0	ads.bestads.com
 0.0.0.0	bestnameshop.cn
+0.0.0.0	bridge.beteen.tech
 0.0.0.0	betterzipcn.com
 0.0.0.0	betylife.com
 0.0.0.0	beyondcompare.cc
@@ -1684,7 +1688,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	posthog.casinoplus.top.eo.dnse3.com
 0.0.0.0	akamai-apigateway-gio-analytics.tesla.cn.eo.dnse4.com
 0.0.0.0	7zip.top.pages.dnsoe4.com
-0.0.0.0	freeotp.cn.pages.dnsoe4.com
 0.0.0.0	nanazip.cn.pages.dnsoe4.com
 0.0.0.0	autohotkey.top.pages.dnsoe5.com
 0.0.0.0	beacon.cdn.qq.com.cdn.dnsv1.com
@@ -1868,6 +1871,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	eap.enorth.com.cn
 0.0.0.0	eap.big5.enorth.com.cn
 0.0.0.0	js.entm.top
+0.0.0.0	jquery.envi-met.com.cn
 0.0.0.0	eoyqzzk.cn
 0.0.0.0	epaes.com.cn
 0.0.0.0	eqlidke.cn
@@ -2082,6 +2086,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	getui.cn
 0.0.0.0	getui.com
 0.0.0.0	biz.gexing.com
+0.0.0.0	ggai12180cp.com
 0.0.0.0	gggg5.com
 0.0.0.0	ggmm777.com
 0.0.0.0	ghost8.cn
@@ -2294,6 +2299,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	fingerprint-upload.hellobike.com
 0.0.0.0	getsentry-api.hellotalk8.com
 0.0.0.0	wwce.hellowortnm.cn
+0.0.0.0	sober.hely.tech
 0.0.0.0	itv.hexun.com
 0.0.0.0	utrack.hexun.com
 0.0.0.0	appconf.heytapdownload.com
@@ -2703,7 +2709,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	inad.com
 0.0.0.0	analytics.infility.cn
 0.0.0.0	link.infineon.cn
-0.0.0.0	wol-user-analytics.infoplaza.workers.dev
 0.0.0.0	trk.ingersollrandproducts.cn
 0.0.0.0	umami.ikxin.com.a1.initdd.com
 0.0.0.0	trk-esa-ob-sgp-gs-trickcal.bilibiligame.net.a1.initxa.com
@@ -3757,6 +3762,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	okhan.net
 0.0.0.0	okmgy.cn
 0.0.0.0	analytics.okorder.com
+0.0.0.0	okvipbacklink.com
 0.0.0.0	oldulgk.cn
 0.0.0.0	oneapm.com
 0.0.0.0	onelnk.com
@@ -4805,8 +4811,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	httpdns.danuoyi.tbcache.com
 0.0.0.0	g.tbcdn.cn
 0.0.0.0	a1.tbuz.com.cn
-0.0.0.0	tc-conieer.com
-0.0.0.0	tchkcc.cn
 0.0.0.0	sg.tdatamaster.com
 0.0.0.0	tdataspace.com
 0.0.0.0	site.tdk.cn
@@ -4861,7 +4865,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	akamai-apigateway-gio-analytics.tesla.cn
 0.0.0.0	akamai-apigateway-sentry.tesla.cn
 0.0.0.0	testin.cn
-0.0.0.0	tgfyq.cn
 0.0.0.0	th7.cn
 0.0.0.0	thecouriergy.cc
 0.0.0.0	rudtrack.theepochtimes.com
@@ -4966,6 +4969,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	ubt-sin.tripcdn.com
 0.0.0.0	ta.trs.cn
 0.0.0.0	truly0-nisi31.cfd
+0.0.0.0	truly0-sit7.cfd
 0.0.0.0	truly1-aut11.cfd
 0.0.0.0	truly1-quam7.cfd
 0.0.0.0	truly2-est68.cfd
@@ -4979,6 +4983,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	truly6-sequi12.cfd
 0.0.0.0	truly7-rerum96.cfd
 0.0.0.0	truly8-alias34.cfd
+0.0.0.0	truly8-aut75.cfd
 0.0.0.0	truly8-et66.cfd
 0.0.0.0	truly9-blanditiis50.cfd
 0.0.0.0	truly9-est42.cfd
@@ -5645,6 +5650,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	ads-i1.xhscdn.com
 0.0.0.0	ads-i10.xhscdn.com
 0.0.0.0	ads-i2.xhscdn.com
+0.0.0.0	ads-i3.xhscdn.com
 0.0.0.0	ads-i4.xhscdn.com
 0.0.0.0	ads-i8.xhscdn.com
 0.0.0.0	ads-img-al.xhscdn.com
@@ -5900,7 +5906,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	oimagec8.ydstatic.com
 0.0.0.0	bdm.ye-su.cn
 0.0.0.0	ir.mail.yeah.net
-0.0.0.0	abc.yebaike.com
 0.0.0.0	logs-bigdata.yeehaw.com.cn
 0.0.0.0	a.yellowurl.cn
 0.0.0.0	yeql3hzbd.com
@@ -6036,6 +6041,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	httpdns.yunxindns.com
 0.0.0.0	statistic-overseas.yunxinfw.com
 0.0.0.0	yunxish.com
+0.0.0.0	www.yuyue008.cn
 0.0.0.0	yvdb.cn
 0.0.0.0	ywkkmze.cn
 0.0.0.0	ccr.yxdown.com

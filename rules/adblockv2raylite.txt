@@ -3,9 +3,9 @@
 # Description: 适用于 V2ray、Xray 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockv2raylite.txt
-# Version: 20261219123920-aa3d038
-# Last modified: 2026/12/19 12:39:20
-# Blocked domains: 6234
+# Version: 20261219215746-c3b8a09
+# Last modified: 2026/12/19 21:57:46
+# Blocked domains: 6240
 #
 kwflvcdn.000dn.com @ads
 008k.com @ads
@@ -14,7 +14,6 @@ img.0279.net @ads
 o.027eat.com @ads
 036e.cn @ads
 0471fcw.com @ads
-0538ly.cn @ads
 0575bbs.com @ads
 sitecount.0577site.com @ads
 0597kk.com @ads
@@ -121,6 +120,7 @@ stat.v.17173.com @ads
 vda.17173.com @ads
 web.17173.com @ads
 s.17173cdn.com @ads
+ads.17track.net @ads
 vstlog.17u.cn @ads
 198game.com @ads
 1kanz.cn @ads
@@ -360,6 +360,7 @@ kl.67it.com @ads
 html.696157.com @ads
 6ejvq6ykg2.com @ads
 6fm4dcpj31.com @ads
+6hejing.cn @ads
 6iejd9pk0.com @ads
 6iiz8ni96v.com @ads
 6jtqdplfz7.com @ads
@@ -853,6 +854,7 @@ tjinit-event.babybus.com @ads
 tjinit-global-register.babybus.com @ads
 ime-ad-reporter.badambiz.com @ads
 qmlog.baertt.com @ads
+bagletantle.top @ads
 advertise.baicizhan.com @ads
 events.baicizhan.com @ads
 a.baidinet.com @ads
@@ -1017,6 +1019,7 @@ ploy.baofeng.net @ads
 a.baomihua.com @ads
 djs.baomihua.com @ads
 resource.baomihua.com @ads
+baracass.com @ads
 bartender.cc @ads
 telemetry-in.battlenet.com.cn @ads
 baycode.cn @ads
@@ -1060,6 +1063,7 @@ smetrics.benefitcosmetics.com.cn @ads
 benyuanbaina.com @ads
 ads.bestads.com @ads
 bestnameshop.cn @ads
+bridge.beteen.tech @ads
 betterzipcn.com @ads
 betylife.com @ads
 beyondcompare.cc @ads
@@ -1669,7 +1673,6 @@ tracking.ksztone.com.eo.dnse2.com @ads
 posthog.casinoplus.top.eo.dnse3.com @ads
 akamai-apigateway-gio-analytics.tesla.cn.eo.dnse4.com @ads
 7zip.top.pages.dnsoe4.com @ads
-freeotp.cn.pages.dnsoe4.com @ads
 nanazip.cn.pages.dnsoe4.com @ads
 autohotkey.top.pages.dnsoe5.com @ads
 beacon.cdn.qq.com.cdn.dnsv1.com @ads
@@ -1853,6 +1856,7 @@ iqiyim.adtrack.enlightent.cn @ads
 eap.enorth.com.cn @ads
 eap.big5.enorth.com.cn @ads
 js.entm.top @ads
+jquery.envi-met.com.cn @ads
 eoyqzzk.cn @ads
 epaes.com.cn @ads
 eqlidke.cn @ads
@@ -2067,6 +2071,7 @@ gepush.com @ads
 getui.cn @ads
 getui.com @ads
 biz.gexing.com @ads
+ggai12180cp.com @ads
 gggg5.com @ads
 ggmm777.com @ads
 ghost8.cn @ads
@@ -2279,6 +2284,7 @@ heima8.com @ads
 fingerprint-upload.hellobike.com @ads
 getsentry-api.hellotalk8.com @ads
 wwce.hellowortnm.cn @ads
+sober.hely.tech @ads
 itv.hexun.com @ads
 utrack.hexun.com @ads
 appconf.heytapdownload.com @ads
@@ -2688,7 +2694,6 @@ imop.com @ads
 inad.com @ads
 analytics.infility.cn @ads
 link.infineon.cn @ads
-wol-user-analytics.infoplaza.workers.dev @ads
 trk.ingersollrandproducts.cn @ads
 umami.ikxin.com.a1.initdd.com @ads
 trk-esa-ob-sgp-gs-trickcal.bilibiligame.net.a1.initxa.com @ads
@@ -3742,6 +3747,7 @@ ojmv.cn @ads
 okhan.net @ads
 okmgy.cn @ads
 analytics.okorder.com @ads
+okvipbacklink.com @ads
 oldulgk.cn @ads
 oneapm.com @ads
 onelnk.com @ads
@@ -4790,8 +4796,6 @@ error.taobao.com.danuoyi.tbcache.com @ads
 httpdns.danuoyi.tbcache.com @ads
 g.tbcdn.cn @ads
 a1.tbuz.com.cn @ads
-tc-conieer.com @ads
-tchkcc.cn @ads
 sg.tdatamaster.com @ads
 tdataspace.com @ads
 site.tdk.cn @ads
@@ -4846,7 +4850,6 @@ answers.teradata.com.cn @ads
 akamai-apigateway-gio-analytics.tesla.cn @ads
 akamai-apigateway-sentry.tesla.cn @ads
 testin.cn @ads
-tgfyq.cn @ads
 th7.cn @ads
 thecouriergy.cc @ads
 rudtrack.theepochtimes.com @ads
@@ -4951,6 +4954,7 @@ analysis.tratao.com @ads
 ubt-sin.tripcdn.com @ads
 ta.trs.cn @ads
 truly0-nisi31.cfd @ads
+truly0-sit7.cfd @ads
 truly1-aut11.cfd @ads
 truly1-quam7.cfd @ads
 truly2-est68.cfd @ads
@@ -4964,6 +4968,7 @@ truly5-voluptates46.cfd @ads
 truly6-sequi12.cfd @ads
 truly7-rerum96.cfd @ads
 truly8-alias34.cfd @ads
+truly8-aut75.cfd @ads
 truly8-et66.cfd @ads
 truly9-blanditiis50.cfd @ads
 truly9-est42.cfd @ads
@@ -5630,6 +5635,7 @@ ads-hera-s1.xhscdn.com @ads
 ads-i1.xhscdn.com @ads
 ads-i10.xhscdn.com @ads
 ads-i2.xhscdn.com @ads
+ads-i3.xhscdn.com @ads
 ads-i4.xhscdn.com @ads
 ads-i8.xhscdn.com @ads
 ads-img-al.xhscdn.com @ads
@@ -5885,7 +5891,6 @@ oimagec4.ydstatic.com @ads
 oimagec8.ydstatic.com @ads
 bdm.ye-su.cn @ads
 ir.mail.yeah.net @ads
-abc.yebaike.com @ads
 logs-bigdata.yeehaw.com.cn @ads
 a.yellowurl.cn @ads
 yeql3hzbd.com @ads
@@ -6021,6 +6026,7 @@ app.storage.yunvm.com @ads
 httpdns.yunxindns.com @ads
 statistic-overseas.yunxinfw.com @ads
 yunxish.com @ads
+www.yuyue008.cn @ads
 yvdb.cn @ads
 ywkkmze.cn @ads
 ccr.yxdown.com @ads
