@@ -3,9 +3,9 @@
 ! Description: 适用于 AdGuard 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。
 ! Homepage: https://github.com/217heidai/adblockfilters
 ! Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockfilters.txt
-! Version: 20261219042547-a5af963
-! Last modified: 2026/12/19 04:25:47
-! Blocked Filters: 106828
+! Version: 20261219123919-aa3d038
+! Last modified: 2026/12/19 12:39:19
+! Blocked Filters: 106832
 !
 ###AC_ad
 ###AD_160
@@ -50569,6 +50569,7 @@ filtercams.com###bannerFC
 filthybritishporn.com##.bnnr
 fimfiction.net##.sponsor-reminder
 final-fantasy.cc#@#.ad_left
+finance.biggo.com##.AdSlot_container__FaFmg
 finance.eastmoney.com###ContentBody > p[style="text-align:center;"]:has(> a[href^="https://acttg.eastmoney.com/pub/"])
 finance.ettoday.net##.all_news_text1
 finance.ifeng.com###box_img
@@ -92220,6 +92221,7 @@ zzzyk.com###Tinfo
 ||cdn.thejournal.ie/media/hpto/$image
 ||cdn.thejournal.ie/media/hpto/*skin*.png
 ||cdn.thelayoff.com/asc.thelayoff.js
+||cdn.thenewsbox.net/m/impression
 ||cdn.tiesraides.lv/app/viblast/*/lib/vast-client.js
 ||cdn.tiesraides.lv/app/viblast/*/videojs.vast.js
 ||cdn.ttgtmedia.com/cmp/sourcepoint/$script,third-party
@@ -95758,6 +95760,7 @@ zzzyk.com###Tinfo
 ||hartgeld.com/cgi-sys/Count.cgi?
 ||hasbro.com/includes/js/metrics/
 ||hashflare.eu/banners/
+||hashvault.pro^$third-party
 ||haszon.hu/images/banners/
 ||hatarako.net/api/recommend/analyze_logger
 ||hatena.ne.jp/api/log?
@@ -98470,6 +98473,7 @@ zzzyk.com###Tinfo
 ||lucida.su/api/event
 ||luciferdonghua.in/*.html$subdocument,~third-party
 ||ludicer.it/template/checkP.js
+||luigisbox.tech^$third-party
 ||lunhua5.com/images/more.gif
 ||luogu.me/static/anti_block.json
 ||luohxs.com/*/*.kkvvxn

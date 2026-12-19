@@ -3,9 +3,9 @@
 # Description: 适用于 V2ray、Xray 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockv2ray.txt
-# Version: 20261219042548-a5af963
-# Last modified: 2026/12/19 04:25:48
-# Blocked domains: 281228
+# Version: 20261219123920-aa3d038
+# Last modified: 2026/12/19 12:39:20
+# Blocked domains: 281505
 #
 0--d.com @ads
 0-0.fr @ads
@@ -851,6 +851,7 @@ ads.12341234.pl @ads
 123564.com @ads
 bda9ce6462.12360f311a.com @ads
 12365chia.com @ads
+123812.com @ads
 123987.vip @ads
 1239tt.com @ads
 123allergy.com @ads
@@ -1129,6 +1130,7 @@ www.143nchrtl3.com @ads
 matomo.14v.de @ads
 14wcph.org @ads
 14wctoh.org @ads
+150.co.il @ads
 1500m2.com @ads
 1501southmintclt.com @ads
 1508wilshire.com @ads
@@ -1398,7 +1400,6 @@ rredq.1906.shop @ads
 analytics.1909callegari.com @ads
 sst.190a.de @ads
 load.gcrfud.190cc.fr @ads
-190redwin.com @ads
 data.service.1913group.com @ads
 1916sackvillestreet.com @ads
 1916societies.com @ads
@@ -5673,6 +5674,7 @@ t.82comb.net @ads
 82d13cp.82d13c5026bec681fc4dc36a8a80e259ba8555ff.com @ads
 82d36b5fc4.com @ads
 api.82e9c19bff95aa1cacf70dda2c7d1a09e3236717.com @ads
+82f8030784.com @ads
 82luxu4ocgiixbq1lu.cyou @ads
 gtm.82marketing.ro @ads
 82o9v830.com @ads
@@ -5957,6 +5959,7 @@ analytics.8solutions.de @ads
 sst.8t3.com @ads
 8t421f.ru @ads
 8tevgb2z2t2pf9.cyou @ads
+8tfuvqyg24tinqu1eu5tib9fcenoh.cfd @ads
 logs.8thwall.com @ads
 8tjomzqlw.com @ads
 app.8tracks.com @ads
@@ -6283,6 +6286,7 @@ analytics.9brains.de @ads
 tj.9c9c.co @ads
 9cbj41a5.de @ads
 9ck9umcyvt.com @ads
+9ckex7lxg.com @ads
 9cp1.com @ads
 stpgtm.9d.bet.br @ads
 9d4a486df8.com @ads
@@ -6861,6 +6865,7 @@ smetrics.aamotors.com @ads
 sst.aampe.com @ads
 t.aampere.com @ads
 aamsitecertifier.com @ads
+aamtsayh.com @ads
 w548.aamuposti.fi @ads
 aamuvrqoe.digital @ads
 aamzn-cfiboifnsdf.s3.ap-southeast-2.amazonaws.com @ads
@@ -7100,6 +7105,7 @@ abbendblatt.de @ads
 abberantextending.com @ads
 abberantpawnpalette.com @ads
 stape.abbeyalabi.com.br @ads
+abbeybricks.com @ads
 capi.abbeyhousedental.com @ads
 gtm.abbeyneuropsychologyworkshop.com @ads
 abbeyradicalshark.com @ads
@@ -8160,6 +8166,7 @@ analytics.accountinsight.cloud @ads
 track.accountinsight.cloud @ads
 graph.accountkit.com @ads
 accountly.pro @ads
+accountlytic.com @ads
 ads.market.accountnorton.com @ads
 accountnotify.com @ads
 pulse.accountone.io @ads
@@ -8769,7 +8776,6 @@ capig.activeherb.com @ads
 analyticsinhr.activehosted.com @ads
 avworld.activehosted.com @ads
 dk11863350763.activehosted.com @ads
-kindbea48.activehosted.com @ads
 rayjanikowski7199997.activehosted.com @ads
 marketing.activehousing.co.uk @ads
 activeideas.net @ads
@@ -10706,6 +10712,7 @@ pages.visitqatar-dev.test.ajo.adobe.com @ads
 pages.visitqatar-stage.test.ajo.adobe.com @ads
 pandoramedia-mkt-prod1-t.campaign.adobe.com @ads
 podcast.e.adobe.com @ads
+postoffice.adobe.com @ads
 ppg.plaza-premium.test.ajo.adobe.com @ads
 preferences.premierleague.test.ajo.adobe.com @ads
 preferences.ubs.test.ajo.adobe.com @ads
@@ -16851,6 +16858,7 @@ afriroyalaiengine.digital @ads
 afrirykdomx-za.com @ads
 afrirykdomx.net @ads
 afrisynaps.live @ads
+afrisynapse-ai.click @ads
 afrisynapse-ai.co @ads
 afrisynapse-ai.net @ads
 afrisynapseai-tech.com @ads
@@ -17892,6 +17900,7 @@ aidaval.digital @ads
 aidbp.ca @ads
 log.aidc-p2e.com @ads
 piwik.pentaho.aidcvt.com @ads
+aide-assistance.fr @ads
 aide-carte.fr @ads
 aide-centre.fr @ads
 aide-renouvellement.fr @ads
@@ -18483,7 +18492,6 @@ js.aiservice.vn @ads
 lio.aiservice.vn @ads
 nspapi.aiservice.vn @ads
 rec.aiservice.vn @ads
-aishangni.net @ads
 ss.aishawilliamslaw.com @ads
 domain.aishengji.com @ads
 aisi-i4.com @ads
@@ -19277,6 +19285,7 @@ alchemyccinc.com @ads
 alchemymatchesconnections.com @ads
 sgtm.alchemymood.com @ads
 gtm.alchemyorganics.com @ads
+alcinvestment.net @ads
 stape.alcioneabreu.com.br @ads
 api.alcionesantos.com.br @ads
 alclick.com @ads
@@ -19304,6 +19313,7 @@ alcroconawa.com @ads
 sst.alctraining.com.au @ads
 stape.alcubo.com.br @ads
 tr.news.alcyon.com @ads
+alcyonesoftware.com @ads
 alczpohhzjaag.online @ads
 secure.alda1mure.com @ads
 www.alda1mure.com @ads
@@ -21649,6 +21659,7 @@ sst.alyanksa.com @ads
 analytics.alyassersolutions.com @ads
 gtm.alyavelas.com @ads
 alyfdrzipjquz.online @ads
+alyhmndxphhal.website @ads
 stape.alynnegustavo.com.br @ads
 alypacqfieinz.website @ads
 philoxenia.alys.nl @ads
@@ -25882,6 +25893,7 @@ smetrics.aprendedeneumonia.com @ads
 stape.aprendendocomkali.com.br @ads
 gtm.aprendepersonalizados.site @ads
 server.aprenderhoje.com @ads
+apresemboss.click @ads
 wkmvmh.apress.com @ads
 stats.aprestrail.re @ads
 ss.aprgarden.com.br @ads
@@ -26194,6 +26206,7 @@ load.sst.arabon.be @ads
 load.sst.shop.arabon.be @ads
 arabsanfrancisco.com @ads
 arabsewing.com @ads
+arabsex4q.lol @ads
 arabtoons.net @ads
 reklam.arabul.com @ads
 arabweb.biz @ads
@@ -27676,6 +27689,7 @@ asecurebar.com @ads
 asecuritystuff.com @ads
 asecv.xyz @ads
 energy.aseelfoodbd.com @ads
+aseemeui.com @ads
 stape.aseitadosfios.com.br @ads
 metrics.asejaera.fi @ads
 sst.aselfguru.com @ads
@@ -32212,6 +32226,7 @@ qualdnt.b-cdn.net @ads
 qvid2.b-cdn.net @ads
 sdads-img.b-cdn.net @ads
 sp-wukong-tracker.b-cdn.net @ads
+spicybox-generations.b-cdn.net @ads
 spixel.b-cdn.net @ads
 ss-mndsrv.b-cdn.net @ads
 st-fly.b-cdn.net @ads
@@ -33543,6 +33558,7 @@ log.bandi.so @ads
 app.bandimere.com @ads
 go.bandits.com @ads
 tracking.info.bandits.com @ads
+banditsdiallel.rest @ads
 sst.bandjes.nl @ads
 amplitude.bandlab.com @ads
 amplitude-experiment.bandlab.com @ads
@@ -36052,6 +36068,7 @@ track.bekhtir.com @ads
 bekickmohels.com @ads
 bekileti.top @ads
 sgtm.bekkerdans.dk @ads
+bekkowakenspantoon.cyou @ads
 beklefkiom.com @ads
 sgtm.beko.com.tr @ads
 bekoluo.com @ads
@@ -36675,7 +36692,6 @@ ssgtm.bercinda.com @ads
 load.collect.berden.nl @ads
 load.collect.berdendesign.de @ads
 beam.bereach.ai @ads
-beready.org @ads
 smetrics.bereadywith.com @ads
 bereaveundresscrowded.com @ads
 sst.bered.nu @ads
@@ -38115,6 +38131,7 @@ stape01.bgtechacademy.com.br @ads
 bgtee.com @ads
 ads.bgtop.net @ads
 bgtop100.com @ads
+bgtwknxqlpp.com @ads
 bgugeaaizftuv.space @ads
 sgtm.bgv.de @ads
 bgverrhitahtfy.com @ads
@@ -38298,6 +38315,7 @@ analytics.live.bhvr7dtd.com @ads
 analytics.live.bhvrdarkest.com @ads
 load.gegevens.bhvtotaal.nl @ads
 mit.bhw.de @ads
+bhweadgnbihej.space @ads
 bhwgdvpavsfzw.site @ads
 bhwkyiddqyole.space @ads
 bhx4vpuit9.com @ads
@@ -39078,6 +39096,7 @@ billionpet.com @ads
 billionquiz.com @ads
 fcapi.billionsclub.com @ads
 analytics.billionverify.com @ads
+billiver.top @ads
 metric.billmelater.com @ads
 metrics.billmelater.com @ads
 sst.billo.life @ads
@@ -40261,6 +40280,7 @@ h.bj8r7ku483puo91obyev97xcz8mg.cyou @ads
 bj9oo31oomni2o28z.cyou @ads
 bj9zvb5ih.com @ads
 bjakku.com @ads
+bjbaiqiang.cfd @ads
 bjbta.com @ads
 tracking.bjc-media.com @ads
 app.health.bjc.org @ads
@@ -41268,6 +41288,7 @@ dwga.bloon-paris.com @ads
 stape.bloopberry.com @ads
 blooziewear.shop @ads
 analitycs.bloqostudio.com @ads
+blorplastic.xyz @ads
 sst.blossombloemisterij.nl @ads
 stpserver.blossominggifts.com @ads
 track.blossomlabspure.com @ads
@@ -41290,7 +41311,6 @@ bloxreal.com @ads
 bloxstrap.org @ads
 bloxstraplabs.org @ads
 telemetry-stag.bloxtel.com @ads
-bloxtool.lat @ads
 ssgtm.bloxxbanana.com.br @ads
 cache.blozoo.info @ads
 js.blozoo.info @ads
@@ -42535,6 +42555,7 @@ sgtm.bollsen.hu @ads
 sgtm.bollsen.it @ads
 sgtm.bollsen.si @ads
 sgtm.bollsen.sk @ads
+bollyflix8.asia @ads
 bollyocean.com @ads
 stat4.bollywoodhungama.in @ads
 stat5.bollywoodhungama.in @ads
@@ -43441,6 +43462,7 @@ data.bostadskreditfonden.se @ads
 bostadslistan.se @ads
 bostadsportal.se @ads
 bostanciescort34.com @ads
+bostanpralon.shop @ads
 qtcwxwvg.boston-hamburg.de @ads
 rmedia.boston.com @ads
 smetrics.boston.com @ads
@@ -43466,6 +43488,7 @@ bostonwall.com @ads
 gtm.bostrobilas.com @ads
 marketing.bostwick-braun.com @ads
 bosunariv.top @ads
+bosvex.shop @ads
 bot-like.net @ads
 api.botafogofrsocialolimpico.com.br @ads
 botamycos.fr @ads
@@ -44883,6 +44906,7 @@ tracking.brevant.com @ads
 brevardmusic.com @ads
 brevaxis-v240.com @ads
 gtm.breveceramica.com.br @ads
+brevierdelicti.com @ads
 jxwjla.breville-romania.ro @ads
 brevio.pl @ads
 brevioneira-pt.net @ads
@@ -46173,7 +46197,6 @@ analytics.btwifi.com @ads
 btwjqkfjgjorh.site @ads
 btwk1tpcrl8o3g8lbfhf.cyou @ads
 btxxxnav.com @ads
-btyegdte.com @ads
 btyevdkgvcndp.website @ads
 btykkivjzfjsr.online @ads
 btyou.com @ads
@@ -46786,6 +46809,7 @@ zpncs.bunkerkings.com @ads
 analytics.bunkerlinge.org @ads
 s.bunkr.ru @ads
 stats.bunkr.ru @ads
+bunniacoshes.com @ads
 bunniesnymphly.com @ads
 bunningscapple.com @ads
 bunny-net.com @ads
@@ -47703,7 +47727,6 @@ load.ss.bybespoke.com.au @ads
 server.bybest.shop @ads
 monitor-frontend-collector.a.bybit-aws.com @ads
 analytics.byblackeye.com @ads
-byblt.top @ads
 bybnjqlujudhm.site @ads
 bybt-finance.click @ads
 bybukaajlyxju.online @ads
@@ -51986,6 +52009,7 @@ sst.cassaros.fr @ads
 casseaku.cfd @ads
 gtm.cassemirodecoracoes.com.br @ads
 casserole59.top @ads
+cassglutter.com @ads
 stats.cassie.omg.lol @ads
 ff.cassillmotors.com @ads
 cassino-extra-fr.fr @ads
@@ -52380,6 +52404,7 @@ cazzino-slots.fr @ads
 cazzyjbmdvosa.site @ads
 ads.cb-cdn.com @ads
 gtm.cb-group.info @ads
+cb-receive.com @ads
 go.cb-w.com @ads
 cb04a79738e78b806bef7d3f49a21635.com @ads
 cb07whvmx.com @ads
@@ -53296,6 +53321,7 @@ gtmservernovo2stape.celsocestaro.com.br @ads
 metrics.celticarehealthplan.com @ads
 smetrics.celticarehealthplan.com @ads
 tcc.celticroutes.com @ads
+celtismbenny.rest @ads
 edge.celto.dk @ads
 celtra.com @ads
 matomo.celuga.net @ads
@@ -53789,7 +53815,6 @@ app.response.cetera.com @ads
 images.resources.cetera.com @ads
 unique.ceterafinancialspecialists.com @ads
 plans.ceteraretirement.com @ads
-ceterom.sbs @ads
 ss.cetinaskincare.com @ads
 cetma.it @ads
 cetrk.com @ads
@@ -53863,6 +53888,11 @@ api.cfcmateus.com.br @ads
 cfcnirllfjjai.space @ads
 gtm.cfcopasur.com @ads
 cfcwqpwvdtwux.online @ads
+cfd198.cfd @ads
+cfd457.cfd @ads
+cfd621.cfd @ads
+cfd891.cfd @ads
+cfd982.cfd @ads
 sentry10.cfdata.org @ads
 cfdfasdvrrfnj.online @ads
 cfdns.vip @ads
@@ -54386,6 +54416,7 @@ data.chargex.de @ads
 sst.charginginfrastructuresymposium.com @ads
 charhometown.com @ads
 qsjqow.charingworth.com @ads
+chariotsixfoilbumelia.cyou @ads
 analytics.charisma.ir @ads
 sgtm.charisma.ua @ads
 sgtm.charismaatacado.com.br @ads
@@ -54779,6 +54810,7 @@ sst.checkdomain.de @ads
 www.checkdrivers.com @ads
 checkeffect.at @ads
 hc1.checker.in @ads
+checkfn.shop @ads
 checkforcovid19.com @ads
 the.checkfox.de @ads
 checkgdv.vn @ads
@@ -58249,6 +58281,7 @@ clmmhot.com @ads
 clmmvip.com @ads
 clmmvip.net @ads
 clmmz.me @ads
+clmwwmzceoswb.website @ads
 plausible.cln.io @ads
 clnnusgbmqhnr.space @ads
 clnor.com @ads
@@ -60439,6 +60472,7 @@ smetrics.combinedinsurance.com @ads
 combinedresidency.org @ads
 combo-fix.com @ads
 comboapp.com @ads
+combofabraea.com @ads
 combofile4u.click @ads
 api.comboplay.online @ads
 gtm.comborural.com.br @ads
@@ -61337,7 +61371,6 @@ confira.io @ads
 olx.confirm8259901.shop @ads
 data.confirma.fi @ads
 confirmation-advanced-reserv-v6-188767.com @ads
-confirmation-id7544.com @ads
 confirmation-id9375.com @ads
 tr.confirmation.com @ads
 confirmational.com @ads
@@ -62933,8 +62966,6 @@ coronaguideforbusiness.com @ads
 coronagurgeltest.com @ads
 coronaheadsup.com @ads
 coronahelpsouthdakota.com @ads
-coronaheroesvictimfund.com @ads
-coronaheroesvictimsfund.com @ads
 coronaheroesvictmfund.com @ads
 coronaheros.com @ads
 coronahilfmittel.com @ads
@@ -62993,7 +63024,6 @@ coronatom.com @ads
 coronatutoring.com @ads
 coronatypewriters.com @ads
 coronaupdates-zum-hoeren.com @ads
-coronavictimcompensationfund.com @ads
 coronavictimes.net @ads
 coronavictimscompensationfund.com @ads
 coronavirus-apparel.com @ads
@@ -63570,6 +63600,7 @@ countly.cz @ads
 countly.net @ads
 countlyapp.com @ads
 countlyegypt.com @ads
+countlykit.app @ads
 countlytics.com @ads
 countmypage.com @ads
 countnow.de @ads
@@ -66352,6 +66383,7 @@ tags2.cues.ai @ads
 cuescucnipxdt.online @ads
 sst.cuestamenos.com @ads
 baton.cuetv.online @ads
+cuevana3h.lat @ads
 cufcw.com @ads
 track.cufflinkdeals.com @ads
 cugetpartanta.com @ads
@@ -67317,6 +67349,7 @@ cykahax.net @ads
 gtmserver.cykdelic.com @ads
 g.cykelcentermidtjylland.dk @ads
 qeynos.cykelshoppen.dk @ads
+cykifekaponufu.com @ads
 stats.cyknij.com @ads
 cyllynjnimkia.space @ads
 gtm.cylock.tech @ads
@@ -69156,6 +69189,7 @@ dahdlogapdych.site @ads
 webstats.daheim.site @ads
 dahexs.net @ads
 dahhegnmbrdgv.site @ads
+dahhxakbmffeq.site @ads
 builders.dahlsens.com.au @ads
 ssgtm.dahlsgravering.dk @ads
 stape.dahlsgravering.dk @ads
@@ -69324,6 +69358,7 @@ hotwire-widget.dailywire.com @ads
 sp.dailyworld.com @ads
 srepdata.dailyworld.com @ads
 xbmady.daimaru-matsuzakaya.jp @ads
+daimielkibitka.click @ads
 campaign.daimlertruck.com @ads
 matomo.tsac.daimlertruck.com @ads
 sbx.daimlertruck.com @ads
@@ -70159,7 +70194,6 @@ data963.click @ads
 dataacuteintelligent.com @ads
 t.databased.si @ads
 databasegalore.com @ads
-databass.info @ads
 metrics.databasus.com @ads
 rybbit.databasus.com @ads
 databerries.com @ads
@@ -72422,6 +72456,7 @@ demtefwuys.com @ads
 demubi.digital @ads
 ywt.demuze.nl @ads
 sentry.demv-systems.de @ads
+demvutupcbboo.website @ads
 matomo.dena.de @ads
 sst.denaamloterij.nl @ads
 denakop.com @ads
@@ -72741,6 +72776,7 @@ analytics.depth.it @ads
 ad.depthfxwallpaper.com @ads
 depthschokedirected.com @ads
 depthsdeficitunited.com @ads
+depucelaisled.rest @ads
 depucelsurcoat.com @ads
 ni.deputespuszta.qpon @ads
 deputizeeverydayexorcist.com @ads
@@ -74941,6 +74977,7 @@ digitalvermogenengine-com.pages.dev @ads
 reverb.digitalviscosity.com @ads
 rt.digitalwagerwire.com @ads
 marketing.digitalwarehouse.com @ads
+digitalwavesway.com @ads
 digitalwellnesscovid.com @ads
 beacon.digitalwerksautomation.com @ads
 digitalxresults.net @ads
@@ -75745,6 +75782,7 @@ dismayingbemoanassume.com @ads
 dismedessi.casa @ads
 dismisscomplicatedfoolproof.com @ads
 dismisshappenedhasten.com @ads
+dismitflux.com @ads
 server.dismoto.com.br @ads
 stape.disneisanches.com.br @ads
 disnewmuilla.cfd @ads
@@ -76123,6 +76161,7 @@ dividedmidsummer.com @ads
 dividedscientific.com @ads
 dividend-acorvion.com @ads
 dividholdry.com @ads
+dividorea.net @ads
 dividuotaje.com @ads
 api.divinamente.app @ads
 markonah.divinebalimassage.id @ads
@@ -76316,7 +76355,6 @@ djyokoo.com @ads
 djz9es32qen64.cloudfront.net @ads
 dk-authenticator183659.cyou @ads
 dk-byttelseri.com @ads
-dk-fk06231gc.sbs @ads
 a8cv.mai.dk-lab.jp @ads
 data-5ab0f5b45f.dk-online.de @ads
 data-a9dcbfdd12.dk-online.de @ads
@@ -78699,6 +78737,7 @@ isyaux.dr-4ten.com @ads
 a8clk.dr-8.com @ads
 dlyptp.dr-8.com @ads
 kjxxay.dr-air.com @ads
+dr-blanca-mhfscak.work @ads
 matomo.dr-fabian-klein.de @ads
 dr-graudenz.de @ads
 dr-hack.com @ads
@@ -81727,6 +81766,7 @@ info.eagleeyes.com.mx @ads
 info.eagleinvsys.com @ads
 sst.eaglemarketing.nl @ads
 ss.eaglemotorsport.com.br @ads
+eaglepawnoy.store @ads
 online.eaglepi.com @ads
 stat.eagleplatform.com @ads
 gtm.eaglepowerforce.shop @ads
@@ -82308,10 +82348,8 @@ tdf1.easyvoyage.de @ads
 tr.info.easyvoyage.de @ads
 tr.news.easyvoyage.de @ads
 tr.welcome.easyvoyage.de @ads
-easywallet.space @ads
 easywaywellness.com @ads
 easywebsiteanalytics.com @ads
-easywebtdaccess.com @ads
 ssapi.easywedding.me @ads
 analytics.easyworkflows.ai @ads
 uakhc.easyyesoffer.io @ads
@@ -83057,6 +83095,7 @@ ss.ecoya.co.nz @ads
 ss.ecoya.com.au @ads
 ecphasisinfotech.com @ads
 ecpipouvmimkr.site @ads
+ecpjknx5ukywjt89y4zhv.cfd @ads
 analytics.ecpmarketer.com @ads
 ecpms.net @ads
 ecpwiwtrqazdq.site @ads
@@ -84203,6 +84242,7 @@ chgvlw.eider.com @ads
 eidersalias.com @ads
 7mx.eidershop.com @ads
 eulerian.eidershop.com @ads
+eideticappealsoreodon.cfd @ads
 eidolicresigns.cfd @ads
 dx3a-pc-game-metrics.eidos.co.uk @ads
 eidosconsultores.com @ads
@@ -84911,6 +84951,7 @@ server.electrotodo.pt @ads
 smetrics.electrotrade.qa @ads
 link.electrover.se @ads
 test-link.electrover.se @ads
+electrum-app.com @ads
 electrumbuild.com @ads
 electrume.com @ads
 electsauna.com @ads
@@ -86034,7 +86075,6 @@ sentry.emel.tech @ads
 load.gtm.emerald-jw.com @ads
 marketing.emeraldheights.com @ads
 server.emeraldhillscentre.com @ads
-emeraldslots.top @ads
 emeraldtiger.com @ads
 rgpd.emeraude-solaire.com @ads
 stape.emergenciaraiz.com.br @ads
@@ -86484,6 +86524,7 @@ s2448.sc.origins.en25.com @ads
 s46849916.sc.origins.en25.com @ads
 s615419487.sc.origins.en25.com @ads
 s861531437.sc.origins.en25.com @ads
+en46lr1p73iw6l9g6fr.rest @ads
 matomo.ena-schweiz.ch @ads
 osoblx.ena.travel @ads
 todeye.enablecollege.edu.au @ads
@@ -87475,6 +87516,7 @@ ephothuwi.com @ads
 ads.epi.es @ads
 ads.epi.sk @ads
 epibenie.dz @ads
+epic-coded.pro @ads
 epic-drop.net @ads
 ss.epic-escapes.games @ads
 s.epic-kits.com @ads
@@ -87613,6 +87655,7 @@ data.epoch.org.il @ads
 ea.epochbase.com @ads
 server.epochbd.com @ads
 hello.epochpi.com @ads
+epochsmoricewatts.cfd @ads
 ad.epochtimes.com @ads
 stape.black.epochtimesbrasil.com.br @ads
 hide.epochwine.it @ads
@@ -87684,7 +87727,6 @@ afizah.eprice.it @ads
 metrics.eprice.it @ads
 smetrics.eprice.it @ads
 web.news.eprice.it @ads
-eprime-assistance.com @ads
 eprime-facture2.com @ads
 eprime-facture3.com @ads
 eprime-index-renouvellement.com @ads
@@ -88776,6 +88818,7 @@ smetrics.essilor.com @ads
 smetrics.essilorluxottica.com @ads
 smetrics.leonardo.essilorluxottica.com @ads
 analytics.www.essity.com @ads
+essivesurges.cfd @ads
 data-a47d9423c7.esslingen.de @ads
 data-1fbcf6d7f5.esslinger-zeitung.de @ads
 data-fb37a1e7c3.esslinger-zeitung.de @ads
@@ -91674,6 +91717,7 @@ ss.ezemattress.com @ads
 server.ezequielxavier.com.br @ads
 ezertrans.com @ads
 ezexfzek.com @ads
+ezfort.top @ads
 ezgbwivfmqbgl.website @ads
 uvgxhu.ezgif.com @ads
 marketing.ezgovopps.com @ads
@@ -93086,6 +93130,7 @@ farsnails.com @ads
 fartit.com @ads
 load.ss.farumbytorv.dk @ads
 www.faruvclight.com @ads
+farval.pro @ads
 zowovkes.farveland-butikken.dk @ads
 server.farway.com.br @ads
 matomo.farwin.eu @ads
@@ -94046,6 +94091,7 @@ fegekejynewyhe.com @ads
 fegg37mtpm6h55.rest @ads
 cdn.fegivja.com @ads
 fehhashyearto.website @ads
+fehhwrauhfype.site @ads
 utiq.fehmarn24.de @ads
 fehywszbbvlpr.online @ads
 sst.feiandeve.com @ads
@@ -95017,6 +95063,7 @@ micro.workplaceinvesting.fidelity.com @ads
 fctms.fidelitycharitable.org @ads
 fidelitygenerationsmistletoe.com @ads
 smetrics.fidelityinternational.com @ads
+fidelitynexoe.com @ads
 sgtm.fidelizi.com.br @ads
 sgtm.fidelizii.com.br @ads
 dhlou.fidella.org @ads
@@ -95710,7 +95757,6 @@ ec.finchbayhotel.com @ads
 finchbouilli.com @ads
 sgtmdata.finchiusure.com @ads
 finchoiluntainted.com @ads
-fincoinview.info @ads
 fincomenexboost-platform-com.pages.dev @ads
 fincoveary.pro @ads
 capig.find-erhvervsforsikring.dk @ads
@@ -95796,11 +95842,9 @@ tk.findroofupgrade.com @ads
 load.gtm.findroomie.dk @ads
 gtm.findroommate.dk @ads
 finds-girls-junction.com @ads
-findsearchresult.com @ads
 a.findsurfaces.com @ads
 data.findtheirpath.com @ads
 server.findthemd.com @ads
-findtoexplore.com @ads
 stape.findtruecursos.com.br @ads
 findtus.com @ads
 data.mail.findvistaoptical.com @ads
@@ -97390,6 +97434,7 @@ stape.floatpacks.com @ads
 sst.floatplus.com @ads
 s.floatselect.com @ads
 flocchem.com.pe @ads
+flocker.pro @ads
 stats-api.flockler.app @ads
 analytics.flocksafety.com @ads
 api.flocktory.com @ads
@@ -98063,6 +98108,8 @@ fmwjtikjajqrh.website @ads
 fmxanyrochhew.space @ads
 fmxypzzxwlzqg.website @ads
 fn-b2-prd-analytics-app.azurewebsites.net @ads
+fn-code.fun @ads
+fn-codes.info @ads
 fn-pz.com @ads
 link.fn365.co.uk @ads
 fn3qzvrbvemon9bl4.cyou @ads
@@ -98105,6 +98152,7 @@ sanalytics.fnbo.com @ads
 sanalytics.fnbodirect.com @ads
 analytics.fnbolending.com @ads
 sanalytics.fnbolending.com @ads
+fnbonus.com @ads
 analytics.fnbplattevalley.com @ads
 sanalytics.fnbplattevalley.com @ads
 analytics.fnbsd.com @ads
@@ -98115,6 +98163,7 @@ matomo.fnccr.asso.fr @ads
 ads.fnch.ch @ads
 console.fnch.ch @ads
 images.fnch.ch @ads
+fnchecker.xyz @ads
 fndnundtdytuv.space @ads
 fndrsp.net @ads
 analytics.fneno.com @ads
@@ -98126,15 +98175,19 @@ fngjuhuiommfv.online @ads
 fngvepnjonsdl.online @ads
 webanalytics.fnhp.at @ads
 fnhryddxsfvyv.site @ads
+fnhsrjzaemzhi.online @ads
 fnimszzhutvpo.website @ads
 fnjtzyenumtxd.space @ads
 fnjyke44je42x892o7wy2lgxg8.cfd @ads
 fnkazljxdfp.com @ads
 fnkejfbxhvkox.website @ads
+fnkors.com @ads
 fnlahamwmqvzj.space @ads
 fnljh66p79jc8gi6hric6.cyou @ads
+fnlocker.surf @ads
 fnlockr.com @ads
 oms.fnlondon.com @ads
+fnlook.top @ads
 fnlpncdfxwphb.site @ads
 fnltvzs.bond @ads
 metrics.fnmarkets.com @ads
@@ -98152,10 +98205,12 @@ load.sst.fnp.sa @ads
 fnqhhshfbpkwp.site @ads
 fnqinqimbueqv.site @ads
 fnqrrpcctwbjz.site @ads
+fnrate.skin @ads
 fnrrvyypkcckq.online @ads
 fnrvva9u4z.com @ads
 fnrx51ueo.com @ads
 a.fns.ms @ads
+fnscanskins.com @ads
 stape.fnscups.com.br @ads
 fnsdycspg.com @ads
 analytics.fnsouthwest.com @ads
@@ -98163,7 +98218,10 @@ sanalytics.fnsouthwest.com @ads
 fntkjylnahujh.space @ads
 sst.fntpost.com @ads
 track.fntrk.org @ads
+fntstat.com @ads
 fnukacgaytmru.online @ads
+fnval.click @ads
+fnvault.skin @ads
 load.data.fnvhorecabond.nl @ads
 fnvvtwclgdcqr.online @ads
 fnwatzqcpramp.online @ads
@@ -99248,6 +99306,9 @@ server.fortaleceragro.com.br @ads
 api.fortalecimentomasculino.fun @ads
 stape.fortalemdobro.com.br @ads
 fortbeach.com @ads
+fortbox.vip @ads
+fortbuff.top @ads
+fortc.top @ads
 iwikfq.fortcollinskia.com @ads
 forte-fondeza.app @ads
 forte-fondeza.digital @ads
@@ -99274,6 +99335,7 @@ forterendovale-ar.live @ads
 forterendovale-italy.com @ads
 forterendovale.shop @ads
 fortestnow.click @ads
+fortflex.skin @ads
 f23p.forthe23percent.com @ads
 ftc.forthecreators.co @ads
 smetrics.forthedriven.com @ads
@@ -99289,21 +99351,34 @@ lantern.fortinet.com @ads
 metrics.fortinet.com @ads
 nsmetrics.fortinet.com @ads
 smetrics.fortinos.ca @ads
+fortinve.top @ads
 fortirendovanz.pro @ads
 fortissio.com @ads
 analytics.vishalmegamart.p7431838882.fortiwebcloud.net @ads
 matomo.yvelines.fr.p9634809964.fortiwebcloud.net @ads
 load.capi.fortknight.ca @ads
 load.capi.fortknightoptics.com @ads
+fortlogu.live @ads
 fortmacmetalrecycling.com @ads
 b730.fortmorgantimes.com @ads
+fortnit.cv @ads
+fortnite-events.com @ads
+fortnite-infinite.xyz @ads
+fortnite-inifnite.com @ads
+fortnite.center @ads
 tracking.fortnite.com @ads
+fortnite.luxe @ads
 fortnitechat.site @ads
 fortniteformobile.com @ads
+fortnitegif.site @ads
+fortnitevaluer.com @ads
+fortnop.top @ads
 smetrics.fortnumandmason.com @ads
 fortolv.com @ads
 gsc.fortressinsurance.co.uk @ads
+fortskins.sbs @ads
 marketing.fortsmith.org @ads
+fortstater.com @ads
 fortt-rade.com @ads
 forttresorique.digital @ads
 forttresorique.pro @ads
@@ -99404,6 +99479,7 @@ cueohf.forumsrpg.com @ads
 load.analytics.forus.ee @ads
 matomo-acc3.forux.nl @ads
 matomo-prd3.forux.nl @ads
+forval.pro @ads
 matomo.forvaltaren.se @ads
 forvideo.at @ads
 forward-movingcedeof.com @ads
@@ -99807,6 +99883,7 @@ fpvbvoussvxqh.online @ads
 kit.fpvshop.cz @ads
 fpwfkkjyyfncr.online @ads
 fpwwjcyugtakd.online @ads
+fq75yz8rgxw8yu4w7l34t68yu42v6.rest @ads
 fqbazpdbkbvxt.online @ads
 fqboclyjc.com @ads
 fqcbxkvcabybj.online @ads
@@ -99884,6 +99961,7 @@ fr-bigclash.fr @ads
 fr-bigclashcasino.fr @ads
 fr-billionairesp1n.fr @ads
 fr-biogaran.fr @ads
+fr-casea.fr @ads
 fr-casinolab.fr @ads
 fr-casinozer.fr @ads
 fr-cazeus.fr @ads
@@ -100425,6 +100503,7 @@ fredmoresco.com @ads
 ss.fredolsen.com @ads
 metrics.fredperry.com @ads
 statistik.fredrikljung.se @ads
+d.fredrin.com @ads
 tfk.freds-kochschule.com @ads
 sst.fredsgarden.at @ads
 sst.fredsgarden.fr @ads
@@ -101420,6 +101499,7 @@ frtyb.com @ads
 frtyd.com @ads
 t.frtyg.com @ads
 frtyi.com @ads
+frtzxco.bond @ads
 sgtm.fru.pl @ads
 dnryprkw.fruchtalarm.de @ads
 sst.fruchtbar.de @ads
@@ -102614,6 +102694,7 @@ fx8rurzhbf.com @ads
 fxab9iuprt.com @ads
 sst.fxaccademia.com @ads
 fxacyhost.com @ads
+fxalcixuxzpbi.site @ads
 fxavdiifzfjbw.website @ads
 fxayenbztjzdg.website @ads
 fxc5fklv2b43juz3hr35h.cyou @ads
@@ -106531,6 +106612,7 @@ ghrjyouvkdqwu.space @ads
 ghsmiaohdfgxl.space @ads
 ghsnhdmwjklks.website @ads
 ghsnhjk.cn @ads
+ghssnjnbelo.com @ads
 stape.ghsuplementos.com.br @ads
 ghthgfkiomvth.online @ads
 ghtinc.com @ads
@@ -106940,6 +107022,7 @@ giotyo.com @ads
 stape.imersao.giovanegavio.com @ads
 stape.giovannipaganinitrading.com @ads
 capi.gioviyoga.com @ads
+gipacremco.com @ads
 gipehace.digital @ads
 ekgmca.gipfel.ru @ads
 gipfelluxerise.click @ads
@@ -107940,6 +108023,7 @@ gloupa.com @ads
 gloutanacard.com @ads
 umami.glov-solutions.com @ads
 glovedmenaced.shop @ads
+glovesfuran.com @ads
 matomo.glovespro.eu @ads
 sst.glow-bar.de @ads
 matomo.glow-berlin.de @ads
@@ -110338,7 +110422,20 @@ gpt3v-app.org @ads
 gpt3vadipex-software-com.pages.dev @ads
 gpt3vappes.click @ads
 gpt500alora.com @ads
+gpt7h507g.asia @ads
+gpt802p81.asia @ads
 gpt80bitfoxpro.com @ads
+gpt81e6k6.asia @ads
+gpt82otn2.asia @ads
+gpt84kdg6.asia @ads
+gpt867k18.asia @ads
+gpt89tlh8.asia @ads
+gpt8bris4.asia @ads
+gpt8h2a72.asia @ads
+gpt8ng7q8.asia @ads
+gpt8obz12.asia @ads
+gpt8u23u8.asia @ads
+gpt8u9946.asia @ads
 gptai-gb.com @ads
 gptaifinancesoftware.digital @ads
 gptapp3v.digital @ads
@@ -111064,7 +111161,7 @@ srepdata.greenbaypressgazette.com @ads
 sxjfhh.greenbaypressgazette.com @ads
 zzjod.greenbayremodeling.com @ads
 greenbazaar.xyz @ads
-ryrv0j.greenbeanbuddy.com @ads
+greenbeanbuddy.com @ads
 sgtm.greenbeats.de @ads
 ssite.greenbee.com @ads
 greenbids.ai @ads
@@ -112897,6 +112994,7 @@ gtw420.com @ads
 gtwqcejaekvjh.online @ads
 gtydpdpmhrhhu.site @ads
 gtyenqlhhinew.online @ads
+gtzeyma.top @ads
 gtzjkxdwrglzj.online @ads
 gtzsczqtttoqd.site @ads
 cxrfns.gu-global.com @ads
@@ -112985,7 +113083,6 @@ data.gubi.com @ads
 gucci-outlet.cc @ads
 sskering.gucci.com @ads
 guccimenjpsale.com @ads
-gucciparis.fr @ads
 aqc.gucheng.com @ads
 dm.gucheng.com @ads
 guchihyfa.pro @ads
@@ -113644,6 +113741,7 @@ owl.gymme.nl @ads
 chatgpt4.gymmembersnow.co @ads
 load.6wk.gymmembersnow.co @ads
 sst.gymnasiemassan.nu @ads
+gymnurenoilage.com @ads
 data.gymondo.com @ads
 ss.gymplay.de @ads
 ss.gymplay.dk @ads
@@ -113944,6 +114042,7 @@ ea.habitat.net @ads
 udpvah.habitat.net @ads
 sadbmetrics.habitat24.com @ads
 api.habitatconsultorios.com.br @ads
+habitatforhumanity-northshore.com @ads
 habitatmendoza.com @ads
 sadbmetrics.habitatsoft.com @ads
 habitattexture.com @ads
@@ -115384,7 +115483,6 @@ gtm.hashtagcapacitaciones.com @ads
 ss.hashtaggadgetbd.com @ads
 gtm.hashtagtreinamentos.com @ads
 hashtechlimited.com @ads
-hashvault.pro @ads
 hashvelqora.digital @ads
 hashzone.io @ads
 hasianna.com @ads
@@ -115595,6 +115693,9 @@ haveningry.com @ads
 haveningry.pro @ads
 ssd.havenjapan.com @ads
 stats.havenlicht.be @ads
+havenport.cyou @ads
+havenport001.cyou @ads
+havenport003.cyou @ads
 sgtm.havenproperties.ae @ads
 fipkzy.havenshop.com @ads
 gtm.havensmetal.com @ads
@@ -117263,6 +117364,7 @@ sst.heo.com @ads
 pho.heo69.name @ads
 adat.heol.hu @ads
 hephzibahchildrenshomeuganda.org @ads
+hepislot88.co @ads
 measure.hepiyi.com.tr @ads
 ss.hepl.ch @ads
 app.heponda.com @ads
@@ -117618,6 +117720,7 @@ sgtm.hetwoldhuis.nl @ads
 matomo.hetzner.com @ads
 sentry.hetzner.com @ads
 use.hetzner.com @ads
+heuchszelkovareships.cfd @ads
 data-c849cc593c.heuer-dialog.de @ads
 heukmsactivator.com @ads
 metrics.heulnichtrum.de @ads
@@ -118133,6 +118236,7 @@ hfhmqcggyjcne.online @ads
 hfict4e0ff081186.net @ads
 hfjuki.com @ads
 load.sst.hfk-bremen.de @ads
+hfkjmmzposboa.online @ads
 hflaxbnxpcqwq.online @ads
 hfljdidxbksmo.site @ads
 hflpchbqhobkg.website @ads
@@ -119472,6 +119576,18 @@ hmai.jp @ads
 hmarketsonmaskerd.digital @ads
 go.hmart.com @ads
 email.everyonesocial.hmausa.com @ads
+hmav9331.cc @ads
+hmav9332.cc @ads
+hmav9333.cc @ads
+hmav9369.cc @ads
+hmav9371.cc @ads
+hmav9375.cc @ads
+hmav9388.cc @ads
+hmav9393.cc @ads
+hmav9398.cc @ads
+hmav9406.cc @ads
+hmav9410.cc @ads
+hmav9414.cc @ads
 hmbcfccmdpcmg.space @ads
 hmc-analytics-v2-awpnx.ondigitalocean.app @ads
 analytics.hmc-labo.co.jp @ads
@@ -119608,7 +119724,6 @@ sst.ho-br.com @ads
 hm.ho-me.ro @ads
 scsmetrics.ho-mobile.it @ads
 www.hoabridal.com @ads
-hoadeptuoi.com @ads
 hoamitech.com @ads
 hoamt60fa.com @ads
 mkt.hoanghamobile.com @ads
@@ -119781,6 +119896,7 @@ data-b8f9ef66dc.hogapage.de @ads
 rdllxw.hogapage.de @ads
 sst.hogarliving.cl @ads
 data.hogarpeludo.com @ads
+hogarvenecia.com @ads
 hogei.info @ads
 sgtm.hogeschoolrotterdam.nl @ads
 hoggetforfend.com @ads
@@ -119900,6 +120016,7 @@ gtm.holdstorage.co.uk @ads
 holdstory.com @ads
 esuldc.holdup.com.br @ads
 holdworth-gpt.live @ads
+holdworthgpt.com @ads
 holenhw.com @ads
 capi.holenstein-transport.ch @ads
 t.holeshot.se @ads
@@ -120319,6 +120436,8 @@ m1.homeofgolf.com @ads
 marketing.homeofpurdue.com @ads
 sgtm.homeofteak.ch @ads
 track.homeoguru.com @ads
+js.monitor.azure.com.homeonair.net @ads
+measure.office.com.homeonair.net @ads
 trk.homeowner-tips-today.org @ads
 trk.homeownersavesbig.com @ads
 trk.homeownersavingstoday.com @ads
@@ -122057,6 +122176,7 @@ ssgtm.hth.dk @ads
 smetrics.hti-handel.de @ads
 smetric.hti24.pl @ads
 htigdigmhtbtq.site @ads
+htintbxouyagj.space @ads
 htintpa.tech @ads
 smetric.htionlineplus.de @ads
 htirmsdzegmjn.site @ads
@@ -122677,6 +122797,7 @@ goblin.hupu.com @ads
 hupysrriepvxy.online @ads
 huq.io @ads
 huqindustries.co.uk @ads
+huqkkclyxemhp.website @ads
 huranope.com @ads
 tagging.huray.nl @ads
 hurdlerbebloom.rest @ads
@@ -123215,6 +123336,7 @@ trc.hyperxgadgets.com @ads
 hypestat.com @ads
 load.a.hypethedetail.dk @ads
 www.hypetrust.com @ads
+hypex-locker.com @ads
 tnc16-sg.hypic.com @ads
 hypmag.ru @ads
 hypnagogicsoundsuddenly.com @ads
@@ -125267,6 +125389,7 @@ q552.iisalmensanomat.fi @ads
 iisffduwhphnw.online @ads
 sentry.service.iisii.org @ads
 iisipjvxdughv.site @ads
+iislpjvztjpws.website @ads
 load.sst.iittala.com @ads
 iiudqzonbgwtd.site @ads
 iiutq.xyz @ads
@@ -127223,14 +127346,18 @@ infinite-ads.com @ads
 odlfj.infiniteage.com @ads
 xhy.infiniteage.com @ads
 now.infinitecampus.com @ads
+infinitechapter.one @ads
 info.infiniteconnect.com @ads
 trck.eml.infinitedcs.com @ads
 matomo.infinitedetail.eu @ads
 rfvrd.infinitediscs.com @ads
 jgdko.infinitegarden.shop @ads
+infinitelocker.skin @ads
+infinitelocker.top @ads
 blue.infinitemlmsoftware.com @ads
 load.gtm.infiniteoutdoorsusa.com @ads
 analytics.infinitesemijoias.store @ads
+infinitex.top @ads
 metrics.infiniti-bahrain.com @ads
 infiniti-bd.com @ads
 metrics.infiniti-jordan.com @ads
@@ -127304,6 +127431,8 @@ inflectionoverdorenovate.com @ads
 inflectionpointmedia.com @ads
 gtm.infleet.com.br @ads
 inflix.biz @ads
+inflocker.skin @ads
+inflocker.top @ads
 sst.inflowkids.com.br @ads
 infloworchids.com @ads
 sst.inflowsofa.com.br @ads
@@ -128261,7 +128390,6 @@ libjs.inquirerjs.com @ads
 analytics.inquirernetwork.net @ads
 server.inquiresmdc.com @ads
 inquirycucumbersemployed.com @ads
-inquirygrid.com @ads
 inquisitiveinvention.com @ads
 inquisitivewarehouseinsulting.com @ads
 inrd.ru @ads
@@ -129236,6 +129364,7 @@ aonjkj.intermundial.es @ads
 bridge.intermundial.es @ads
 load.bridge.intermundial.it @ads
 load.bridge.intermundial.pt @ads
+internal-analytics-na-us-e1-1-prod-894632035.us-east-1.elb.amazonaws.com @ads
 internal-analytics-na-us-w2-1-prod-1688544259.us-west-2.elb.amazonaws.com @ads
 internal-event-collector-alb-1206827611.eu-west-1.elb.amazonaws.com @ads
 dg.internal-irco.com @ads
@@ -130900,7 +131029,22 @@ ismwhoosis.cfd @ads
 ismwmovapolli.website @ads
 stats.ismyswitchpatched.com @ads
 isn.nl @ads
-isnssdk.com @ads
+dm.isnssdk.com @ads
+h5.isnssdk.com @ads
+hotapi-va.isnssdk.com @ads
+i.isnssdk.com @ads
+i16-tb.isnssdk.com @ads
+ichannel.isnssdk.com @ads
+imapi-sg.isnssdk.com @ads
+log.isnssdk.com @ads
+log-mva.isnssdk.com @ads
+log-tb.isnssdk.com @ads
+mon.isnssdk.com @ads
+open.isnssdk.com @ads
+pangolin16.isnssdk.com @ads
+rtlog.isnssdk.com @ads
+tnc16-alisg.isnssdk.com @ads
+tnc16-useast1a.isnssdk.com @ads
 isnwvcmuobaol.space @ads
 statistics.iso-ev.de @ads
 matomo.iso-gruppe.com @ads
@@ -131074,6 +131218,7 @@ ssr.isuonidelledolomiti.it @ads
 marketing.isusteadfast.com @ads
 isuzi.com @ads
 a8cv.isuzu-rinji.com @ads
+isvatuhojykze.space @ads
 sv.isvn.space @ads
 stats.isvyka.lt @ads
 iswgoktjsknme.space @ads
@@ -133224,6 +133369,7 @@ jdt8.net @ads
 sst.jdtelco.com @ads
 jdufgkfwdygge.site @ads
 jduqbvpaaeyci.site @ads
+jdveivprxztqy.website @ads
 jdvhjqphbpjjd.space @ads
 jdvnpqubqzzae.site @ads
 sgtm.jdwilliams.co.uk @ads
@@ -133649,6 +133795,7 @@ ntaetj.jeulia.co.uk @ads
 xxxssv.jeulia.com @ads
 ad.jeune-independant.net @ads
 jeunesseglobal.com @ads
+jeusousnsdsno.space @ads
 jeutkytrjcfcg.space @ads
 jeux-jetx-fr.fr @ads
 jeux-paris2024.fr @ads
@@ -133889,6 +134036,7 @@ jia183d6v.com @ads
 jiaduoneng.com @ads
 jiajimx.com @ads
 jiajv.net @ads
+jialingzuwu.cfd @ads
 wj.jiancai365.cn @ads
 ads.jianchiapp.com @ads
 jiangmg.com @ads
@@ -134028,6 +134176,7 @@ jink.de @ads
 ss.jink.dk @ads
 jinkads.com @ads
 jinkads.de @ads
+jinkaicheng.cfd @ads
 adx-api.jinmo.tech @ads
 track.jinnyjoes.ch @ads
 kjtcpz.jinnykimcollection.co.kr @ads
@@ -135031,6 +135180,7 @@ analytics-wcms.joins.net @ads
 studio.joinsalut.com @ads
 lkgko.joinshemoves.com @ads
 ss.joinsnooze.com @ads
+joinsoli.com @ads
 joinspaysoutsinfs.com @ads
 ss.joinsprouthealth.com @ads
 load.gtm.joinstratosphere.com @ads
@@ -135649,6 +135799,7 @@ jqsklowxurgbh.online @ads
 jqszhz7wo.com @ads
 jquery-js.com @ads
 jqueryoi.com @ads
+jqufjojdbxshx.online @ads
 jqw4kn6hm82cq132hw35.cyou @ads
 jqwprcbgiohuf.site @ads
 jqwqxdboznygi.online @ads
@@ -137719,11 +137870,12 @@ analytics.kapost.com @ads
 kapotechimble.cyou @ads
 tm.kapow.eu @ads
 ewfarp.kappa.com @ads
+kappafrance.fr @ads
+kappascurrane.rest @ads
 kappatur.shop @ads
 track.kappelimoveis.com.br @ads
 t.kappl-see.com @ads
 t.kappl.com @ads
-analytic.kappok.com @ads
 kaprila.com @ads
 analytics.kapsta.id @ads
 dt.kapstokkendirect.nl @ads
@@ -138344,6 +138496,7 @@ kbwndlwdzdffp.space @ads
 kbxdfexjixibs.online @ads
 kbxukt3mmjflj7vj3t74gw73t.cyou @ads
 kbxutltusende.website @ads
+kbymqkiodvwle.website @ads
 kbz0pwvxmv.com @ads
 kbzdxt.com @ads
 e.kc-education.com @ads
@@ -138917,6 +139070,7 @@ sgtm.keplero.ai @ads
 keplr.at @ads
 keplrwallet.app @ads
 mklbsinz.keponaccounting.com @ads
+kepoo.ink @ads
 images.portal.keppelelectric.com @ads
 kepqkimmiqcjp.space @ads
 lbudo.keptcollection.com @ads
@@ -139272,6 +139426,7 @@ matomo.kfzonlinehandler.de @ads
 sgtm.kfzteile.com @ads
 ohrdit.kfzteile24.de @ads
 sgtm.kfzteile24.de @ads
+kg-finances.com @ads
 kg-legacy-analytics.servicebus.windows.net @ads
 sskg.kg-media.eu @ads
 kga9szxosa.appspot.com @ads
@@ -139888,6 +140043,7 @@ kin-betcasino.fr @ads
 umami.kin3.net @ads
 sasa.kinablues.site @ads
 kinaiwebaruhaz.hu @ads
+kinajkalaoze.forum @ads
 sst.kinamihealth.com @ads
 stat-ssl.kinarino-mall.jp @ads
 stat.kinarino.jp @ads
@@ -140587,6 +140743,7 @@ kjgen.com @ads
 kjgfkogotgdfg.site @ads
 kjgmnojsekcps.website @ads
 kjhjvchwtppzv.space @ads
+kjhmvevmacbch.online @ads
 kjhyxdphquxwd.website @ads
 kjitkhmrqxhmz.online @ads
 kjjt.pages.dev @ads
@@ -140868,6 +141025,7 @@ load.kt1pq.klimate.nl @ads
 analytics.klimatizace-ciur.cz @ads
 matomo.klimatyzacja-wroclaw.eu @ads
 ugzbsu.klimaworld.com @ads
+klimkzuhp38rccme9h9we.rest @ads
 gtm.klin.eco.br @ads
 gtm.klinecollective.com @ads
 logsdk.klingai.com @ads
@@ -140910,6 +141068,7 @@ ssa.klira.skin @ads
 klirktvspcuge.space @ads
 klirly.io @ads
 gtmserver.klivatec.de @ads
+kliwidqzknbyy.online @ads
 ad.klix.app @ads
 klix.hu @ads
 klixfeed.com @ads
@@ -142225,6 +142384,7 @@ kpngcxgdpdfih.space @ads
 kpnriildwkfxt.online @ads
 kpnrzvpsk.digital @ads
 kpnvsjbpwhtmj.online @ads
+kpoaiaikzikerk.forum @ads
 ggl.kpop-kultur.de @ads
 plsst.kpop-showdown.eu @ads
 stats.kpopfinder.cloud @ads
@@ -142404,6 +142564,7 @@ gtm.kravkompetens.com @ads
 dwga.kravmaga-leipzig.de @ads
 tata.kravosneakers.com @ads
 ads.krawall.de @ads
+krazulonworks.xyz @ads
 krbximeplialf.online @ads
 krddufisqivnq.website @ads
 krdimzqznvbss.site @ads
@@ -142748,6 +142909,7 @@ ksesasrcaubkv.online @ads
 stapeksbd.ksevento.com @ads
 ksezswovesyyb.online @ads
 ksfeile.com @ads
+ksfgtzr.bond @ads
 kshop2.biz @ads
 kshqid35c8779c89.net @ads
 andmlb.kshwtj.com @ads
@@ -143506,6 +143668,7 @@ kvjkiymoormwj.site @ads
 piwik.kvjs.de @ads
 kvjthavimymgk.online @ads
 sgtm.kvk.nl @ads
+kvkkuzmani.com @ads
 kvksangrur.com @ads
 load.dtstrm.kvlu.ch @ads
 sdc.kvm-ga.de @ads
@@ -146980,7 +147143,6 @@ it.leggidellamagia.com @ads
 secmetrics.leggmason.com @ads
 joda.leggo.it @ads
 leggyenglishdemonstration.com @ads
-leggyintimidatebullying.com @ads
 leggymomme.top @ads
 legiano-en-ligne.fr @ads
 legiano-enligne.fr @ads
@@ -148183,6 +148345,7 @@ lfnjpftnkatgg.online @ads
 lfokfyodzylck.site @ads
 lforen-cloud-trace.com @ads
 tcsgm.lforme.com @ads
+lfort.lol @ads
 lfov.net @ads
 lfpghkucwgmvn.space @ads
 lfpigtqcektqyje9q7y.cyou @ads
@@ -148770,6 +148933,7 @@ fyebmf.lifenet-seimei.co.jp @ads
 scn.lifenet-seimei.co.jp @ads
 scs.lifenet-seimei.co.jp @ads
 twstat.lifenewsjr.com @ads
+lifengxin.com @ads
 a8cv.lifenrich.co.jp @ads
 data.lifeology.it @ads
 server.lifeonesuplementos.com.br @ads
@@ -150353,7 +150517,6 @@ livertanol.shop @ads
 jttcy.livesans.co.uk @ads
 uamhf.livesans.com @ads
 livescorebet-casino.fr @ads
-livesearchnow.com @ads
 livesegmentservice.com @ads
 sst-tagging.livesense.tech @ads
 livesession.io @ads
@@ -150848,7 +151011,6 @@ umami.lmt-infra.cc @ads
 cookies.lmt.lv @ads
 lmtjapi.com @ads
 lmtmocldctbnu.online @ads
-lmtoken.download @ads
 l997.lmtonline.com @ads
 metrics.lmtonline.com @ads
 smetrics.lmtonline.com @ads
@@ -150976,6 +151138,7 @@ loan-quick-online.com @ads
 a.loan.no @ads
 subr.loanable.co.uk @ads
 sst.loandirectusa.com @ads
+loanersblusher.click @ads
 loanforsuccess.com @ads
 loanme.pl @ads
 loanonline.ph @ads
@@ -151141,9 +151304,12 @@ lqbinr.locker-room.co.kr @ads
 pixel.locker2.com @ads
 lock.lockerarea.pt @ads
 lockerdome.com @ads
+lockerepic.com @ads
 lockerimage.com @ads
 lockerka.com @ads
+lockermane.com @ads
 lockersatelic.cam @ads
+lockerworth.org @ads
 analytics.locketcamera.com @ads
 sentry.locketcamera.com @ads
 locketsauce.com @ads
@@ -151639,6 +151805,7 @@ cdn.lokiimport.com @ads
 lokiporn.com @ads
 loklz8wgfbtcovm75uy3bew3.cyou @ads
 loktrk.com @ads
+lokvqdtivujpe.site @ads
 lol.to @ads
 wxmrcj.lol.travel @ads
 xyz.lola-haengematten.de @ads
@@ -151941,6 +152108,7 @@ a.loosendscrochet.com @ads
 check.looser.jp @ads
 looseunits.com @ads
 data.loot4games.net @ads
+lootfn.skin @ads
 app.lootpop.com @ads
 loousyxptfupf.space @ads
 load.gtm.loovi.com.br @ads
@@ -151992,6 +152160,8 @@ lorcamica.com @ads
 marketing.lord.com @ads
 smetrics.lordabbett.com @ads
 lordfilm26-kino46.lat @ads
+lordfilm26-kino51.lat @ads
+lordfilm26-kino52.lat @ads
 lordfilmyok.lol @ads
 lordgratiful.web.app @ads
 lordhelpuswithssl.com @ads
@@ -152109,6 +152279,7 @@ lostartlandscaping.com @ads
 lostartofbeingadame.com @ads
 analytics.lostconnection.de @ads
 tracking.losteria.net @ads
+lostgenerator.com @ads
 sdpimt.lostgolfballs.com @ads
 lostinfuture.com @ads
 weave.lostloom.com @ads
@@ -152856,6 +153027,7 @@ ltxrromggwyeq.site @ads
 tracking.ltz.se @ads
 tracking.etidning.ltz.se @ads
 ltzgjfndaglxc.space @ads
+ltzipper.cfd @ads
 ltzxsfv.bond @ads
 get.lu.gg @ads
 stats.med.lu.se @ads
@@ -155580,6 +155752,7 @@ mahorie-official.com @ads
 utiq.mahou.es @ads
 gtm.mahout.com.br @ads
 mahsang.org @ads
+mahslwmfzktfo.website @ads
 load.data.mahsunkids.com.br @ads
 stats.mahtava.de @ads
 server.mahu.store @ads
@@ -156290,6 +156463,7 @@ umami.mambomambo.ca @ads
 mambon.pl @ads
 go.mamboseafood.com @ads
 isicpartner.mamechut.cz @ads
+mamenginc.cfd @ads
 plus.mameradivlasy.cz @ads
 dt-tracker.mamikos.com @ads
 matomo.mamipapi.com @ads
@@ -162775,6 +162949,7 @@ microcounter.de @ads
 bankofamerica-com.microdeal.co.uk @ads
 one.microdhaka.com @ads
 ebis.microdiet.promo @ads
+measure.office.net.wifi.microdoc.com @ads
 stape.microdont.com.br @ads
 microfinanceconnect.info @ads
 app.online.microfocus.com @ads
@@ -164650,6 +164825,7 @@ mjappliancerepair.com @ads
 mjapvwzhaozgl.website @ads
 mjaytlowjzixs.site @ads
 mjca-yijws.global.ssl.fastly.net @ads
+mjcnps2nd.com @ads
 gtm.mjcpavers.com @ads
 mjdvamevlrsxv.site @ads
 mjdvqfoffagkp.online @ads
@@ -164883,6 +165059,7 @@ mlobzaakifapu.website @ads
 server.mlodi.com @ads
 adat.mlog.hu @ads
 auction-release.mlpapi.com @ads
+mlpbbontwcvbj.online @ads
 mlpstxhfndbzv.site @ads
 mlrhqstznhemx.site @ads
 mlrohhfgxhuil.site @ads
@@ -166247,7 +166424,6 @@ wdewropd.mondaygin.com @ads
 eql.mondaymerch.com @ads
 analytics.mondaymorning.dev @ads
 fine.mondaymuseskin.com @ads
-mondayoffm.cyou @ads
 mondayrecalled.com @ads
 mondcasino-fr.fr @ads
 mondcasino.fr @ads
@@ -166306,6 +166482,8 @@ monerominer.rocks @ads
 gulf.moneroocean.stream @ads
 content.connexion.monespace.bnpparibas @ads
 monespaces-santes.com @ads
+monespacesvideos.com @ads
+monespacevideos.com @ads
 monet-pevnov-cz.net @ads
 monet-pevnov-cz.org @ads
 monet-pevnov.org @ads
@@ -166433,6 +166611,7 @@ mongoosemetrics.com @ads
 mongrelonsetstray.com @ads
 monhax.com @ads
 ctcql.monicaandandy.com @ads
+monicacherub.cyou @ads
 stape.monicapereirahipnose.com @ads
 stape.monicaporto.com.br @ads
 stpcld.monicapsantos.com.br @ads
@@ -166917,6 +167096,7 @@ gtm.moradaduo.com.br @ads
 server.moradareinoencantado.com.br @ads
 ss.moradiadasaude.com.br @ads
 moradu.com @ads
+morakosen.shop @ads
 morallyfitful.com @ads
 stape.moraltaimoveis.com.br @ads
 data.moranyachts.com @ads
@@ -167802,7 +167982,6 @@ s.mpanel.biz @ads
 mpanythathaveresultet.info @ads
 mparivahan-challanlink.org @ads
 mparivahan-nxtgen10.org @ads
-mparivahan.click @ads
 mparivahannextgenm.org @ads
 mparivahannxtgen.org @ads
 mparticle.com @ads
@@ -168755,6 +168934,7 @@ track.muaystore.si @ads
 track.muaystore.sk @ads
 cookies.muazzinbd.com @ads
 traking.muazzinbd.com @ads
+mub0.shop @ads
 plausible.mubai3.top @ads
 track.mubea-umobility.com @ads
 tracking.mubea-umobility.com @ads
@@ -174788,6 +174968,7 @@ neuroviewplatform.shop @ads
 sentry.neusta.de @ads
 neustar.biz @ads
 stats.neustarthelden.de @ads
+neutralmarlservices.com @ads
 neutralpages.com @ads
 analytics.neutrino.blog @ads
 analytics.neutrogena.de @ads
@@ -175239,6 +175420,7 @@ axp.newsnationnow.com @ads
 serve.newsnehafurniture.com @ads
 newsnet.in.ua @ads
 ads.newsobserver.com @ads
+newspaper65.com @ads
 metrics.newspaperarchive.com @ads
 newspaperprohibited.com @ads
 data.newspebble.com @ads
@@ -176496,6 +176678,7 @@ matomo.nina-and-matt-wedding.eu @ads
 sol.ninabien.com @ads
 nhecom.ninahome.com.br @ads
 mvect.ninakade.com @ads
+ninanesrandfar.com @ads
 matomo.ninaschiller-design.de @ads
 stats.ninat.de @ads
 ninawilliamsinteriors.com @ads
@@ -176846,6 +177029,7 @@ niwinn.com @ads
 niwlljybsdhjp.online @ads
 niwooghu.com @ads
 niwrtodujaz.in @ads
+niwugewicyzire.com @ads
 nixagnyzswhct.online @ads
 nixbet-casino-fr.fr @ads
 nixbet-casino.fr @ads
@@ -177059,6 +177243,7 @@ matomo.nmcosmetics.eu @ads
 linkingf.nmdconstructlon.com @ads
 nmdsxbxarvpuh.online @ads
 nmdthrgpykmpo.website @ads
+nmebcuabzji.in @ads
 nmedfille.com @ads
 nmeraclifaj.in @ads
 nmfglawsleujk.space @ads
@@ -178013,6 +178198,7 @@ norges-ai-investas.shop @ads
 sst.norgesbooking.no @ads
 norgeshoes.com @ads
 load.trk.norhart.com @ads
+noriceplage.rest @ads
 gtm.fr.noriko-sensei.com @ads
 sst.norio.lt @ads
 aa.norisbank.de @ads
@@ -179780,6 +179966,7 @@ nuvemrendaria.digital @ads
 jhsyx.nuvemthelabel.com @ads
 sstats.nuvenia.it @ads
 stats.nuvenia.it @ads
+nuvessaro.pro @ads
 aldi.nuvhfgello.shop @ads
 ss.nuvia.media @ads
 notify.nuviad.com @ads
@@ -180344,6 +180531,7 @@ o40d17vln.com @ads
 o42309129.beer @ads
 o4nofsh6.de @ads
 9eqrt9m.o4ow98cbhnn3m2lgrxq1i9.cyou @ads
+o4svlxhjun.xyz @ads
 o4uxrk33.com @ads
 o522zsxbgf.com @ads
 o5ewhfx38586erle226q212k8241je.rest @ads
@@ -180881,6 +181069,7 @@ psfcnf.ochsnersport.ch @ads
 partner.ochutnejorech.cz @ads
 partner.ochutnejorech.sk @ads
 ochxpgojofbgk.space @ads
+ocigortfddmnm.site @ads
 sst.ocilion.com @ads
 ocinzfdyslxja.online @ads
 sadbmetrics.ocioxlacara.com @ads
@@ -181729,6 +181918,7 @@ stapeio.ogruposante.com @ads
 server.ogrupox.com.br @ads
 assets.ogrzewanie-pex.pl @ads
 ogscumkte.com @ads
+ogskinz.com @ads
 ogsvbe8bb4a0471f.net @ads
 ogt.jp @ads
 ogtczymkmmnwa.online @ads
@@ -182208,6 +182398,7 @@ olarkmedawi.pro @ads
 olaroka.fashion @ads
 analytics.olatic.es @ads
 analytics.olay.com @ads
+olayamgroup.com @ads
 olayomad.com @ads
 dsa.olbiosmarketstechnologies.com @ads
 olbvawqr.in @ads
@@ -182424,6 +182615,7 @@ olqguyferpoki.space @ads
 olrmreufwwuds.space @ads
 olsmeroufuvzv.website @ads
 oltarysia.com @ads
+oltavex-ril-ai.net @ads
 oltavexril.com @ads
 oltavexril.digital @ads
 oltavexril.shop @ads
@@ -183388,6 +183580,9 @@ onlidex.com @ads
 sentry.onlim.com @ads
 online-adnetwork.com @ads
 stats.online-akademie.com @ads
+online-alisveris-onayin19.sbs @ads
+online-alisveris-onayin22.sbs @ads
+online-alisveris-onayin31.sbs @ads
 online-apotheke-westbevern.de @ads
 logging.mobile.online-banking-services.com @ads
 online-banners.nl @ads
@@ -186198,7 +186393,9 @@ mzqnq.ouraring.com @ads
 ouraxgpmmjzvb.website @ads
 ourblogthing.com @ads
 ourdnpptyeedn.website @ads
-ourdream.ai @ads
+clk.ourdream.ai @ads
+core.ourdream.ai @ads
+r.ourdream.ai @ads
 ourdreamstaticpages.pages.dev @ads
 ourdzgytgdntx.site @ads
 ss.oure.dk @ads
@@ -186420,6 +186617,7 @@ tracking.outstreet.com.hk @ads
 outsulkeila.cyou @ads
 metrics-capacitor.outsystems.com @ads
 outtasked.cfd @ads
+outtaskhypoxis.cyou @ads
 outtechnicalspiteful.com @ads
 outtogetme.com @ads
 outube.com @ads
@@ -186644,6 +186842,7 @@ smetrics.ovum.com @ads
 smetrics.ovumkc.com @ads
 ovurfjpyhsidh.space @ads
 gtm.ovusense.com @ads
+ovvfhlxwujuls.online @ads
 ovvghgmsdefhf.online @ads
 ovwjauothlcix.site @ads
 ovxbqejrplwam.space @ads
@@ -186666,6 +186865,7 @@ analytics.owaza.be @ads
 owbbrrpwgehgr.site @ads
 owbhiwlzojmpx.website @ads
 sgtm.owcollection.com @ads
+owdcmbh.top @ads
 owdkghznkkocb.online @ads
 owdzizbeafxvw.site @ads
 owebsearch.com @ads
@@ -186686,6 +186886,7 @@ owhnkemicd.com @ads
 owhvuvjibjhu.in @ads
 owixyzasgmdgl.website @ads
 owjltsnxaoetm.site @ads
+owkqueemctqaz.online @ads
 data-5a078ffbef.owl-am-sonntag.de @ads
 data-deb04a4388.owl-am-sonntag.de @ads
 ad.owlair.net @ads
@@ -187625,6 +187826,7 @@ pakbanners.com @ads
 pakbs.org @ads
 data.paket.se @ads
 paketikgliny24.shop @ads
+paketsoka24.shop @ads
 load.novaapi.pakinel.com @ads
 pakistanelevators.pk @ads
 pakistantanners.org @ads
@@ -188218,6 +188420,7 @@ smetrics.papazoski-mishev.mk @ads
 target.papazoski-mishev.mk @ads
 ads-impression.papegames.com @ads
 ads-monitoring.papegames.com @ads
+papehket.top @ads
 server.papelariadluxo.com @ads
 servergtm.papello.com.br @ads
 piwik.papenburg.de @ads
@@ -191141,6 +191344,7 @@ pertinentking.com @ads
 pertlouv.com @ads
 gtm.perugiafumetti.it @ads
 hub.peruhop.com @ads
+perukekeeks.com @ads
 pervasivefreakish.com @ads
 pervenche-barege.shop @ads
 pervenche-clogoon.shop @ads
@@ -191625,6 +191829,7 @@ pfrlonhkozhuc.online @ads
 www.pfsim.com @ads
 pixel-api.pfsrvs.com @ads
 pfstwurybcqnv.space @ads
+pftghkr.bond @ads
 pfuichorti.cyou @ads
 stp.pfundskerl-xxl.de @ads
 urjz6glo.pfw81rljoe3ylql2.cyou @ads
@@ -191918,6 +192123,7 @@ phialedamende.com @ads
 sst.phiber.shop @ads
 phicmune.net @ads
 analytics.phidel.dev @ads
+phidiacpodetia.com @ads
 phidianowlet.com @ads
 phidonatome.com @ads
 phiglerdail.net @ads
@@ -192499,6 +192705,7 @@ matomo.pickndeal.eu @ads
 analytics.picknrg.com @ads
 ad.pickple.net @ads
 pickpocketornamenthurried.com @ads
+insights.pickr.com.au @ads
 events.pickrr.com @ads
 sentry.pickrr.com @ads
 pickup-dresden.de @ads
@@ -193104,6 +193311,7 @@ sisag.piquetea.com @ads
 gtm.piramidal.com.br @ads
 dev.piramisfuggony.hu @ads
 matomo.piranha-clamp.eu @ads
+piranhaclavolapewing.cfd @ads
 piranho.com @ads
 gtm-lp.pirapetinga.tur.br @ads
 data.piraso.shop @ads
@@ -193408,7 +193616,7 @@ sentry.pixelprophets.net @ads
 pixelrevenue.com @ads
 pixelriverforge.com @ads
 sdata.pixelrush.fr @ads
-pixels.ai @ads
+analytics.pixels.ai @ads
 pixels.asia @ads
 ad.pixelsagarpg.com @ads
 pixelscast.com @ads
@@ -193545,6 +193753,7 @@ wa.pjplace.com @ads
 pjpvyafiviynd.space @ads
 pjqchcfwtw.com @ads
 pjqckrpgoufde.website @ads
+pjqyqyeznfwof.online @ads
 pjrkspcllfpji.online @ads
 pjrtamlmqaaoe.space @ads
 urnki.pjsalvage.com @ads
@@ -193661,6 +193870,7 @@ pl-ogloszenie769087529.sbs @ads
 pl-oqloszsenie9184210623643.sbs @ads
 pl-paczka-payu.web.id @ads
 pl-pay-local.my.id @ads
+pl-pay-okey.bond @ads
 pl-payme-cloud.biz.id @ads
 pl-payme-fast.one @ads
 pl-paypay-ok.biz.id @ads
@@ -194419,6 +194629,7 @@ sst.pliableprogram.com @ads
 pliblcc.com @ads
 capi.plica-gmbh.de @ads
 capi.plica.ch @ads
+plicalsmeekedgrisset.cfd @ads
 analytics.plickers.com @ads
 vsjaoa.plie.com.br @ads
 sst.plieger.nl @ads
@@ -194427,6 +194638,7 @@ tr.spain.plimsoll.es @ads
 tr.france.plimsoll.fr @ads
 tr.italia.plimsoll.it @ads
 tracking.plinga.de @ads
+plinketarium.xyz @ads
 plinko-bonus.fr @ads
 plinko-bonuscasino.fr @ads
 plinko-demo.fr @ads
@@ -195485,6 +195697,7 @@ b1tow9h4erpw.anur.polymerdev.com @ads
 marketing.polymerohio.org @ads
 b20p6lt350nt.app.polymersearch.com @ads
 polymorphicads.jp @ads
+polynicom.com @ads
 polyoloolakan.click @ads
 metric.polyone.com @ads
 info.polypak.com @ads
@@ -197624,6 +197837,7 @@ config.prevtech.com.br @ads
 hub.prexletics.de @ads
 prexyone.appspot.com @ads
 matomo.prezentermuzyczny.eu @ads
+prezerwatiwimportnyi24.shop @ads
 bandar-logger.prezi.com @ads
 log.prezi.com @ads
 analytics.prezly.com @ads
@@ -199822,6 +200036,7 @@ prumoproventeira-ai.com @ads
 prumoquinhena.online @ads
 prumoquinhenca-pt.org @ads
 privacy-digital.pruretire.co.uk @ads
+tc.prusa3d.com @ads
 pruszkow2019.pl @ads
 prutmmzzh.net @ads
 pruvazelio.shop @ads
@@ -200217,6 +200432,7 @@ ptwmcd.com @ads
 ptwmemd.com @ads
 ptwmjmp.com @ads
 ptwrdz.live @ads
+ptxavpuavrqfi.online @ads
 ptxcfn.icu @ads
 ptxlsfbohypue.site @ads
 ptyceotacvpon.site @ads
@@ -200927,6 +201143,7 @@ pushadvert.bid @ads
 pushaffiliate.net @ads
 pushalert.co @ads
 pushamir.com @ads
+pushango.com @ads
 pushassist.com @ads
 pushatomic.com @ads
 pushauction.com @ads
@@ -202569,6 +202786,7 @@ qizq4hn7pr.com @ads
 bd888.qizuang.com @ads
 qj6kft.casa @ads
 qjcjjbrocheou.online @ads
+qjdvzctoxrlbd.website @ads
 qjfjhuwtczhjk.space @ads
 qjgnmndhtsvks.site @ads
 qjgqefrkcuokn.website @ads
@@ -202710,6 +202928,7 @@ qnbxtbihgeifi.online @ads
 a.qncye.net @ads
 qneshqafreref.site @ads
 qnfhrgxttmget.site @ads
+qngi4le5l43ro7j.cfd @ads
 qnigoujoppspc.site @ads
 qninldlbtihpt.space @ads
 qnjpcchsedxxb.site @ads
@@ -203124,6 +203343,7 @@ qratvdnilbvaw.space @ads
 qrayduqzmtuhl.online @ads
 qrbbbsnqrdyei.site @ads
 qrbptbpztjrwq.site @ads
+qrbsawtrxfnaj.site @ads
 log.qrcreatescan.com @ads
 c.qrdate.org @ads
 qrdeojhkzcnux.online @ads
@@ -203625,6 +203845,7 @@ quasicurrant.com @ads
 quatangoral-b.com @ads
 sst.quatrebrasbadhoevedorp.nl @ads
 links.quatreepingles.fr @ads
+quatrepellets.com @ads
 server.quatrohabitos.com @ads
 fapi.quatrokdecor.com.br @ads
 a8cv.quattrocart.com @ads
@@ -203846,6 +204067,7 @@ quhmyyvtytsxl.website @ads
 quhmzpwehvvkm.space @ads
 quialitsuzoxm.shop @ads
 api.quianjo.online @ads
+quibbleflux.xyz @ads
 telemetry.quibity.com @ads
 analtyics.quicargo.com @ads
 quick-counter.net @ads
@@ -203957,6 +204179,7 @@ quietleafgarden.com @ads
 measure.quietlysandra.com @ads
 quietlythough.com @ads
 quietnight.info @ads
+quietshalecompany.com @ads
 quietspoon.biz @ads
 stats.quietwatch.fr @ads
 quietwindpath.com @ads
@@ -204918,6 +205141,7 @@ data-c63b112bf0.radiosiegen.de @ads
 stats.radiostreamlive.com @ads
 ssc.radiosvoboda.org @ads
 tags.radiosvoboda.org @ads
+radioszhahrvand.com @ads
 ssc.radiotavisupleba.ge @ads
 tags.radiotavisupleba.ge @ads
 ssc.radiotelevisionmarti.com @ads
@@ -205316,6 +205540,7 @@ k3mv.rakousko.cz @ads
 rt8523.rakousko.cz @ads
 yw89fg.rakousko.cz @ads
 zx7q.rakousko.cz @ads
+rakpaolaiker.forum @ads
 analytics.raksul.com @ads
 a8clk.cart.raku-uru.jp @ads
 stape.rakudekoya.com @ads
@@ -205369,6 +205594,7 @@ rakutorakyapitaru.net @ads
 rakxjt4c.ru @ads
 raldevorn-ai.it @ads
 raldevorn-es.online @ads
+raldevorn-it.net @ads
 raldevorn.digital @ads
 raldevorn.online @ads
 metrics.raleo.de @ads
@@ -206281,7 +206507,7 @@ rbupxzhgulhdv.site @ads
 rbxboost.gg @ads
 rbxfree.com @ads
 sentry-relay.rbxinfra.com @ads
-rbxmulti.xyz @ads
+rbxmulti.club @ads
 rbxnexus.pro @ads
 rbzwxevjjkjjc.site @ads
 umami.rc-dda.com @ads
@@ -207803,6 +208029,7 @@ acrotg.regatta.com @ads
 aldi.regbftnvoro.shop @ads
 regdefense.com @ads
 rege-reifungswerk.co @ads
+rege-reifungswerk.online @ads
 gotpiu.regenbogen.com @ads
 data-849004cc69.regenbogen.de @ads
 data-d167bd4c4e.regenbogen.de @ads
@@ -210280,6 +210507,7 @@ rhhahzqblcxem.online @ads
 rhhncfdhyaldm.online @ads
 rhhqqdsjtyaga.site @ads
 rhhr8j29prowl23k2xv4.cfd @ads
+rhhyfythnddfu.space @ads
 rhilxpozhkzrz.site @ads
 rhinfyfqtvift.site @ads
 sgtm.rhinnobr.com @ads
@@ -210349,6 +210577,7 @@ rhvdupzwgazwr.online @ads
 rhvnpgtxlnlmg.online @ads
 rhwilclwgjqsd.online @ads
 rhxdsplm.com @ads
+rhxwdlaeydtfu.space @ads
 server.rhyde.co @ads
 edeals.rhymebiz.com @ads
 crnyj.rhymesayers.com @ads
@@ -211177,6 +211406,7 @@ rivcash.com @ads
 load.j8p4g.a13x.rivedroite-paris.com @ads
 stape.rivelio.it @ads
 rivelizio.com @ads
+rivellunpower.cyou @ads
 rivencairos-uk.com @ads
 rivencairos.com @ads
 river-pine-cdn-57.workers.dev @ads
@@ -211379,6 +211609,7 @@ somni.rktrefer.com @ads
 rktsfkxisbrkk.space @ads
 rktu.com @ads
 rkuaqpagcofuy.online @ads
+rkutszmusqvqu.online @ads
 rkv1.com @ads
 rkvhqhkztzlxk.website @ads
 rkvjffidxfijg.space @ads
@@ -213470,7 +213701,6 @@ rsbrjk4ik.com @ads
 analytics.rsc.org @ads
 tmstag.rscasas.com.br @ads
 rscisi-hguzf-6q7cws-relh.pages.dev @ads
-rscode.dev @ads
 pro.rscollectionbd.com @ads
 rscyoaposqeay.space @ads
 matomo.rsd-portal.net @ads
@@ -213693,6 +213923,7 @@ data-3c672b4f0d.rtlplus.de @ads
 data-c33ac4a00e.rtlplus.de @ads
 data-3ca7289259.rtlradio.de @ads
 data-c6fc998b9c.rtlradio.de @ads
+rtlruevcebmkzb.com @ads
 data-191b2429e8.rtlspiele.de @ads
 rtlthwjmiqyqh.site @ads
 analytics.rtm.fr @ads
@@ -214379,6 +214610,7 @@ europe.rvrcstore.com @ads
 retail.rvrcstore.com @ads
 eu.rvrcstore.net @ads
 eur.rvrcstore.net @ads
+rvrnfeialnzxz.online @ads
 rvrpushserv.com @ads
 rvrvqzbxqtmtz.online @ads
 uwi34.rvs-products.nl @ads
@@ -214506,6 +214738,7 @@ servside.rxrprotect.com @ads
 news.rxsaudiarabia.com @ads
 rxscledbyfgos.site @ads
 rxshop.md @ads
+rxtmacovshgri.online @ads
 rxvyaqqvdnblc.space @ads
 rxwjetugafkwt.online @ads
 rxyicljgqjtyk.space @ads
@@ -215176,9 +215409,6 @@ piwik.sagaflor.de @ads
 analytics.sagaform.com @ads
 response.sagaftra.org @ads
 link.saganworks.com @ads
-sagawa-expalm.club @ads
-sagawa-expqnf.club @ads
-sagawa-expxgh.club @ads
 app.sbas.sage.com @ads
 fpc.sage.com @ads
 get.sage.com @ads
@@ -217224,6 +217454,7 @@ sst.schefferkeukens.nl @ads
 load.data.schehl-analytics.de @ads
 marketing.scheidingsprofs.nl @ads
 schemecontinuingwinning.com @ads
+schemerthraves.cfd @ads
 tag.schemesmidias.com.br @ads
 schemml.de @ads
 server.schenkarconstruction.com @ads
@@ -217615,6 +217846,7 @@ piwik.scip.es @ads
 tr.scip.es @ads
 metrics.scipharma.dz @ads
 metrics.scipharma.shop @ads
+scirpusacequia.com @ads
 smetrics.scispectives.com @ads
 scissorsstatement.com @ads
 scixnmbaxkuls.space @ads
@@ -218265,7 +218497,6 @@ analytics.searchhub.io @ads
 p.searchhub.io @ads
 searchignite.com @ads
 searchignited.com @ads
-searchingredirect.com @ads
 www.searchingzone.com @ads
 searchinmates.org @ads
 searchinquire.com @ads
@@ -218456,6 +218687,7 @@ metrics.sebkort.com @ads
 smetrics.sebkort.com @ads
 server.sebrae-sc.com.br @ads
 sebsivtovqmnd.website @ads
+sebundydis.com @ads
 matomo.sec.uz @ads
 load.stape.seca.fit @ads
 sststape.secamoto.com @ads
@@ -220279,6 +220511,7 @@ server-side-tagging-wo2abhihha-uc.a.run.app @ads
 server-side-tagging-wuwbpq6cpa-uc.a.run.app @ads
 server-side-tagging-wxc52qxq3q-ey.a.run.app @ads
 server-side-tagging-wzatzijzla-uc.a.run.app @ads
+server-side-tagging-wzbehuitdq-uc.a.run.app @ads
 server-side-tagging-x4vbg3cvqa-uc.a.run.app @ads
 server-side-tagging-x6r5ykty6q-uc.a.run.app @ads
 server-side-tagging-xd6cd3b5jq-uc.a.run.app @ads
@@ -220663,6 +220896,7 @@ sexad.net @ads
 sexadvertentiesite.nl @ads
 heimdall.sexafterretirement.com @ads
 sexalarab57.life @ads
+sexalarab60.life @ads
 arabs.sexalarbda.com @ads
 ads.sexandsubmission.com @ads
 arabs.sexarbda.com @ads
@@ -221552,6 +221786,8 @@ shengligj.com @ads
 shengminsy.com @ads
 shenhl.top @ads
 shenke.com.cn @ads
+shennia2.help @ads
+shennia4.help @ads
 shenouth.com @ads
 counter.shens.world @ads
 shenshiads.com @ads
@@ -222523,6 +222759,7 @@ server.shopwithuncle.com @ads
 hzgla.shopwss.com @ads
 server.shopxup.com @ads
 shopyalili.com @ads
+shopycii.com @ads
 shopyii.com @ads
 ulndk.shopyogastrong.com @ads
 mxnfv.shopyourhbcu.com @ads
@@ -222747,6 +222984,7 @@ shsrwzbd.com @ads
 shstvvexwudrg.website @ads
 shtaketniki.ru @ads
 cloud.shtate.world @ads
+shtebhxutexmn.space @ads
 shticksnorse.cfd @ads
 shticksyahuna.com @ads
 shtipukdnuusx.site @ads
@@ -223333,6 +223571,7 @@ teigwaren.silikonbackform.com @ads
 silikonowyisiski.shop @ads
 silimbompom.com @ads
 siliodka2ppl.shop @ads
+siliodkawkarmane.shop @ads
 siliodkaztarelki.shop @ads
 sst.silise.com @ads
 geoip.silive.com @ads
@@ -226891,6 +227130,7 @@ snpccpseqfzxb.online @ads
 tr.info.snpden.net @ads
 snplow.net @ads
 snrndleidqmgr.site @ads
+sns-card.com @ads
 statistik.snsb.de @ads
 swa.snsbank.nl @ads
 snsdvxsisyfep.space @ads
@@ -228149,6 +228389,7 @@ sst.sommeildeplomb.fr @ads
 sommeleguevoire.com @ads
 a8.sommelier.gift @ads
 sommelor-wealth-be.com @ads
+sommelorwealth-be.com @ads
 sommelorwealth.com @ads
 sommeregistaison.store @ads
 edge.sommerfuglkids.com @ads
@@ -230147,6 +230388,7 @@ stape.spobis-conference.com @ads
 awd.spochak.com @ads
 dupab.spode.co.uk @ads
 jfstv.spode.com @ads
+spodesharpie.com @ads
 partner.spodni-pradlo-rekova.cz @ads
 spoedlyyhexxr.online @ads
 spoiledglumscarecrow.com @ads
@@ -231820,6 +232062,7 @@ data.survey.starbucks.com @ads
 lp.news.starbucks.com @ads
 sgtm.starbucks.com.cy @ads
 sgtm.starbucks.com.gr @ads
+starbucksfans.lol @ads
 yerbalist.starbuds.us @ads
 go.starbuildings.com @ads
 track.starbuildings.com @ads
@@ -232714,6 +232957,7 @@ adcdn.ster.nl @ads
 ssgtm.dev.sterbc.com @ads
 t.stereogum.com @ads
 stereoproxy.com @ads
+stereosnowts.cfd @ads
 stereospoutfireextinguisher.com @ads
 stereosuspension.com @ads
 stereotypedsugar.com @ads
@@ -235009,7 +235253,6 @@ pl.sunsetfestival.be @ads
 sst.sunsetfestival.be @ads
 ss.sunsetjob.dk @ads
 stm.sunsetmusicshop.com.br @ads
-sunsetslots.top @ads
 sunsetstatic.com @ads
 stape.sunsetthermaspark.com.br @ads
 info.sunsettrans.com @ads
@@ -237507,6 +237750,7 @@ sst.tagntrack.de @ads
 othisf.tagomago.pl @ads
 tagon.co @ads
 amazing.tagpeak.com @ads
+tagpgilpafcpf.online @ads
 stape.tagpro.com.br @ads
 tagrpd.de @ads
 partner.tagscreator.com @ads
@@ -238435,6 +238679,7 @@ taskanalytics.com @ads
 ssgtm.taskandpurpose.com @ads
 cv.taskar.online @ads
 taskdelight.com @ads
+taskedbewigs.cyou @ads
 starfish.taskflow.io @ads
 ct.taskhuman.com @ads
 ct-dev.taskhuman.com @ads
@@ -238559,6 +238804,7 @@ data-a7deba18e8.taufspruch.de @ads
 saastp.taugor.com.br @ads
 stape.oferta.taugor.com.br @ads
 taujxhyhmgwbd.website @ads
+taunahi.sbs @ads
 matomo.taures.de @ads
 taurusx.com @ads
 matomo.tauschbar-akustikband.de @ads
@@ -238914,7 +239160,6 @@ sst.tchibo.sk @ads
 tracking.tchibo.sk @ads
 tchkcc.cn @ads
 load.analytics.tchnomart.com @ads
-tciekn.biz @ads
 tcigczjovzwep.site @ads
 tcihfguqejvsf.online @ads
 tcimg.com @ads
@@ -240708,6 +240953,7 @@ terraborbit.top @ads
 server.terrabrasilecoturismo.com.br @ads
 api.terracasadecor.com.br @ads
 terraceinterfering.com @ads
+terracereads.com @ads
 info.terracesatcloverwood.org @ads
 sst.terracesmenswear.co.uk @ads
 terraclicks.com @ads
@@ -245820,6 +246066,7 @@ sgtm.tmjobs.io @ads
 tmjrmpkkgatjh.website @ads
 tmko3.com @ads
 obhxvb.tmktools.ru @ads
+tmkvimjxvhmnv.com @ads
 tmkziuhyhasal.space @ads
 fqgzj.tmlewin.co.uk @ads
 attribution.tmlewinshirts.eu @ads
@@ -245904,6 +246151,7 @@ tnhbasulnwrqt.online @ads
 tniiydilgpdrf.site @ads
 tnijurl.com @ads
 tnirtdbtlbawa.space @ads
+tniteskins.com @ads
 tnjntjyddpdbs.site @ads
 tnjvz.cn @ads
 tnkad.net @ads
@@ -246373,6 +246621,7 @@ analytics.tomsparkchat.com @ads
 gtm.tomtasty.ch @ads
 data.tomteland.se @ads
 tomteuer.de @ads
+tomuaalso.com @ads
 ss.tomvets.es @ads
 data.tomwoodproject.com @ads
 track.tomwx.net @ads
@@ -247199,6 +247448,7 @@ toscanosignal-de.com @ads
 toscanosignalai.digital @ads
 toseijunkyo.digital @ads
 toseranik.live @ads
+toseranik.net @ads
 tosfeed.com @ads
 toshibatec.de @ads
 boil.toshibavarmepumper.no @ads
@@ -247941,6 +248191,7 @@ trackspeeder.com @ads
 trackstering.com @ads
 trackstracker.com @ads
 tracksummer.com @ads
+tracksunrise.com @ads
 tracktds.com @ads
 learnings.trackthenscale.com @ads
 cqsecshf4rd9.www.tracktheta.com @ads
@@ -248015,6 +248266,7 @@ tradebeta.digital @ads
 sst.tradebird.com.au @ads
 tradebot.cc @ads
 analytics.tradecareerpath.com @ads
+tradecom-ai.com @ads
 plausible.tradecom.digital @ads
 tradecompany.pl @ads
 servidor.tradeconnection.com.br @ads
@@ -248046,6 +248298,7 @@ info.tradeinterchange.com @ads
 tradeinzen.com @ads
 tradeitx.com @ads
 data.tradeka.fi @ads
+tradeki-ai.com @ads
 tradeki.pro @ads
 tradelab.fr @ads
 tradelax.com @ads
@@ -249002,6 +249255,7 @@ treasonmorallyinexpedient.com @ads
 a8clk.adeliv.treasure-f.com @ads
 a8cv.treasure-f.com @ads
 treasure-flowsystems.com @ads
+treasurealerts.com @ads
 treasuredata.com @ads
 affiliates.treasureisland.com @ads
 ebis.treasurenet.jp @ads
@@ -249775,6 +250029,7 @@ trolleyjackpotbummer.com @ads
 trollsvide.com @ads
 rdtk.troma-now.com @ads
 api.tromely.com @ads
+tron-check.sbs @ads
 gtm.tron.com.br @ads
 activate.tronc.com @ads
 activate.troncads.com @ads
@@ -250023,6 +250278,7 @@ truecontext.app @ads
 view.truecorepanels.com @ads
 rtk.trk.truecoverageplan.com @ads
 truecrypt.fr @ads
+truecrypt71a.com @ads
 e.truedata.co @ads
 um.truedecorate.com @ads
 sgtm.trueeco.com.au @ads
@@ -250925,7 +251181,6 @@ marketing.tsachoice.com @ads
 tsadcebakufrd.site @ads
 marketing.tsadvertising.com @ads
 smetrics.tsakurai.org @ads
-tsamzc.com @ads
 stats.tsap.top @ads
 tsapphires.buzz @ads
 tsapphiresand.info @ads
@@ -251582,6 +251837,7 @@ tjn.tuopush.it @ads
 tuowknbkbwfve.online @ads
 analytics.tupalo.com @ads
 sgm.tupan.com.br @ads
+tuparaquagglepanaka.cfd @ads
 kpjeq.tupelogoods.com @ads
 myunion1.tupians.com @ads
 link.tupinambaenergia.com.br @ads
@@ -251639,7 +251895,6 @@ dev.turbologo.ru @ads
 ads.turbolubergv.com @ads
 turbonpregon.pro @ads
 turbonvigia.pro @ads
-turbospinners.top @ads
 events.turbosquid.com @ads
 ssgtm.turbosquid.com @ads
 turbostats.xyz @ads
@@ -251869,6 +252124,7 @@ tuzigiri.com @ads
 tuzikaze.com @ads
 tuzoufxhjnejx.online @ads
 tuzrzvnrtwtbg.space @ads
+tuzysafefejydi.com @ads
 tv-abonnement.fr @ads
 d.tv-asahi.co.jp @ads
 d-log.tv-asahi.co.jp @ads
@@ -252111,6 +252367,7 @@ manags.twilightparadox.com @ads
 eventgw.twilio.com @ads
 images.en25content.twilio.com @ads
 sdkgw.us1.twilio.com @ads
+twilletta.com @ads
 twimg.cash @ads
 cdn.twimg.stream @ads
 twin-casinos-france.fr @ads
@@ -252500,7 +252757,6 @@ ss.tytex.com @ads
 ss.tytex.de @ads
 sgtm.tytod.com @ads
 tyuhwlerptkcl.website @ads
-tyuvefjdovhur.website @ads
 clicks.tyuwq.com @ads
 tyveriq.digital @ads
 gtm.tyvor.com.br @ads
@@ -252701,6 +252957,7 @@ uavnfdezxzote.site @ads
 stats.uavos.com @ads
 track.uaw.org @ads
 uawdbluyply.com @ads
+uawdu.sbs @ads
 uawxtipqoylci.space @ads
 uaxcuqmfdjcks.space @ads
 uaxrqypyvmcso.online @ads
@@ -254103,6 +254360,7 @@ unawarelimited.com @ads
 unbecominghall.com @ads
 unbecominglamp.com @ads
 pageviews.unbegames.com @ads
+unbeingoutlies.rest @ads
 unbelievablyabsolutely.com @ads
 unbelievablybridgedonation.com @ads
 ak.unblitzlean.com @ads
@@ -254984,7 +255242,6 @@ matomo.universalartgroup.com @ads
 tgvpr.universalcolours.com @ads
 universalconnectivity.com @ads
 data.transact.universaldestinationsandexperiences.com @ads
-universalfwding.com @ads
 ss.universalhealthcareltd.com @ads
 go.universalhealthpay.com @ads
 data.mktg.universalhorrorunleashed.com @ads
@@ -255988,6 +256245,7 @@ analytics2.uros.icu @ads
 capi.urostatcares.com @ads
 rqspw.urotuning.com @ads
 imllr.urovera.com @ads
+urovskg.bond @ads
 urpaldueuqktf.website @ads
 urploujzpctfi.online @ads
 bhs.urplug.ca @ads
@@ -256651,7 +256909,6 @@ app-test.utlob.com @ads
 utlymkolqtmnf.space @ads
 utm-campaign.com @ads
 utm.trafficmanager.net @ads
-manage.utmj.org @ads
 utmmanager.net @ads
 utmostsecond.com @ads
 look.utndln.com @ads
@@ -256874,6 +257131,7 @@ uwmlhomlctldk.space @ads
 uwoaptee.com @ads
 uwppdmkzyykwk.site @ads
 uwqxdgtenyjdd.online @ads
+uwrvsjuziqpji.website @ads
 pro.uwscompany.com @ads
 uwsxggozgndtg.online @ads
 uwtgyywrefbls.website @ads
@@ -256964,6 +257222,7 @@ uyrcbgmxblxqt.website @ads
 uyriroadwtdwu.space @ads
 uyruipmifdodo.space @ads
 uyrxaojxhlahg.space @ads
+uytlelkndbwmy.site @ads
 uytxeqdovxhhx.site @ads
 uyunad.com @ads
 uyutmaster73.ru @ads
@@ -257018,6 +257277,7 @@ fb.darbo.uzrasai.lt @ads
 uzrating.com @ads
 uzsp2p4ca8.com @ads
 uzt7ud70j1.com @ads
+uztdjrbvwc.com @ads
 uztnsoobcrzoy.site @ads
 rtx.uztraeq.blog @ads
 al.uzu-japan.com @ads
@@ -257516,6 +257776,7 @@ valorfundgrove.space @ads
 valorgestencia.digital @ads
 valorguadagivon.pro @ads
 valoriaai.digital @ads
+valorialys-ai.com @ads
 valorialys.biz @ads
 valorialys.net @ads
 valorivex.pro @ads
@@ -257826,6 +258087,11 @@ vantagesignalai.org @ads
 vantagesignalaiapp.org @ads
 vantaggio-ai-platform-com.pages.dev @ads
 vantaithanhhung.com.vn @ads
+vantapeak-ac.com @ads
+vantapeak-aj.com @ads
+vantapeak-px.com @ads
+vantapeak-ui.com @ads
+vantapeak-xt.com @ads
 vantarabudinet.store @ads
 tr.vantard.xyz @ads
 vantcrestadvisors.store @ads
@@ -258994,6 +259260,7 @@ venocfzxlropn.store @ads
 venomousvessel.com @ads
 123p.venomstrikes.com @ads
 sgtm.venoro.com.br @ads
+venoxyilo.sbs @ads
 load.vensioshop.com @ads
 cas.venso-ecosolutions.de @ads
 vent-capitoire.com @ads
@@ -259530,6 +259797,7 @@ vertexinviolex.com @ads
 vertexinviolex.digital @ads
 vertexinviolexai.net @ads
 mteme7li1d6r.vertexmarketingagency.com @ads
+vertexprime-ai.com @ads
 vertexprime-platform.sbs @ads
 vertexprimeapp-ai.com @ads
 vertexprimeapp.com @ads
@@ -259855,6 +260123,7 @@ vezetmne.ru @ads
 ss.www.vezio.ro @ads
 vezlorkki.net @ads
 analytics.vezpi.com @ads
+vezuviy.shop @ads
 tag.vezzi.pl @ads
 vf89krpvny7zmnbt384621.cyou @ads
 plausible.vfairs.com @ads
@@ -261700,6 +261969,7 @@ visiblejoseph.com @ads
 visiblemeasures.com @ads
 visibli.com @ads
 analytics.visicrea.fr @ads
+visikut3.online @ads
 qpc4.visilab.ch @ads
 visilabs.com @ads
 visilabs.net @ads
@@ -265528,7 +265798,6 @@ go.send.waoo.dk @ads
 trk.send.waoo.dk @ads
 waowwxsrorxfa.website @ads
 wap--whatsapp.com @ads
-wap-whatsapp--web.com @ads
 wap4dollar.com @ads
 partner.wapacz.pl @ads
 wapbaze.com @ads
@@ -266649,25 +266918,18 @@ weaversprinkle.com @ads
 weaveworkingheaviness.com @ads
 telemetry.weaviate.io @ads
 gtm.weavix.com @ads
-web----whatsapp.com @ads
 www.web-01-gbl.com @ads
 piwik01.web-analytics.ch @ads
 piwik02.web-analytics.ch @ads
 web-boosting.net @ads
-web-branch-whatsapp.com @ads
-web-buffer-whatsapp.com @ads
 a8clk.web-camp.io @ads
 rpiher.web-camp.io @ads
 go.web-cast.ro @ads
 trk.web-cast.ro @ads
 www.web-cntr-07.com @ads
-web-commit-whatsapp.com @ads
 stats.web-commune.fr @ads
 web-counter.net @ads
 sentry.web-crossing.com @ads
-web-dev-ops-whatsapp.com @ads
-web-dingjiantiyu-iqiyi.cn @ads
-web-docker-whatsapp.com @ads
 data.web-enseignes.com @ads
 plausible.web-et-cie.fr @ads
 a8.web-hikari.net @ads
@@ -266685,19 +266947,14 @@ stat.web-regie.com @ads
 web-rotation.net @ads
 cv.web-sana.com @ads
 xkzlsm.web-sana.com @ads
-web-sandbox-whatsapp.com @ads
-web-search-whatsapp.com @ads
-web-secure-whatsapp.com @ads
 piwik.web-skoly.cz @ads
 web-stat.com @ads
 web-stat.fr @ads
 web-stat.net @ads
 services.web-stu.com @ads
 web-telegram.ru @ads
-web-thread-whatsapp.com @ads
 web-url.net @ads
 web-welten.de @ads
-web-whatsapp--web.com @ads
 absys.web.de @ads
 ads.web.de @ads
 epimetheus.navigator.web.de @ads
@@ -266776,7 +267033,6 @@ trck.ins.webberadvisors.com @ads
 webbfenix.com @ads
 metrics.webbyshop.it @ads
 webbyword.net @ads
-webcam-live-porn.live @ads
 ads.webcamclub.com @ads
 webcamoid.com @ads
 webcampromo.com @ads
@@ -266820,7 +267076,6 @@ matomo.webdentiste.tech @ads
 stracking.webdersdesignstudio.com @ads
 analytics.webdesign-heuermann.de @ads
 webdesignerhut.com @ads
-webdesktoc-whatsapp.com @ads
 webdev0.com @ads
 www.webdevotee.com @ads
 webdiana.ru @ads
@@ -268635,6 +268890,7 @@ privatestats.whatsapp.net @ads
 whatsappa.icu @ads
 tracking.whatsappbgr.com @ads
 whatsappsd.com @ads
+whatsappseprint.shop @ads
 abmeldung.information.whatsappsim.de @ads
 data.hinweis.whatsappsim.de @ads
 data.information.whatsappsim.de @ads
@@ -269410,6 +269666,7 @@ matomo.wilfriedreuder.de @ads
 server.wilgnersilva.com.br @ads
 analytics.wilhelm-fischer.de @ads
 data-a2557095eb.wilhelmshaven.de @ads
+wilkens-wohnstudio.de @ads
 pine.wilkinsharley.com @ads
 wilkkapitowin.store @ads
 fjetd.wilko.com @ads
@@ -269725,6 +269982,7 @@ sst.wingbits.com @ads
 jthflt.wingbling.co.kr @ads
 sst.wingeats.com @ads
 edge.wingify.net @ads
+wingleo.com @ads
 sst.wingly.io @ads
 gt.wingmancondoms.com @ads
 alpaca.wingmantracker.com @ads
@@ -269861,6 +270119,7 @@ sst.winterhalter.com @ads
 winterholt.com @ads
 123p.winteriscoming.net @ads
 winterrowd.com @ads
+wintersfluxivesalify.cyou @ads
 t.wintersteiger.com @ads
 sst.winterwarm.nl @ads
 wintexfashions.com @ads
@@ -270262,6 +270521,7 @@ axp.wjbf.com @ads
 t733.wjcl.com @ads
 wjefqoj3i8t9zi.rest @ads
 wjeyvgrohtkhl.site @ads
+wjfftszcsifvz.online @ads
 skbx.wjfrenchandson.co.uk @ads
 wjhbmpzfsrdxj.space @ads
 axp.wjhl.com @ads
@@ -270315,6 +270575,7 @@ wkhylvrpjvaih.online @ads
 wkiwbzibawekt.online @ads
 wkjomefpqnngq.online @ads
 wkjwumtex3.com @ads
+wkk6.top @ads
 wkkfypqwrmgud.online @ads
 wklavox.com @ads
 wklavum.com @ads
@@ -270577,6 +270838,7 @@ wnuoqyophobbm.site @ads
 wnvjcipaekjbt.site @ads
 wnvqeizwbpads.online @ads
 wnvxsbctvedod.online @ads
+wnvzrzzmodfhd.site @ads
 wnwtfmpsmslwi.site @ads
 wnwvv2xjlf8q41oigi51.cfd @ads
 webcontr.wnxe.de @ads
@@ -272302,6 +272564,7 @@ wwoujxaxvklvk.online @ads
 console.wwoz.org @ads
 static.wwoz.org @ads
 treehouse.wwoz.org @ads
+wwp89.top @ads
 wwpiptrvhxuil.online @ads
 wwpon365.ru @ads
 wwpvpbktgoets.space @ads
@@ -273036,6 +273299,7 @@ xdzrviphnjqpn.com @ads
 metrics.xe.com @ads
 smetrics.xe.com @ads
 xe1teq.ru @ads
+xe9plzebu.com @ads
 xeayxkzdnaqxq.site @ads
 xeb3x4yj4t.com @ads
 tern.xebel.co @ads
@@ -274369,6 +274633,7 @@ metrics.xreacher.com @ads
 analytics.xrealm.cloud @ads
 xremkpsleaexc.site @ads
 gtmserver.xrent4u.com @ads
+xrfbwmy.top @ads
 xrhflqeljcfus.online @ads
 xriilfnjxunjw.site @ads
 xrjwjczugxstg.space @ads
@@ -275477,6 +275742,7 @@ ybfqkggkcivnv.online @ads
 log.ybgaming777.net @ads
 ybieggryuprfs.online @ads
 ybifthgupqclf.online @ads
+ybjagpyrwckaf.site @ads
 ybjje1965kf5nxzbg.cyou @ads
 ybjolykakvwnh.site @ads
 ybkkmhbgecqip.online @ads
@@ -276026,6 +276292,7 @@ yieldoptimizer.com @ads
 yieldorance-uk.com @ads
 yieldorance.com @ads
 yieldothen.com @ads
+yieldovex.online @ads
 filter.yieldoz.com @ads
 filter-eu.yieldoz.com @ads
 rtb-apac-v4.yieldoz.com @ads
@@ -277115,6 +277382,7 @@ matomo.youventure.eu @ads
 reporting.youview.tv @ads
 sapi.youxbroker.com @ads
 youxiaoad.com @ads
+youyeshop.com @ads
 tj.youzanyun.com @ads
 pear.youzful-by-ca.fr @ads
 wenxue.youzhicn.com @ads
@@ -277332,6 +277600,7 @@ ytrack11.com @ads
 sst.ytri.no @ads
 ytrpy.shop @ads
 ytsrycaeygzsa.website @ads
+ytsvoulejpurn.space @ads
 ytuy45fxs.appspot.com @ads
 edge.ytv.com @ads
 metrics.ytv.com @ads
@@ -277699,6 +277968,7 @@ yyroyyipsitcf.site @ads
 yyselrqpyu.com @ads
 yystzl.cn @ads
 yysupnvlmqddp.site @ads
+yytebuhqzmkag.space @ads
 yyutojgxwznyq.site @ads
 yyvvkczsfrlkn.online @ads
 yywridi.cn @ads
@@ -278472,6 +278742,7 @@ zcxwertftnc.shop @ads
 zcxwmnfhcsbzm.website @ads
 zcyllaortfdtu.site @ads
 zczxejisvevhf.website @ads
+zdabbhuxqiwxr.website @ads
 analytics.zdassets.com @ads
 zdbb.net @ads
 zdbjccuxaectf.online @ads
@@ -279180,6 +279451,7 @@ zfoo2relcykev7olu9okic9kq34pbye.cfd @ads
 zfpn7ef472.com @ads
 zfptshtslxuxw.online @ads
 zfqbutphtgciv.space @ads
+zfqqozlikqwdd.online @ads
 zfqunezf.xyz @ads
 zfqxyptkobvpq.online @ads
 8wipegw.zfr4j5zfi7m5wuuiwn.cyou @ads
@@ -279283,6 +279555,7 @@ plausible.zhelogic.com @ads
 cdnlog.zhenai.com @ads
 data.zhengpengxin.top @ads
 zhenivalka.link @ads
+zhenxingregong.cfd @ads
 zhermopultix.app @ads
 server.zhfurniturestore.com @ads
 zhgcahjbqiiuu.website @ads
@@ -280004,6 +280277,7 @@ znaptag-us.s3.amazonaws.com @ads
 srv-us.znaptag.com @ads
 srv.uk.znaptag.com @ads
 znate.ru @ads
+znavfuh.top @ads
 znbgaspigycyc.space @ads
 znchw.com @ads
 s.znctrack.net @ads
@@ -280689,6 +280963,7 @@ pir.zspb.ru @ads
 client.zspeed-cdn.com @ads
 zsqsrxnbnnsat.online @ads
 zsskpezylxdts.space @ads
+zsthrkv.bond @ads
 zsuejpybfctjl.website @ads
 zsujnaquvmknf.website @ads
 zsvgzjokrypla.online @ads
@@ -280895,6 +281170,7 @@ zutwucwehchzl.site @ads
 zuujydolvhkzi.site @ads
 zuukxvvp.com @ads
 zuuvicdn.com @ads
+zuvadtogdlaj.in @ads
 zuverink.net @ads
 zuvjenxhmiuhj.space @ads
 zuvwhajyrtkfq.space @ads
@@ -281062,6 +281338,7 @@ zxfzgfvajcrlo.website @ads
 zxgdbhbsiqdib.site @ads
 zxgokjzrugpms.online @ads
 zxgzgkqiqaqck.online @ads
+zxhhijvqkzlin.website @ads
 zxhled.cfd @ads
 zxjnlsqprjjqo.space @ads
 zxjshtdjvtfhb.site @ads
