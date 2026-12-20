@@ -2,8 +2,8 @@
 #!desc=每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。
 #!homepage=https://github.com/217heidai/adblockfilters
 #!source=https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockshadowrocket.sgmodule
-#!version=20261220184526-f1daacd
-#!updated=2026/12/20 18:45:26
+#!version=20261220221206-6a4dddd
+#!updated=2026/12/20 22:12:06
 
 [Rule]
 DOMAIN-SUFFIX,0--d.com,REJECT-DROP
@@ -1092,6 +1092,7 @@ DOMAIN-SUFFIX,13p76nnir.de,REJECT-DROP
 DOMAIN-SUFFIX,13tabs.com,REJECT-DROP
 DOMAIN-SUFFIX,srepdata.13wmaz.com,REJECT-DROP
 DOMAIN-SUFFIX,ywrcqa.13wmaz.com,REJECT-DROP
+DOMAIN-SUFFIX,13ymospvsp.com,REJECT-DROP
 DOMAIN-SUFFIX,gtm.1401cha.com.br,REJECT-DROP
 DOMAIN-SUFFIX,1401home.com,REJECT-DROP
 DOMAIN-SUFFIX,140proof.com,REJECT-DROP
@@ -6336,6 +6337,7 @@ DOMAIN-SUFFIX,9lwl6rsk.xyz,REJECT-DROP
 DOMAIN-SUFFIX,9m.no,REJECT-DROP
 DOMAIN-SUFFIX,9m4925162vrvp9qrolth5.cyou,REJECT-DROP
 DOMAIN-SUFFIX,9m4xkmxy9rmrkh5.cyou,REJECT-DROP
+DOMAIN-SUFFIX,9m7jnifo4c52vx.cfd,REJECT-DROP
 DOMAIN-SUFFIX,9ma1sr1tb1.com,REJECT-DROP
 DOMAIN-SUFFIX,www.9malls.co.uk,REJECT-DROP
 DOMAIN-SUFFIX,9mdg9cu59.com,REJECT-DROP
@@ -21607,7 +21609,6 @@ DOMAIN-SUFFIX,altvecto-ch.com,REJECT-DROP
 DOMAIN-SUFFIX,altvecto-fr.com,REJECT-DROP
 DOMAIN-SUFFIX,altvecto-nz.live,REJECT-DROP
 DOMAIN-SUFFIX,altvecto.digital,REJECT-DROP
-DOMAIN-SUFFIX,altwi-zgs.com,REJECT-DROP
 DOMAIN-SUFFIX,alty.fun,REJECT-DROP
 DOMAIN-SUFFIX,load.d.alu-profile-zuschnitt.de,REJECT-DROP
 DOMAIN-SUFFIX,analytic.alu.edu.rs,REJECT-DROP
@@ -32172,6 +32173,7 @@ DOMAIN-SUFFIX,protection.azpolice.com,REJECT-DROP
 DOMAIN-SUFFIX,azqlpqdqftmdyc.com,REJECT-DROP
 DOMAIN-SUFFIX,azqzdzdczrcxn.space,REJECT-DROP
 DOMAIN-SUFFIX,analytics.azrhymes.com,REJECT-DROP
+DOMAIN-SUFFIX,azrixczegnjfj.site,REJECT-DROP
 DOMAIN-SUFFIX,azrzuqoaghfn.com,REJECT-DROP
 DOMAIN-SUFFIX,azsao.com,REJECT-DROP
 DOMAIN-SUFFIX,pixel.azshopp.com,REJECT-DROP
@@ -37766,6 +37768,7 @@ DOMAIN-SUFFIX,go.betql.co,REJECT-DROP
 DOMAIN-SUFFIX,betr-for-tod.com,REJECT-DROP
 DOMAIN-SUFFIX,betrad.com,REJECT-DROP
 DOMAIN-SUFFIX,cv.betrading.jp,REJECT-DROP
+DOMAIN-SUFFIX,betraildowcotealmudes.cfd,REJECT-DROP
 DOMAIN-SUFFIX,betrayalbadger.com,REJECT-DROP
 DOMAIN-SUFFIX,betrayedjoltmethod.com,REJECT-DROP
 DOMAIN-SUFFIX,betrebels-casino.fr,REJECT-DROP
@@ -42966,6 +42969,7 @@ DOMAIN-SUFFIX,fine.bonjoutbeauty.com,REJECT-DROP
 DOMAIN-SUFFIX,bonkers.name,REJECT-DROP
 DOMAIN-SUFFIX,sst.bonkerscompetitions.co.uk,REJECT-DROP
 DOMAIN-SUFFIX,ukxefa.bonkids.ru,REJECT-DROP
+DOMAIN-SUFFIX,bonksjuba.com,REJECT-DROP
 DOMAIN-SUFFIX,nym5c.bonlook.com,REJECT-DROP
 DOMAIN-SUFFIX,tzhfxe.bonlook.com,REJECT-DROP
 DOMAIN-SUFFIX,qtqcd.bonmarche.co.uk,REJECT-DROP
@@ -44171,6 +44175,7 @@ DOMAIN-SUFFIX,matomo.bpifrance.fr,REJECT-DROP
 DOMAIN-SUFFIX,matomo.mtm.cloud.bpifrance.fr,REJECT-DROP
 DOMAIN-SUFFIX,bpigydbzlrszz.online,REJECT-DROP
 DOMAIN-SUFFIX,bpj9qt97jk87c6.cyou,REJECT-DROP
+DOMAIN-SUFFIX,bpk4w2ulox.com,REJECT-DROP
 DOMAIN-SUFFIX,bpkeydnjfxnlr.site,REJECT-DROP
 DOMAIN-SUFFIX,bpl.kr,REJECT-DROP
 DOMAIN-SUFFIX,bplay-argentina.com,REJECT-DROP
@@ -52549,6 +52554,7 @@ DOMAIN-SUFFIX,caudexintrine.com,REJECT-DROP
 DOMAIN-SUFFIX,caue971.org,REJECT-DROP
 DOMAIN-SUFFIX,trck.info.cauinsure.com,REJECT-DROP
 DOMAIN-SUFFIX,cauldronfest.com,REJECT-DROP
+DOMAIN-SUFFIX,caulisexuviatumion.cfd,REJECT-DROP
 DOMAIN-SUFFIX,redtrack.cauly.asia,REJECT-DROP
 DOMAIN-SUFFIX,cauly.co.kr,REJECT-DROP
 DOMAIN-SUFFIX,cauquibipod.com,REJECT-DROP
@@ -67424,6 +67430,7 @@ DOMAIN-SUFFIX,response.cwjobs.co.uk,REJECT-DROP
 DOMAIN-SUFFIX,cwjsqxncdsvni.website,REJECT-DROP
 DOMAIN-SUFFIX,cwlnrlnmalwof.site,REJECT-DROP
 DOMAIN-SUFFIX,cwlrlyxjmctws.online,REJECT-DROP
+DOMAIN-SUFFIX,cwmkhxxobubqy.site,REJECT-DROP
 DOMAIN-SUFFIX,cwnqfrehigqdb.online,REJECT-DROP
 DOMAIN-SUFFIX,cwoamjkma.com,REJECT-DROP
 DOMAIN-SUFFIX,stape.cwodontologia.com.br,REJECT-DROP
@@ -73158,6 +73165,7 @@ DOMAIN-SUFFIX,ni.deputespuszta.qpon,REJECT-DROP
 DOMAIN-SUFFIX,deputizeeverydayexorcist.com,REJECT-DROP
 DOMAIN-SUFFIX,deputizepacifistwipe.com,REJECT-DROP
 DOMAIN-SUFFIX,deputydelicacyopt.com,REJECT-DROP
+DOMAIN-SUFFIX,deputyiulus.com,REJECT-DROP
 DOMAIN-SUFFIX,depwwdntgavyc.website,REJECT-DROP
 DOMAIN-SUFFIX,deqik.com,REJECT-DROP
 DOMAIN-SUFFIX,awqtz.deqor.ai,REJECT-DROP
@@ -87508,6 +87516,7 @@ DOMAIN-SUFFIX,enrtx.com,REJECT-DROP
 DOMAIN-SUFFIX,piwik.ens-paris-saclay.fr,REJECT-DROP
 DOMAIN-SUFFIX,ads.ens.dk,REJECT-DROP
 DOMAIN-SUFFIX,load.tracking.ensarduman.ro,REJECT-DROP
+DOMAIN-SUFFIX,ensategnawer.cfd,REJECT-DROP
 DOMAIN-SUFFIX,data.ajo-sandbox.ensemble.com,REJECT-DROP
 DOMAIN-SUFFIX,sst.ensembleballet.dk,REJECT-DROP
 DOMAIN-SUFFIX,ensenadasportfishing.com,REJECT-DROP
@@ -101719,6 +101728,7 @@ DOMAIN-SUFFIX,footprint.frizznflame.com,REJECT-DROP
 DOMAIN-SUFFIX,frizzsince.com,REJECT-DROP
 DOMAIN-SUFFIX,frjbyduygjwbk.site,REJECT-DROP
 DOMAIN-SUFFIX,frjcysbrsmklq.site,REJECT-DROP
+DOMAIN-SUFFIX,frjslaaqiydqq.website,REJECT-DROP
 DOMAIN-SUFFIX,frjytkovagcmo.site,REJECT-DROP
 DOMAIN-SUFFIX,frkytw.web.app,REJECT-DROP
 DOMAIN-SUFFIX,web.frl-anna.at,REJECT-DROP
@@ -102806,6 +102816,7 @@ DOMAIN-SUFFIX,fushion-totch.shop,REJECT-DROP
 DOMAIN-SUFFIX,stape.fusie.pt,REJECT-DROP
 DOMAIN-SUFFIX,fusilmbori.click,REJECT-DROP
 DOMAIN-SUFFIX,sgtm.fusimprov.be,REJECT-DROP
+DOMAIN-SUFFIX,fusingnesting.rest,REJECT-DROP
 DOMAIN-SUFFIX,stats.fusion-fall.net,REJECT-DROP
 DOMAIN-SUFFIX,fusionads.net,REJECT-DROP
 DOMAIN-SUFFIX,server.fusionarena.ch,REJECT-DROP
@@ -103018,6 +103029,7 @@ DOMAIN-SUFFIX,fveibjhhwenze.website,REJECT-DROP
 DOMAIN-SUFFIX,fvfabtecrmfua.website,REJECT-DROP
 DOMAIN-SUFFIX,fvfizj.icu,REJECT-DROP
 DOMAIN-SUFFIX,fvfxpkmo.icu,REJECT-DROP
+DOMAIN-SUFFIX,fvgmmeirdtuim.website,REJECT-DROP
 DOMAIN-SUFFIX,fvgnrpuiatgtj.online,REJECT-DROP
 DOMAIN-SUFFIX,fvgywvnchmqgy.site,REJECT-DROP
 DOMAIN-SUFFIX,fvibcxczgkhmd.website,REJECT-DROP
@@ -103107,6 +103119,7 @@ DOMAIN-SUFFIX,fwvduofolpzzj.site,REJECT-DROP
 DOMAIN-SUFFIX,fwvniroflozwd.website,REJECT-DROP
 DOMAIN-SUFFIX,fwvonuigotkft.space,REJECT-DROP
 DOMAIN-SUFFIX,fwvzx907rr.com,REJECT-DROP
+DOMAIN-SUFFIX,fwwuqayxtvoii.site,REJECT-DROP
 DOMAIN-SUFFIX,fwwznzzkzzhwo.website,REJECT-DROP
 DOMAIN-SUFFIX,fwyhwomzcudcj.site,REJECT-DROP
 DOMAIN-SUFFIX,fwzqvloprinqx.space,REJECT-DROP
@@ -103284,6 +103297,7 @@ DOMAIN-SUFFIX,sms.uatnews.fyrst.de,REJECT-DROP
 DOMAIN-SUFFIX,fyrtheupwyj.firebaseapp.com,REJECT-DROP
 DOMAIN-SUFFIX,load.a.fysia.se,REJECT-DROP
 DOMAIN-SUFFIX,data.fytegrowth.com,REJECT-DROP
+DOMAIN-SUFFIX,fyvaxonagacepy.com,REJECT-DROP
 DOMAIN-SUFFIX,fyvorawixcryptosoft-com.pages.dev,REJECT-DROP
 DOMAIN-SUFFIX,fywkuzp.ru,REJECT-DROP
 DOMAIN-SUFFIX,aerc.fyxer.com,REJECT-DROP
@@ -107778,6 +107792,7 @@ DOMAIN-SUFFIX,gkxuifkljnmet.online,REJECT-DROP
 DOMAIN-SUFFIX,gkyaggtewwucj.online,REJECT-DROP
 DOMAIN-SUFFIX,gkykualpafxny.site,REJECT-DROP
 DOMAIN-SUFFIX,gkyropoulos.com,REJECT-DROP
+DOMAIN-SUFFIX,gkyxchovwgbyw.online,REJECT-DROP
 DOMAIN-SUFFIX,gkzbtvtyvvktr.online,REJECT-DROP
 DOMAIN-SUFFIX,ad-api.gl-inet.com,REJECT-DROP
 DOMAIN-SUFFIX,dwga.gl-me.com,REJECT-DROP
@@ -122988,6 +123003,7 @@ DOMAIN-SUFFIX,hukpartrlunyg.website,REJECT-DROP
 DOMAIN-SUFFIX,phonetrack.hukumkaikka.in,REJECT-DROP
 DOMAIN-SUFFIX,set.hulebrand.com,REJECT-DROP
 DOMAIN-SUFFIX,images.go.hulft.com,REJECT-DROP
+DOMAIN-SUFFIX,hulftirrehw.in,REJECT-DROP
 DOMAIN-SUFFIX,ox-d.hulkshare.com,REJECT-DROP
 DOMAIN-SUFFIX,sgtm.hullaballoosales.com,REJECT-DROP
 DOMAIN-SUFFIX,has.hullabaloofestival.nl,REJECT-DROP
@@ -124818,6 +124834,7 @@ DOMAIN-SUFFIX,mdws.icsavings.ca,REJECT-DROP
 DOMAIN-SUFFIX,icsavwuhhpwey.com,REJECT-DROP
 DOMAIN-SUFFIX,sst.icscards.nl,REJECT-DROP
 DOMAIN-SUFFIX,gtm.icsconsorcio.com.br,REJECT-DROP
+DOMAIN-SUFFIX,icshmvzreesxi.website,REJECT-DROP
 DOMAIN-SUFFIX,info.icslearn.co.uk,REJECT-DROP
 DOMAIN-SUFFIX,icsocthifkbge.online,REJECT-DROP
 DOMAIN-SUFFIX,icstats.nl,REJECT-DROP
@@ -127467,6 +127484,7 @@ DOMAIN-SUFFIX,india-visa-online.com,REJECT-DROP
 DOMAIN-SUFFIX,india-visas.org,REJECT-DROP
 DOMAIN-SUFFIX,www.indiads.com,REJECT-DROP
 DOMAIN-SUFFIX,indiae-visa.com,REJECT-DROP
+DOMAIN-SUFFIX,indiaeta.com,REJECT-DROP
 DOMAIN-SUFFIX,indiaevisas.org,REJECT-DROP
 DOMAIN-SUFFIX,indiaevisaservice.com,REJECT-DROP
 DOMAIN-SUFFIX,indiafacts.org,REJECT-DROP
@@ -131007,6 +131025,7 @@ DOMAIN-SUFFIX,irkmmphtfjapg.website,REJECT-DROP
 DOMAIN-SUFFIX,irksomegrateindustrious.com,REJECT-DROP
 DOMAIN-SUFFIX,irksomereplica.com,REJECT-DROP
 DOMAIN-SUFFIX,log.irkwdp.com,REJECT-DROP
+DOMAIN-SUFFIX,irkzsehwfjkbo.site,REJECT-DROP
 DOMAIN-SUFFIX,ct.irl.co,REJECT-DROP
 DOMAIN-SUFFIX,ct.irl.com,REJECT-DROP
 DOMAIN-SUFFIX,lets-dev.irl.com,REJECT-DROP
@@ -132365,6 +132384,7 @@ DOMAIN-SUFFIX,iwinclub.games,REJECT-DROP
 DOMAIN-SUFFIX,iwinclub.me,REJECT-DROP
 DOMAIN-SUFFIX,sgtm.iwird.it,REJECT-DROP
 DOMAIN-SUFFIX,iwiszmmqwbyus.site,REJECT-DROP
+DOMAIN-SUFFIX,iwjorloolsmhw.online,REJECT-DROP
 DOMAIN-SUFFIX,iwkmyftxsvqyf.online,REJECT-DROP
 DOMAIN-SUFFIX,iwmdhhasckdnl.online,REJECT-DROP
 DOMAIN-SUFFIX,sentry.iwmedia.dev,REJECT-DROP
@@ -132870,6 +132890,7 @@ DOMAIN-SUFFIX,metrics.jagermeister.com,REJECT-DROP
 DOMAIN-SUFFIX,t.jagerne.ai,REJECT-DROP
 DOMAIN-SUFFIX,jagevirom.com,REJECT-DROP
 DOMAIN-SUFFIX,analytics-api-production.adse.jagex.com,REJECT-DROP
+DOMAIN-SUFFIX,jaggarymuhlies.com,REJECT-DROP
 DOMAIN-SUFFIX,jaghomeimprovement.com,REJECT-DROP
 DOMAIN-SUFFIX,jagisjbavpwdj.space,REJECT-DROP
 DOMAIN-SUFFIX,mautic.jagodo.vn,REJECT-DROP
@@ -133983,6 +134004,7 @@ DOMAIN-SUFFIX,server.jennyoconnor.com,REJECT-DROP
 DOMAIN-SUFFIX,jennyscoronablog.com,REJECT-DROP
 DOMAIN-SUFFIX,jennyvisits.com,REJECT-DROP
 DOMAIN-SUFFIX,jenonaw.com,REJECT-DROP
+DOMAIN-SUFFIX,jenpziftjktan.website,REJECT-DROP
 DOMAIN-SUFFIX,tracking.jens-neubeck.com,REJECT-DROP
 DOMAIN-SUFFIX,matomo2.jensarbogast.de,REJECT-DROP
 DOMAIN-SUFFIX,info.jensenhughes.com,REJECT-DROP
@@ -134427,6 +134449,7 @@ DOMAIN-SUFFIX,jhkfd.com,REJECT-DROP
 DOMAIN-SUFFIX,jhkjl.top,REJECT-DROP
 DOMAIN-SUFFIX,jhkrexvvfd.com,REJECT-DROP
 DOMAIN-SUFFIX,jhloeccwchpee.space,REJECT-DROP
+DOMAIN-SUFFIX,jhlvzxpzaxdhb.online,REJECT-DROP
 DOMAIN-SUFFIX,jhmc168.com,REJECT-DROP
 DOMAIN-SUFFIX,jhnvsxmcitxye.site,REJECT-DROP
 DOMAIN-SUFFIX,jhnwr.com,REJECT-DROP
@@ -135092,6 +135115,7 @@ DOMAIN-SUFFIX,jmesmd.com,REJECT-DROP
 DOMAIN-SUFFIX,jmfbfjcsyqqth.online,REJECT-DROP
 DOMAIN-SUFFIX,jmforfxoetndf.online,REJECT-DROP
 DOMAIN-SUFFIX,jmfpvytgjzdba.site,REJECT-DROP
+DOMAIN-SUFFIX,jmg2fg667l.com,REJECT-DROP
 DOMAIN-SUFFIX,jmgads.com,REJECT-DROP
 DOMAIN-SUFFIX,jmgehn.cn,REJECT-DROP
 DOMAIN-SUFFIX,jmgyhz.com,REJECT-DROP
@@ -137484,6 +137508,7 @@ DOMAIN-SUFFIX,jzcvpqoorkigm.site,REJECT-DROP
 DOMAIN-SUFFIX,jzcwhjknsxtbz.online,REJECT-DROP
 DOMAIN-SUFFIX,jzdwl4.cn,REJECT-DROP
 DOMAIN-SUFFIX,jzecvnqkpg.com,REJECT-DROP
+DOMAIN-SUFFIX,jzembwjqituzf.website,REJECT-DROP
 DOMAIN-SUFFIX,jzfciiwgqwzxx.online,REJECT-DROP
 DOMAIN-SUFFIX,jzfrcctrmyclt.space,REJECT-DROP
 DOMAIN-SUFFIX,jzhbethwfhnlq.space,REJECT-DROP
@@ -139962,6 +139987,7 @@ DOMAIN-SUFFIX,sarver.khatirajbd.com,REJECT-DROP
 DOMAIN-SUFFIX,ssr.khayals.com,REJECT-DROP
 DOMAIN-SUFFIX,khbutla.cc,REJECT-DROP
 DOMAIN-SUFFIX,khccdmsgobvjz.space,REJECT-DROP
+DOMAIN-SUFFIX,khdcsfyzlsawx.website,REJECT-DROP
 DOMAIN-SUFFIX,khddcislptuzt.online,REJECT-DROP
 DOMAIN-SUFFIX,khedassphene.com,REJECT-DROP
 DOMAIN-SUFFIX,kcbd.khedmatcollection.com,REJECT-DROP
@@ -146761,6 +146787,7 @@ DOMAIN-SUFFIX,ldhy.click,REJECT-DROP
 DOMAIN-SUFFIX,ldin.uk,REJECT-DROP
 DOMAIN-SUFFIX,ldiukrhlzqxus.space,REJECT-DROP
 DOMAIN-SUFFIX,ldjchxxckstvq.space,REJECT-DROP
+DOMAIN-SUFFIX,ldkukylbqx.com,REJECT-DROP
 DOMAIN-SUFFIX,ldldzsxhyrojs.space,REJECT-DROP
 DOMAIN-SUFFIX,ldlqnkdbozjjp.space,REJECT-DROP
 DOMAIN-SUFFIX,ldlyaohsraosg.online,REJECT-DROP
@@ -147722,6 +147749,7 @@ DOMAIN-SUFFIX,psglcb.leiturinha.com.br,REJECT-DROP
 DOMAIN-SUFFIX,sgtm.leiturinha.com.br,REJECT-DROP
 DOMAIN-SUFFIX,wt.leitz.org,REJECT-DROP
 DOMAIN-SUFFIX,leiyyhmkdvigz.website,REJECT-DROP
+DOMAIN-SUFFIX,lej511y713prbj.rest,REJECT-DROP
 DOMAIN-SUFFIX,pa.lejdc.fr,REJECT-DROP
 DOMAIN-SUFFIX,utiq.lejdc.fr,REJECT-DROP
 DOMAIN-SUFFIX,vmrwcy.lejebolig.dk,REJECT-DROP
@@ -151244,6 +151272,7 @@ DOMAIN-SUFFIX,lkadhbifkzvtt.online,REJECT-DROP
 DOMAIN-SUFFIX,koi.lkae.dev,REJECT-DROP
 DOMAIN-SUFFIX,lkahiwjvotmjg.site,REJECT-DROP
 DOMAIN-SUFFIX,lkalite.info,REJECT-DROP
+DOMAIN-SUFFIX,lkavwnzndpdoo.website,REJECT-DROP
 DOMAIN-SUFFIX,lkcfyglveryvl.online,REJECT-DROP
 DOMAIN-SUFFIX,lkcoffe.com,REJECT-DROP
 DOMAIN-SUFFIX,lkcpqdfwlogsq.online,REJECT-DROP
@@ -152755,6 +152784,7 @@ DOMAIN-SUFFIX,ss.lotodamedecoeur.ca,REJECT-DROP
 DOMAIN-SUFFIX,ssrlot.lotoquebec.com,REJECT-DROP
 DOMAIN-SUFFIX,metrics.lotos-pharma.com,REJECT-DROP
 DOMAIN-SUFFIX,sst.lotos-pharma.com,REJECT-DROP
+DOMAIN-SUFFIX,lotoschorion.com,REJECT-DROP
 DOMAIN-SUFFIX,dados.lotosonhos.com,REJECT-DROP
 DOMAIN-SUFFIX,stape.lotosport.com.br,REJECT-DROP
 DOMAIN-SUFFIX,stape1.lotosport.com.br,REJECT-DROP
@@ -153753,6 +153783,7 @@ DOMAIN-SUFFIX,luckybounce.fr,REJECT-DROP
 DOMAIN-SUFFIX,dgldo.luckybrand.com,REJECT-DROP
 DOMAIN-SUFFIX,mnaom.luckybrand.com,REJECT-DROP
 DOMAIN-SUFFIX,sedge.luckybrand.com,REJECT-DROP
+DOMAIN-SUFFIX,luckycactus.pro,REJECT-DROP
 DOMAIN-SUFFIX,luckycapone-casino.fr,REJECT-DROP
 DOMAIN-SUFFIX,luckycasino-fr.fr,REJECT-DROP
 DOMAIN-SUFFIX,luckycasino-france.fr,REJECT-DROP
@@ -177291,6 +177322,7 @@ DOMAIN-SUFFIX,analytics.nioleads.com,REJECT-DROP
 DOMAIN-SUFFIX,nioodcdlnifka.site,REJECT-DROP
 DOMAIN-SUFFIX,sst.niora.ai,REJECT-DROP
 DOMAIN-SUFFIX,t.niostem.com,REJECT-DROP
+DOMAIN-SUFFIX,niotameng.rest,REJECT-DROP
 DOMAIN-SUFFIX,nsst.nioteas.at,REJECT-DROP
 DOMAIN-SUFFIX,nsst.nioteas.be,REJECT-DROP
 DOMAIN-SUFFIX,nsst.nioteas.ca,REJECT-DROP
@@ -179674,6 +179706,7 @@ DOMAIN-SUFFIX,nptrddlukizbf.site,REJECT-DROP
 DOMAIN-SUFFIX,npttech.com,REJECT-DROP
 DOMAIN-SUFFIX,marketing.npuins.com,REJECT-DROP
 DOMAIN-SUFFIX,npunfxleurmlu.space,REJECT-DROP
+DOMAIN-SUFFIX,nputnkzfnofie.site,REJECT-DROP
 DOMAIN-SUFFIX,npvos.com,REJECT-DROP
 DOMAIN-SUFFIX,npwyildqeanlo.online,REJECT-DROP
 DOMAIN-SUFFIX,npwzzebiufwws.site,REJECT-DROP
@@ -182217,7 +182250,7 @@ DOMAIN-SUFFIX,data-plausible.officeviewer.org,REJECT-DROP
 DOMAIN-SUFFIX,load.data.officewalker.com,REJECT-DROP
 DOMAIN-SUFFIX,marketing.officewiseco.com,REJECT-DROP
 DOMAIN-SUFFIX,smetrics.officeworks.com.au,REJECT-DROP
-DOMAIN-SUFFIX,official-coupons.com,REJECT-DROP
+DOMAIN-SUFFIX,cp.official-coupons.com,REJECT-DROP
 DOMAIN-SUFFIX,cp.official-deals.co.uk,REJECT-DROP
 DOMAIN-SUFFIX,official-global.wixstudio.com,REJECT-DROP
 DOMAIN-SUFFIX,official-iq-test.kr,REJECT-DROP
@@ -191146,6 +191179,7 @@ DOMAIN-SUFFIX,stapepoa.pelvclinic.com.br,REJECT-DROP
 DOMAIN-SUFFIX,g.pelvicclock.com,REJECT-DROP
 DOMAIN-SUFFIX,load.sgtm.pelvicpainrelief.com,REJECT-DROP
 DOMAIN-SUFFIX,data.pelvipulsepro.com,REJECT-DROP
+DOMAIN-SUFFIX,pelvisgeogen.click,REJECT-DROP
 DOMAIN-SUFFIX,sst.pem-haly.cz,REJECT-DROP
 DOMAIN-SUFFIX,sst.pem-haly.sk,REJECT-DROP
 DOMAIN-SUFFIX,indir.pembepanjur.com,REJECT-DROP
@@ -202670,6 +202704,7 @@ DOMAIN-SUFFIX,neoss.pytcolombia.com,REJECT-DROP
 DOMAIN-SUFFIX,pyth-usste.top,REJECT-DROP
 DOMAIN-SUFFIX,analytics.python.org,REJECT-DROP
 DOMAIN-SUFFIX,pytm26vg9v.com,REJECT-DROP
+DOMAIN-SUFFIX,pytrhoekgvngd.website,REJECT-DROP
 DOMAIN-SUFFIX,pytswepoazpej.website,REJECT-DROP
 DOMAIN-SUFFIX,pyudirsgzbzbq.site,REJECT-DROP
 DOMAIN-SUFFIX,dcs.pyur.com,REJECT-DROP
@@ -202916,6 +202951,7 @@ DOMAIN-SUFFIX,qbdtjnxxkygrl.site,REJECT-DROP
 DOMAIN-SUFFIX,qbgfunjzdlynw.space,REJECT-DROP
 DOMAIN-SUFFIX,qbiapxkofrlix.online,REJECT-DROP
 DOMAIN-SUFFIX,qbiavgzkhyqji.space,REJECT-DROP
+DOMAIN-SUFFIX,qbihvqrmvjhys.site,REJECT-DROP
 DOMAIN-SUFFIX,sst.qbimmigrationlaw.com,REJECT-DROP
 DOMAIN-SUFFIX,qbipmmfyscior.site,REJECT-DROP
 DOMAIN-SUFFIX,qbittorrent.com,REJECT-DROP
@@ -203956,6 +203992,7 @@ DOMAIN-SUFFIX,qsifmdjtagkcn.site,REJECT-DROP
 DOMAIN-SUFFIX,qsiikbrqpfcld.site,REJECT-DROP
 DOMAIN-SUFFIX,qsixcaxkudcdk.online,REJECT-DROP
 DOMAIN-SUFFIX,qsjdi1vyq.com,REJECT-DROP
+DOMAIN-SUFFIX,qsjfzjszvbfwl.online,REJECT-DROP
 DOMAIN-SUFFIX,server.qskinz.com,REJECT-DROP
 DOMAIN-SUFFIX,qslbgfkl.com,REJECT-DROP
 DOMAIN-SUFFIX,qsncpqbnathon.site,REJECT-DROP
@@ -207679,6 +207716,7 @@ DOMAIN-SUFFIX,rebornreal.com,REJECT-DROP
 DOMAIN-SUFFIX,st.rebornskinstore.com,REJECT-DROP
 DOMAIN-SUFFIX,server.rebotecbrasil.com.br,REJECT-DROP
 DOMAIN-SUFFIX,stape.reboundreturns.com,REJECT-DROP
+DOMAIN-SUFFIX,reboxcoumararivaled.cfd,REJECT-DROP
 DOMAIN-SUFFIX,load.sgtm.rebozocopenhagen.dk,REJECT-DROP
 DOMAIN-SUFFIX,rebrandsoftware.com,REJECT-DROP
 DOMAIN-SUFFIX,stape.rebrascon.com.br,REJECT-DROP
@@ -212083,6 +212121,7 @@ DOMAIN-SUFFIX,riznacnik-hr.net,REJECT-DROP
 DOMAIN-SUFFIX,riznovar.digital,REJECT-DROP
 DOMAIN-SUFFIX,riznovar.net,REJECT-DROP
 DOMAIN-SUFFIX,analytics.rizospastis.gr,REJECT-DROP
+DOMAIN-SUFFIX,rizruflxzgcqe.space,REJECT-DROP
 DOMAIN-SUFFIX,rizz-casino-fr.fr,REJECT-DROP
 DOMAIN-SUFFIX,gtm.rizziprofumerie.com,REJECT-DROP
 DOMAIN-SUFFIX,analytics.rizzipsum.com,REJECT-DROP
@@ -215243,6 +215282,7 @@ DOMAIN-SUFFIX,meer.ruysschaert.be,REJECT-DROP
 DOMAIN-SUFFIX,ruytsxohizytc.online,REJECT-DROP
 DOMAIN-SUFFIX,ruzi-hana.co.jp,REJECT-DROP
 DOMAIN-SUFFIX,stats-ruzickap-github-io.ruzicka.dev,REJECT-DROP
+DOMAIN-SUFFIX,ruzocajuwerahi.com,REJECT-DROP
 DOMAIN-SUFFIX,partner.ruzovyslon.cz,REJECT-DROP
 DOMAIN-SUFFIX,ruzrrgqtqukxm.online,REJECT-DROP
 DOMAIN-SUFFIX,ruzvadoai.sbs,REJECT-DROP
@@ -219099,7 +219139,6 @@ DOMAIN-SUFFIX,images.messages.seagate.com,REJECT-DROP
 DOMAIN-SUFFIX,nbg.seagate.com,REJECT-DROP
 DOMAIN-SUFFIX,ssgtm.seagulllightinglights.com,REJECT-DROP
 DOMAIN-SUFFIX,telemetry.seagullscientific.com,REJECT-DROP
-DOMAIN-SUFFIX,seagulltee.com,REJECT-DROP
 DOMAIN-SUFFIX,lamprey.seagyndavis.com,REJECT-DROP
 DOMAIN-SUFFIX,pages.e.seahawksemail.com,REJECT-DROP
 DOMAIN-SUFFIX,trck.response.seahawksemail.com,REJECT-DROP
@@ -222514,6 +222553,7 @@ DOMAIN-SUFFIX,links.sheroes.in,REJECT-DROP
 DOMAIN-SUFFIX,sgtm.sherpa-adv.it,REJECT-DROP
 DOMAIN-SUFFIX,gtm.sherpa-robotics.com,REJECT-DROP
 DOMAIN-SUFFIX,analytics.sherpa.com.tr,REJECT-DROP
+DOMAIN-SUFFIX,sherpamtd.rest,REJECT-DROP
 DOMAIN-SUFFIX,info.sherriffhealthcaresearch.com,REJECT-DROP
 DOMAIN-SUFFIX,gugmlj.sherrilltree.com,REJECT-DROP
 DOMAIN-SUFFIX,analytics.e.sherwin-williams.com,REJECT-DROP
@@ -222687,6 +222727,7 @@ DOMAIN-SUFFIX,shinyalto.me,REJECT-DROP
 DOMAIN-SUFFIX,shinyalto.mobi,REJECT-DROP
 DOMAIN-SUFFIX,shinyalto.pro,REJECT-DROP
 DOMAIN-SUFFIX,shinybanjo.pro,REJECT-DROP
+DOMAIN-SUFFIX,shinybead.info,REJECT-DROP
 DOMAIN-SUFFIX,shinybirdwhispered.com,REJECT-DROP
 DOMAIN-SUFFIX,analytics.shinycleanerapp.com,REJECT-DROP
 DOMAIN-SUFFIX,www.shinyechogz.name,REJECT-DROP
@@ -227684,6 +227725,7 @@ DOMAIN-SUFFIX,snerventos.casa,REJECT-DROP
 DOMAIN-SUFFIX,matomo.snfabrics.eu,REJECT-DROP
 DOMAIN-SUFFIX,sngpyudhhdjca.space,REJECT-DROP
 DOMAIN-SUFFIX,gds.sngruppen.se,REJECT-DROP
+DOMAIN-SUFFIX,sngxlayxoryes.website,REJECT-DROP
 DOMAIN-SUFFIX,sni.ps,REJECT-DROP
 DOMAIN-SUFFIX,sniadaniowaklasa.pl,REJECT-DROP
 DOMAIN-SUFFIX,snianna.ru,REJECT-DROP
@@ -231935,6 +231977,7 @@ DOMAIN-SUFFIX,load.sst.srsecurevision.xyz,REJECT-DROP
 DOMAIN-SUFFIX,pages.srsmith.com,REJECT-DROP
 DOMAIN-SUFFIX,srta-prod-blue-beacon-1406921390.us-east-1.elb.amazonaws.com,REJECT-DROP
 DOMAIN-SUFFIX,gtm.srtfinancing.ca,REJECT-DROP
+DOMAIN-SUFFIX,srtmnztnssq.com,REJECT-DROP
 DOMAIN-SUFFIX,srtojuhusplto.space,REJECT-DROP
 DOMAIN-SUFFIX,srtrupwxwmqax.space,REJECT-DROP
 DOMAIN-SUFFIX,srtzxcr.bond,REJECT-DROP
@@ -244545,6 +244588,7 @@ DOMAIN-SUFFIX,analytics.thgexpress.de,REJECT-DROP
 DOMAIN-SUFFIX,thgh902ny.com,REJECT-DROP
 DOMAIN-SUFFIX,matomo.thh-friedensau.de,REJECT-DROP
 DOMAIN-SUFFIX,thhgsjcgqbvgg.site,REJECT-DROP
+DOMAIN-SUFFIX,thhgtzhschkna.site,REJECT-DROP
 DOMAIN-SUFFIX,thhoy.com,REJECT-DROP
 DOMAIN-SUFFIX,piwik.thi.de,REJECT-DROP
 DOMAIN-SUFFIX,stape.thiagoamsp.com.br,REJECT-DROP
@@ -255096,6 +255140,7 @@ DOMAIN-SUFFIX,umiwi.com,REJECT-DROP
 DOMAIN-SUFFIX,umjeuyvrejqbi.website,REJECT-DROP
 DOMAIN-SUFFIX,kires.umk-spo.biz,REJECT-DROP
 DOMAIN-SUFFIX,umkchjusteppy.site,REJECT-DROP
+DOMAIN-SUFFIX,umkuomkosenzd.space,REJECT-DROP
 DOMAIN-SUFFIX,umljflgaddcdk.space,REJECT-DROP
 DOMAIN-SUFFIX,umlwefxsrefxi.site,REJECT-DROP
 DOMAIN-SUFFIX,umlwjozzjdveq.website,REJECT-DROP
@@ -256517,6 +256562,7 @@ DOMAIN-SUFFIX,u.uouprem.com,REJECT-DROP
 DOMAIN-SUFFIX,uoutube.com,REJECT-DROP
 DOMAIN-SUFFIX,uovhmbxrkndvd.site,REJECT-DROP
 DOMAIN-SUFFIX,uovvobtfxeekw.site,REJECT-DROP
+DOMAIN-SUFFIX,uowvyldgkonrx.site,REJECT-DROP
 DOMAIN-SUFFIX,uoydzaom.xyz,REJECT-DROP
 DOMAIN-SUFFIX,uozbwocqypahe.site,REJECT-DROP
 DOMAIN-SUFFIX,uhn9.up-france.fr,REJECT-DROP
@@ -261072,6 +261118,7 @@ DOMAIN-SUFFIX,mystery.vfmleonardo.com,REJECT-DROP
 DOMAIN-SUFFIX,vfmlgaxxc4.com,REJECT-DROP
 DOMAIN-SUFFIX,vfojvcbvfbekp.online,REJECT-DROP
 DOMAIN-SUFFIX,marketing.vfop.com,REJECT-DROP
+DOMAIN-SUFFIX,vfovidlmyf.in,REJECT-DROP
 DOMAIN-SUFFIX,vfqhky3tos.com,REJECT-DROP
 DOMAIN-SUFFIX,analytics.vfr-verlag.de,REJECT-DROP
 DOMAIN-SUFFIX,vfreecams.com,REJECT-DROP
@@ -265634,6 +265681,7 @@ DOMAIN-SUFFIX,vuezccq.shop,REJECT-DROP
 DOMAIN-SUFFIX,vufeba.digital,REJECT-DROP
 DOMAIN-SUFFIX,d.vuffeli.dk,REJECT-DROP
 DOMAIN-SUFFIX,vufskqjnnhnjt.site,REJECT-DROP
+DOMAIN-SUFFIX,vugevonkywhih.space,REJECT-DROP
 DOMAIN-SUFFIX,gtm.vuggebaby.no,REJECT-DROP
 DOMAIN-SUFFIX,vuhcddhaxdpev.website,REJECT-DROP
 DOMAIN-SUFFIX,vuibdmwyquueg.online,REJECT-DROP
@@ -266783,6 +266831,7 @@ DOMAIN-SUFFIX,u082.wapt.com,REJECT-DROP
 DOMAIN-SUFFIX,data.waptime.cn,REJECT-DROP
 DOMAIN-SUFFIX,a8clk.waq-online.com,REJECT-DROP
 DOMAIN-SUFFIX,ss.waqasqazi.com,REJECT-DROP
+DOMAIN-SUFFIX,waqbnxxj.com,REJECT-DROP
 DOMAIN-SUFFIX,load.nd.www.waqilife.com,REJECT-DROP
 DOMAIN-SUFFIX,best.waqir.com,REJECT-DROP
 DOMAIN-SUFFIX,waqool.com,REJECT-DROP
@@ -266799,6 +266848,7 @@ DOMAIN-SUFFIX,wbcygu.wardow.com,REJECT-DROP
 DOMAIN-SUFFIX,analytics.wardynski.com.pl,REJECT-DROP
 DOMAIN-SUFFIX,sst.wareable.com,REJECT-DROP
 DOMAIN-SUFFIX,waredot.com,REJECT-DROP
+DOMAIN-SUFFIX,wareeb.pk,REJECT-DROP
 DOMAIN-SUFFIX,inpney.warehouse-one.de,REJECT-DROP
 DOMAIN-SUFFIX,sst.warehouse.sa,REJECT-DROP
 DOMAIN-SUFFIX,warehousebyhappycons.com,REJECT-DROP
@@ -270428,7 +270478,7 @@ DOMAIN-SUFFIX,gw.wifey.com,REJECT-DROP
 DOMAIN-SUFFIX,a8.wifi-fami.com,REJECT-DROP
 DOMAIN-SUFFIX,a8.wifi-tokyo-rentalshop.com,REJECT-DROP
 DOMAIN-SUFFIX,log.wifi.com,REJECT-DROP
-DOMAIN-SUFFIX,wifi33.com,REJECT-DROP
+DOMAIN-SUFFIX,a.wifi33.com,REJECT-DROP
 DOMAIN-SUFFIX,analytics.wifi4games.com,REJECT-DROP
 DOMAIN-SUFFIX,load.data.wifilampkoning.nl,REJECT-DROP
 DOMAIN-SUFFIX,wifjoqpnviwlr.site,REJECT-DROP
@@ -273445,6 +273495,7 @@ DOMAIN-SUFFIX,wuscedrktaxsh.online,REJECT-DROP
 DOMAIN-SUFFIX,wusum.com,REJECT-DROP
 DOMAIN-SUFFIX,wusvbivefsvez.site,REJECT-DROP
 DOMAIN-SUFFIX,matomo.wut.de,REJECT-DROP
+DOMAIN-SUFFIX,wutejelazijefy.com,REJECT-DROP
 DOMAIN-SUFFIX,applytics.wutlk3t9mybdz.info,REJECT-DROP
 DOMAIN-SUFFIX,wuudbopbvctce.online,REJECT-DROP
 DOMAIN-SUFFIX,wuuslqecygzmf.site,REJECT-DROP
@@ -274642,6 +274693,7 @@ DOMAIN-SUFFIX,buzzer.xhofficial.com,REJECT-DROP
 DOMAIN-SUFFIX,collector.xhofficial.com,REJECT-DROP
 DOMAIN-SUFFIX,analytics.xhorizon.org,REJECT-DROP
 DOMAIN-SUFFIX,xhost.ro,REJECT-DROP
+DOMAIN-SUFFIX,xhounownxror.com,REJECT-DROP
 DOMAIN-SUFFIX,xhowfogabl.com,REJECT-DROP
 DOMAIN-SUFFIX,xhpjileqbhzwy.website,REJECT-DROP
 DOMAIN-SUFFIX,xhpygriykcgib.site,REJECT-DROP
@@ -274939,6 +274991,7 @@ DOMAIN-SUFFIX,hi.xiunm.com,REJECT-DROP
 DOMAIN-SUFFIX,xius.com,REJECT-DROP
 DOMAIN-SUFFIX,load.capi.xivada.nl,REJECT-DROP
 DOMAIN-SUFFIX,xivtiwrjgqrpo.website,REJECT-DROP
+DOMAIN-SUFFIX,xiwqumqqyxget.website,REJECT-DROP
 DOMAIN-SUFFIX,xiwussophvzio.site,REJECT-DROP
 DOMAIN-SUFFIX,a.xixiyishu.com,REJECT-DROP
 DOMAIN-SUFFIX,xixrdn.xyz,REJECT-DROP
@@ -277688,6 +277741,7 @@ DOMAIN-SUFFIX,ylzgktpchfoot.online,REJECT-DROP
 DOMAIN-SUFFIX,ylznwl.cn,REJECT-DROP
 DOMAIN-SUFFIX,ym3jmnu05.com,REJECT-DROP
 DOMAIN-SUFFIX,ym7reenipl9xngnyp.cfd,REJECT-DROP
+DOMAIN-SUFFIX,ymaegxshlehno.site,REJECT-DROP
 DOMAIN-SUFFIX,ymapp.com,REJECT-DROP
 DOMAIN-SUFFIX,ymbitawqzrqcf.online,REJECT-DROP
 DOMAIN-SUFFIX,ymbrbjxzfdljd.online,REJECT-DROP
@@ -278492,6 +278546,7 @@ DOMAIN-SUFFIX,wenxue.youzhicn.com,REJECT-DROP
 DOMAIN-SUFFIX,yovcb.com,REJECT-DROP
 DOMAIN-SUFFIX,s.yovite.com,REJECT-DROP
 DOMAIN-SUFFIX,yovoads.com,REJECT-DROP
+DOMAIN-SUFFIX,yowesemanant.click,REJECT-DROP
 DOMAIN-SUFFIX,load.gtm.yowie.pe,REJECT-DROP
 DOMAIN-SUFFIX,yowiespopian.com,REJECT-DROP
 DOMAIN-SUFFIX,yowsyejcaudph.site,REJECT-DROP
@@ -281352,6 +281407,7 @@ DOMAIN-SUFFIX,zlp6s.pw,REJECT-DROP
 DOMAIN-SUFFIX,zlps.xyz,REJECT-DROP
 DOMAIN-SUFFIX,zlqanhqrtjair.website,REJECT-DROP
 DOMAIN-SUFFIX,zlrwxkrwslawu.online,REJECT-DROP
+DOMAIN-SUFFIX,zlspqwwigjhlk.space,REJECT-DROP
 DOMAIN-SUFFIX,sgtm.zltahala.sk,REJECT-DROP
 DOMAIN-SUFFIX,zltffvowlssav.com,REJECT-DROP
 DOMAIN-SUFFIX,zltqrh.icu,REJECT-DROP
