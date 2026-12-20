@@ -3,9 +3,9 @@
 # Description: 适用于 V2ray、Xray 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockv2raylite.txt
-# Version: 20261220101048-c3b8a09
-# Last modified: 2026/12/20 10:10:48
-# Blocked domains: 6239
+# Version: 20261220184527-f1daacd
+# Last modified: 2026/12/20 18:45:27
+# Blocked domains: 6252
 #
 kwflvcdn.000dn.com @ads
 008k.com @ads
@@ -137,6 +137,7 @@ d1.1ppt.com @ads
 1sapp.com @ads
 1tlm.cn @ads
 1tvg524vih.com @ads
+1wkg.cn @ads
 www.wowjs.1www.cn @ads
 20091222.com @ads
 2009dddd.cn @ads
@@ -308,6 +309,7 @@ a.52zxw.com @ads
 54kefu.net @ads
 55.la @ads
 555sq.com.cn @ads
+5566333.cn @ads
 55726zubo56686.com @ads
 win.down.55kantu.com @ads
 acs.56.com @ads
@@ -469,6 +471,7 @@ ad7.com @ads
 adanxing.com @ads
 adbxb.com @ads
 adcome.cn @ads
+addsoprtoutlet.shop @ads
 adfunlink.com @ads
 adfuture.cn @ads
 xadsmartget.adgain.cn @ads
@@ -564,6 +567,7 @@ mlog.aipai.com @ads
 metrics.airasia.com @ads
 smetrics.airasia.com @ads
 t.airasia.com @ads
+airmb.com @ads
 bws.airwallex.com @ads
 domain.aishengji.com @ads
 aisnj.cn @ads
@@ -745,6 +749,7 @@ metrics.americanairlines.cn @ads
 sentry.amflowbikes.com @ads
 user-event-log.aminer.cn @ads
 amino-cn.com @ads
+3p.ampproject.net @ads
 aa.analog.com @ads
 abtest.analog.com @ads
 images.h.analog.com @ads
@@ -2262,6 +2267,7 @@ as1.m.hao123.com @ads
 mini.hao123.com @ads
 2.haoxue360.com @ads
 haozhuangji.com @ads
+happybao.com.cn @ads
 log.dc.cn.happyelements.com @ads
 hapying.com @ads
 hashnest.com @ads
@@ -2386,6 +2392,7 @@ dnkeeper.hicloud.com @ads
 events-dra.op.hicloud.com @ads
 events-dre.op.hicloud.com @ads
 events-drru.op.hicloud.com @ads
+events.op.hicloud.com @ads
 grs.hicloud.com @ads
 logbak.hicloud.com @ads
 logservice.hicloud.com @ads
@@ -3116,6 +3123,7 @@ l3j3glzp6g.com @ads
 laiqukeji.com @ads
 lop.lamimi.cn @ads
 lamtinchina.com @ads
+lanfw.com @ads
 brc.languageclass.cc @ads
 zq.lansedir.com @ads
 laomaotao.net @ads
@@ -3226,6 +3234,7 @@ analytics.likefont.com @ads
 lingd.cn @ads
 lingjunedu.com @ads
 ads.linkedin.cn @ads
+mid4.linkedin.com @ads
 linkhaitao.com @ads
 linkintec.cn @ads
 litchiads.com @ads
@@ -3674,7 +3683,6 @@ sentry.epay.ntes53.netease.com @ads
 sentry2.lx.netease.com @ads
 sigma-agentlog-mumusdk.proxima.nie.netease.com @ads
 vmonitor.ws.netease.com @ads
-netflixapp.com.cn @ads
 networkbench.com @ads
 t.home.news.cn @ads
 191126-luna-rentisto.newsingermany.com @ads
@@ -3697,6 +3705,7 @@ ad.nmjsjs.com @ads
 nnuc.cn @ads
 noone.ren @ads
 analytics.notegen.top @ads
+novabeyond.com @ads
 web.novogene.com @ads
 grow.nowcoder.com @ads
 a.nowscore.com @ads
@@ -3866,7 +3875,6 @@ open.play.cn @ads
 bdx.playnext.cn @ads
 pmensrl.cn @ads
 pmvlwjy.cn @ads
-po1c0tw4b2.com @ads
 dluat.pokerbros.net @ads
 i.pokerbros.net @ads
 polyfill-js.cn @ads
@@ -3939,6 +3947,7 @@ qf51ho9qtz.com @ads
 qfcdgy.cn @ads
 qguwoq.cn @ads
 qh7ptb6mc.com @ads
+qhdjhsc.com @ads
 jspassport.ssl.qhimg.com @ads
 qhkxs.cn @ads
 news.qhstatic.com @ads
@@ -4323,6 +4332,7 @@ rpahyhn.cn @ads
 rsturo.bond @ads
 rsvqlz.cn @ads
 rtbasia.com @ads
+rtbmax.com @ads
 rtbwave.com @ads
 rua50s4es8.com @ads
 ds.ruanwengfa.com @ads
@@ -4354,7 +4364,6 @@ hub5emu.sandai.net @ads
 hub5pn.wap.sandai.net @ads
 hub5pnc.sandai.net @ads
 hub5u.sandai.net @ads
-hubstat.sandai.net @ads
 idx.m.hub.sandai.net @ads
 mcfg.sandai.net @ads
 sandboxle.com.cn @ads
@@ -4795,6 +4804,7 @@ error.taobao.com.danuoyi.tbcache.com @ads
 httpdns.danuoyi.tbcache.com @ads
 g.tbcdn.cn @ads
 a1.tbuz.com.cn @ads
+tchkcc.cn @ads
 sg.tdatamaster.com @ads
 tdataspace.com @ads
 site.tdk.cn @ads
@@ -4849,6 +4859,7 @@ answers.teradata.com.cn @ads
 akamai-apigateway-gio-analytics.tesla.cn @ads
 akamai-apigateway-sentry.tesla.cn @ads
 testin.cn @ads
+tgfyq.cn @ads
 th7.cn @ads
 thecouriergy.cc @ads
 rudtrack.theepochtimes.com @ads
@@ -5817,6 +5828,7 @@ xt8esrr.com @ads
 ad.xtdrug.com @ads
 xtianqi.com.cn @ads
 xtjpdfr.cn @ads
+xtwjx.cn @ads
 xuan5.com @ads
 ad.xuanheng03.cn @ads
 xueaaaw.cn @ads
@@ -5929,6 +5941,7 @@ yiwk.com @ads
 logs.yiworld.com @ads
 wr.yiyouliao.com @ads
 js.yjbys.com @ads
+qpb1.sohu.com.cname209.yjs-cdn.com @ads
 l.ykimg.com @ads
 yklfg.cn @ads
 ykotyeo.cn @ads

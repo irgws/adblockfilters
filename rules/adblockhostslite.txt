@@ -3,9 +3,9 @@
 # Description: 适用于 hosts 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockhostslite.txt
-# Version: 20261220101047-c3b8a09
-# Last modified: 2026/12/20 10:10:47
-# Blocked domains: 6239
+# Version: 20261220184525-f1daacd
+# Last modified: 2026/12/20 18:45:25
+# Blocked domains: 6252
 #
 127.0.0.1	localhost
 127.0.0.1	localhost.localdomain
@@ -152,6 +152,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	1sapp.com
 0.0.0.0	1tlm.cn
 0.0.0.0	1tvg524vih.com
+0.0.0.0	1wkg.cn
 0.0.0.0	www.wowjs.1www.cn
 0.0.0.0	20091222.com
 0.0.0.0	2009dddd.cn
@@ -323,6 +324,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	54kefu.net
 0.0.0.0	55.la
 0.0.0.0	555sq.com.cn
+0.0.0.0	5566333.cn
 0.0.0.0	55726zubo56686.com
 0.0.0.0	win.down.55kantu.com
 0.0.0.0	acs.56.com
@@ -484,6 +486,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	adanxing.com
 0.0.0.0	adbxb.com
 0.0.0.0	adcome.cn
+0.0.0.0	addsoprtoutlet.shop
 0.0.0.0	adfunlink.com
 0.0.0.0	adfuture.cn
 0.0.0.0	xadsmartget.adgain.cn
@@ -579,6 +582,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	metrics.airasia.com
 0.0.0.0	smetrics.airasia.com
 0.0.0.0	t.airasia.com
+0.0.0.0	airmb.com
 0.0.0.0	bws.airwallex.com
 0.0.0.0	domain.aishengji.com
 0.0.0.0	aisnj.cn
@@ -760,6 +764,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	sentry.amflowbikes.com
 0.0.0.0	user-event-log.aminer.cn
 0.0.0.0	amino-cn.com
+0.0.0.0	3p.ampproject.net
 0.0.0.0	aa.analog.com
 0.0.0.0	abtest.analog.com
 0.0.0.0	images.h.analog.com
@@ -2277,6 +2282,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	mini.hao123.com
 0.0.0.0	2.haoxue360.com
 0.0.0.0	haozhuangji.com
+0.0.0.0	happybao.com.cn
 0.0.0.0	log.dc.cn.happyelements.com
 0.0.0.0	hapying.com
 0.0.0.0	hashnest.com
@@ -2401,6 +2407,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	events-dra.op.hicloud.com
 0.0.0.0	events-dre.op.hicloud.com
 0.0.0.0	events-drru.op.hicloud.com
+0.0.0.0	events.op.hicloud.com
 0.0.0.0	grs.hicloud.com
 0.0.0.0	logbak.hicloud.com
 0.0.0.0	logservice.hicloud.com
@@ -3131,6 +3138,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	laiqukeji.com
 0.0.0.0	lop.lamimi.cn
 0.0.0.0	lamtinchina.com
+0.0.0.0	lanfw.com
 0.0.0.0	brc.languageclass.cc
 0.0.0.0	zq.lansedir.com
 0.0.0.0	laomaotao.net
@@ -3241,6 +3249,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	lingd.cn
 0.0.0.0	lingjunedu.com
 0.0.0.0	ads.linkedin.cn
+0.0.0.0	mid4.linkedin.com
 0.0.0.0	linkhaitao.com
 0.0.0.0	linkintec.cn
 0.0.0.0	litchiads.com
@@ -3689,7 +3698,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	sentry2.lx.netease.com
 0.0.0.0	sigma-agentlog-mumusdk.proxima.nie.netease.com
 0.0.0.0	vmonitor.ws.netease.com
-0.0.0.0	netflixapp.com.cn
 0.0.0.0	networkbench.com
 0.0.0.0	t.home.news.cn
 0.0.0.0	191126-luna-rentisto.newsingermany.com
@@ -3712,6 +3720,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	nnuc.cn
 0.0.0.0	noone.ren
 0.0.0.0	analytics.notegen.top
+0.0.0.0	novabeyond.com
 0.0.0.0	web.novogene.com
 0.0.0.0	grow.nowcoder.com
 0.0.0.0	a.nowscore.com
@@ -3881,7 +3890,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	bdx.playnext.cn
 0.0.0.0	pmensrl.cn
 0.0.0.0	pmvlwjy.cn
-0.0.0.0	po1c0tw4b2.com
 0.0.0.0	dluat.pokerbros.net
 0.0.0.0	i.pokerbros.net
 0.0.0.0	polyfill-js.cn
@@ -3954,6 +3962,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	qfcdgy.cn
 0.0.0.0	qguwoq.cn
 0.0.0.0	qh7ptb6mc.com
+0.0.0.0	qhdjhsc.com
 0.0.0.0	jspassport.ssl.qhimg.com
 0.0.0.0	qhkxs.cn
 0.0.0.0	news.qhstatic.com
@@ -4338,6 +4347,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	rsturo.bond
 0.0.0.0	rsvqlz.cn
 0.0.0.0	rtbasia.com
+0.0.0.0	rtbmax.com
 0.0.0.0	rtbwave.com
 0.0.0.0	rua50s4es8.com
 0.0.0.0	ds.ruanwengfa.com
@@ -4369,7 +4379,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	hub5pn.wap.sandai.net
 0.0.0.0	hub5pnc.sandai.net
 0.0.0.0	hub5u.sandai.net
-0.0.0.0	hubstat.sandai.net
 0.0.0.0	idx.m.hub.sandai.net
 0.0.0.0	mcfg.sandai.net
 0.0.0.0	sandboxle.com.cn
@@ -4810,6 +4819,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	httpdns.danuoyi.tbcache.com
 0.0.0.0	g.tbcdn.cn
 0.0.0.0	a1.tbuz.com.cn
+0.0.0.0	tchkcc.cn
 0.0.0.0	sg.tdatamaster.com
 0.0.0.0	tdataspace.com
 0.0.0.0	site.tdk.cn
@@ -4864,6 +4874,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	akamai-apigateway-gio-analytics.tesla.cn
 0.0.0.0	akamai-apigateway-sentry.tesla.cn
 0.0.0.0	testin.cn
+0.0.0.0	tgfyq.cn
 0.0.0.0	th7.cn
 0.0.0.0	thecouriergy.cc
 0.0.0.0	rudtrack.theepochtimes.com
@@ -5832,6 +5843,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	ad.xtdrug.com
 0.0.0.0	xtianqi.com.cn
 0.0.0.0	xtjpdfr.cn
+0.0.0.0	xtwjx.cn
 0.0.0.0	xuan5.com
 0.0.0.0	ad.xuanheng03.cn
 0.0.0.0	xueaaaw.cn
@@ -5944,6 +5956,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	logs.yiworld.com
 0.0.0.0	wr.yiyouliao.com
 0.0.0.0	js.yjbys.com
+0.0.0.0	qpb1.sohu.com.cname209.yjs-cdn.com
 0.0.0.0	l.ykimg.com
 0.0.0.0	yklfg.cn
 0.0.0.0	ykotyeo.cn
