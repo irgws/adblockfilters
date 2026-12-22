@@ -3,9 +3,9 @@
 ! Description: 适用于 InviZible Pro、personalDNSfilter 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 ! Homepage: https://github.com/217heidai/adblockfilters
 ! Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdomainlite.txt
-! Version: 20261222140931-5c09738
-! Last modified: 2026/12/22 14:09:31
-! Blocked domains: 6248
+! Version: 20261222234158-cc2f61a
+! Last modified: 2026/12/22 23:41:58
+! Blocked domains: 6234
 !
 kwflvcdn.000dn.com
 008k.com
@@ -14,6 +14,7 @@ img.0279.net
 o.027eat.com
 036e.cn
 0471fcw.com
+0538ly.cn
 0575bbs.com
 sitecount.0577site.com
 0597kk.com
@@ -26,6 +27,7 @@ sitecount.0577site.com
 0wk6gdkg8r.com
 0xr7ii3df.com
 10000xing.cn
+1000uc.com
 enrichgw.10010.com
 smartad.10010.com
 1.1010pic.com
@@ -33,7 +35,6 @@ adm.10jqka.com.cn
 v.110route.cn
 ytx-file.110route.cn
 1.11130.com.cn
-1133.cc
 1.11467.com
 114la.com
 tg.1155t.cn
@@ -209,7 +210,6 @@ stat.m.360.cn
 stat.sd.360.cn
 tf.360.cn
 tr.p.360.cn
-u.360.cn
 u.api.look.360.cn
 vconf.f.360.cn
 wan.360.cn
@@ -248,7 +248,6 @@ abody.39.net
 d-test.39.net
 thetestpage.39.net
 3975.com
-app.3987.com
 classic.39health.com
 fc.3dmgame.com
 ga1.3dmgame.com
@@ -656,7 +655,6 @@ loggw.alipay.com.cn
 loggw.alipaydns.com
 alipaylog.com
 acjs.aliyun.com
-26usdm.oss-cn-beijing.aliyuncs.com
 3byy0j.oss-cn-beijing.aliyuncs.com
 ad-host-backup-america.oss-us-west-1.aliyuncs.com
 ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com
@@ -701,7 +699,6 @@ sogo-download.oss-cn-hongkong.aliyuncs.com
 swwwxww.oss-cn-hangzhou.aliyuncs.com
 tci.oss-ap-southeast-1.aliyuncs.com
 tmea116.oss-cn-beijing.aliyuncs.com
-unby6r.oss-cn-beijing.aliyuncs.com
 union-record.oss-cn-zhangjiakou.aliyuncs.com
 video231.oss-cn-beijing.aliyuncs.com
 weco2.oss-me-east-1.aliyuncs.com
@@ -713,7 +710,6 @@ xiaozzz.oss-me-east-1.aliyuncs.com
 xpjcg.oss-accelerate.aliyuncs.com
 xunyyymdfv.oss-cn-hongkong.aliyuncs.com
 yifayiapp.oss-cn-hongkong.aliyuncs.com
-yu8y1w.oss-cn-beijing.aliyuncs.com
 ziio.oss-ap-southeast-1.aliyuncs.com
 sentry.heytea-co.com.e.aliyunwaf5.com
 allcars.cn
@@ -1287,7 +1283,6 @@ sdkoptedge.chinanetcenter.com
 a2put.chinaz.com
 stats.chinaz.com
 chiq-cloud.com
-chixiatech.com
 countly.dev.chnapss.com
 cholor201015.cn
 chshcms.net
@@ -1382,6 +1377,7 @@ smartcard.apps.coloros.com
 iadsdk.apple.com.akadns.net
 wangsu-smetrics.redhat.com.edgekey.net
 m.comberry.cn
+gtm-server.combicomimpex-market.workers.dev
 trk.compair.com.cn
 strack.concur.cn
 track.concur.cn
@@ -1518,6 +1514,7 @@ events-dra.op.dbankcloud.cn
 events-drcn.op.dbankcloud.cn
 grs.dbankcloud.cn
 grs-iot.platform.dbankcloud.cn
+grs-pub.platform.dbankcloud.cn
 httpdns-browser.platform.dbankcloud.cn
 httpdns.platform.dbankcloud.cn
 hwpub-s01-drcn.cloud.dbankcloud.cn
@@ -1541,7 +1538,6 @@ adx-dra.op.dbankcloud.com
 adx-dre.op.dbankcloud.com
 adx-drru.op.dbankcloud.com
 connect-dra.map.dbankcloud.com
-connect-dre.map.dbankcloud.com
 dnkeeper.dbankcloud.com
 dnkeeper.platform.dbankcloud.com
 events-dra.op.dbankcloud.com
@@ -1567,6 +1563,7 @@ connect-drru.hispace.dbankcloud.ru
 dnkeeper-drru.platform.dbankcloud.ru
 events-drru.op.dbankcloud.ru
 grs-iot.platform.dbankcloud.ru
+grs-pub.platform.dbankcloud.ru
 0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 0002-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 adx-dra-op-dbankcloud-com-dra.appacc.dbankedge.cn
@@ -1669,9 +1666,6 @@ crash.rnote.com.eo.dnse0.com
 vhs.wwstat.com.eo.dnse0.com
 zhihu-web-analytics.zhihu.com.eo.dnse0.com
 metrics-picture.dreport.meituan.net.eo.dnse1.com
-collect-ca.moomoobull.com.eo.dnse2.com
-collect-my.moomoobull.com.eo.dnse2.com
-collect-sg.moomoobull.com.eo.dnse2.com
 collect.moomoobull.com.eo.dnse2.com
 tracking.ksztone.com.eo.dnse2.com
 posthog.casinoplus.top.eo.dnse3.com
@@ -1803,6 +1797,7 @@ eblnzoq.cn
 jb.ecar168.cn
 log9-normal-c-useast1a.tiktokv.com.ecdnx.com
 echarts.cn
+eclicktech.com.cn
 edgeone.app
 balanced-red-emhnkdfj-dp7g2kvqxx8n.edgeone.dev
 bth-inmotion-relay-dp0gttidu72m.edgeone.dev
@@ -2014,6 +2009,7 @@ trace-v5.free-reels.com
 fresh-kind.com
 smetrics.frontline.com.cn
 frp8r3le9c.com
+fsjjrbz.cn
 fsslg.com
 fucnm.com
 fugetech.com
@@ -2566,7 +2562,6 @@ ads.cloud.huawei.com
 hwa.his.huawei.com
 nebula-collector.huawei.com
 httpdns.huaweicloud.com
-uba.huaweicloud.com
 inner-hw.huazirc.com
 hubcloud.com.cn
 download2.huduntech.com
@@ -2669,7 +2664,6 @@ seeder.igetget.com
 igexin.com
 ihclam.cn
 appadapi.ihuman.com
-umami.ihuyi.com
 iimedia.cn
 ijinshan.com
 daima.ijq.tv
@@ -2840,7 +2834,6 @@ uranus.jd.com
 x.jd.com
 xlog.jd.com
 jddaw.com
-jdnlynb.cn
 jesgoo.com
 promotion-quicker.jftechsoft.com
 error-code.jftechws.com
@@ -2852,9 +2845,9 @@ ahm.jiankang123.net
 jiankongbao.com
 tr.jianshu.com
 udiab1.jianshu.com
-jianyihang.com
 jiaopei.com
 v3.jiathis.com
+jiayuwl.com
 jieanguoji.com
 jiedaibao.com
 api.jietuhb.com
@@ -2882,7 +2875,6 @@ stat.joinf.com
 jollyspring.com
 email-ap.joneslanglasalle.com.cn
 telemetry.api.joox.com
-sentry.joybest.com.cn
 cactus.joybuy.com
 clk-m.joybuy.com
 h5log.joybuy.com
@@ -2913,7 +2905,6 @@ css.juqingba.cn
 wuliao.juqingba.cn
 jusha.com
 1.jushtong.com
-watchmovies.just4umedia.com
 juzi.cn
 jwddpvu.cn
 jxdown.com
@@ -3230,10 +3221,10 @@ lianka.cn
 adimg.liba.com
 track.libii.cn
 lichaoliang.com
+lichunxiao.cn
 liebaovip.com
 log.liepin.com
 analytics.likefont.com
-lingd.cn
 lingjunedu.com
 ads.linkedin.cn
 mid4.linkedin.com
@@ -3285,6 +3276,7 @@ analytics.ly200.com
 lycjsix.cn
 lydownload.net
 yd.lyjt.cc
+lymxj.com
 lyszsz.cn
 a.lz13.cn
 m43ocq1uoj.com
@@ -3400,11 +3392,13 @@ api.jr.mi.com
 at.tv.global.mi.com
 au.tv.global.mi.com
 be.tv.global.mi.com
+br.tv.global.mi.com
 by.tv.global.mi.com
 ca.tv.global.mi.com
 ch.tv.global.mi.com
 cl.tv.global.mi.com
 d.g.mi.com
+de.tv.global.mi.com
 e.mi.com
 eg.tv.global.mi.com
 fr.tv.global.mi.com
@@ -3421,13 +3415,13 @@ iq.tv.global.mi.com
 it.tv.global.mi.com
 migc.g.mi.com
 mivideo.g.mi.com
-mm.tv.global.mi.com
 mx.tv.global.mi.com
 nl.tv.global.mi.com
 pandora.mi.com
 pl.tv.global.mi.com
 pt.tv.global.mi.com
 ru.tv.global.mi.com
+se.tv.global.mi.com
 sentry.d.mi.com
 stat.youpin.mi.com
 th.tv.global.mi.com
@@ -3435,7 +3429,6 @@ tk.d.mi.com
 tr.tv.global.mi.com
 ua.tv.global.mi.com
 us.tv.global.mi.com
-video.kts.g.mi.com
 vn.tv.global.mi.com
 za.tv.global.mi.com
 miam4.cn
@@ -4556,7 +4549,6 @@ mssdk.snssdk.com
 open.snssdk.com
 pangolin.snssdk.com
 pc-mon.snssdk.com
-sdfp.snssdk.com
 stream.snssdk.com
 tbm.snssdk.com
 tnc3-aliec2.snssdk.com
@@ -4629,7 +4621,6 @@ click1n.soufun.com
 countubn.light.soufun.com
 tongji.home.soufun.com
 soufy.cn
-ad-r.soulapp.cn
 data-collector.soulapp.cn
 roi.soulapp.cn
 ad.southcn.com
@@ -4642,7 +4633,6 @@ srqxnvjdd.com
 data.ssports.com
 show.ssports.com
 3.ssqzj.com
-sssxwsry.com
 ssur.cc
 star8.net
 static-resources.workers.dev
@@ -4988,7 +4978,7 @@ ts166.net
 m.tsgyg.cn
 ttdbh.com
 www.ttyyuuoo.com
-tudou.com
+ad.api.3g.tudou.com
 go.tuev.cn
 tuhzjrr.cn
 tuia.cn
@@ -5003,7 +4993,6 @@ tuxi.com.cn
 tvabqt.cn
 tvdpebx.cn
 md.tvzhe.com
-twlcyc.cn
 twzui6.com
 livetech.shopee.co.id.txlivecdn.com
 livetech.shopee.com.br.txlivecdn.com
@@ -5244,7 +5233,6 @@ cname-in-apport-stsdk.vivoglobal.com
 cname-in-bom01-nginxpool03.vivoglobal.com
 cname-in-ctdbonrt-stsdk.vivoglobal.com
 cname-sin01-stsdk09.vivoglobal.com
-co-album-api.vivoglobal.com
 co-cota.vivoglobal.com
 co-domaincfg.vivoglobal.com
 co-onrt-stsdk.vivoglobal.com
@@ -5662,7 +5650,6 @@ xhyktech.com
 cdn.xianchengyou.com
 xianshangzixun.com
 xianshangzixun.net
-xiaobaixitong.com
 cdn.xiaoduoai.com
 adx.xiaodutv.com
 nsclickvideo.xiaodutv.com
@@ -5698,7 +5685,6 @@ bss.pandora.xiaomi.com
 cdn-exp-sg-recommend.pt.xiaomi.com
 cdn.exp.xiaomi.com
 cdn.fds.api.xiaomi.com
-data.game.xiaomi.com
 de.pandora.xiaomi.com
 dvb.pandora.xiaomi.com
 global-ad-extranet-pri-azams.alb.xiaomi.com
