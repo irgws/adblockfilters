@@ -3,9 +3,9 @@
 # Description: 适用于 hosts 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockhostslite.txt
-# Version: 20261221125353-c5d3ab7
-# Last modified: 2026/12/21 12:53:53
-# Blocked domains: 6252
+# Version: 20261222014414-1c78c31
+# Last modified: 2026/12/22 01:44:14
+# Blocked domains: 6248
 #
 127.0.0.1	localhost
 127.0.0.1	localhost.localdomain
@@ -224,6 +224,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	stat.sd.360.cn
 0.0.0.0	tf.360.cn
 0.0.0.0	tr.p.360.cn
+0.0.0.0	u.360.cn
 0.0.0.0	u.api.look.360.cn
 0.0.0.0	vconf.f.360.cn
 0.0.0.0	wan.360.cn
@@ -262,6 +263,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	d-test.39.net
 0.0.0.0	thetestpage.39.net
 0.0.0.0	3975.com
+0.0.0.0	app.3987.com
 0.0.0.0	classic.39health.com
 0.0.0.0	fc.3dmgame.com
 0.0.0.0	ga1.3dmgame.com
@@ -1531,7 +1533,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	events-drcn.op.dbankcloud.cn
 0.0.0.0	grs.dbankcloud.cn
 0.0.0.0	grs-iot.platform.dbankcloud.cn
-0.0.0.0	grs-pub.platform.dbankcloud.cn
 0.0.0.0	httpdns-browser.platform.dbankcloud.cn
 0.0.0.0	httpdns.platform.dbankcloud.cn
 0.0.0.0	hwpub-s01-drcn.cloud.dbankcloud.cn
@@ -1581,7 +1582,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	dnkeeper-drru.platform.dbankcloud.ru
 0.0.0.0	events-drru.op.dbankcloud.ru
 0.0.0.0	grs-iot.platform.dbankcloud.ru
-0.0.0.0	grs-pub.platform.dbankcloud.ru
 0.0.0.0	0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 0.0.0.0	0002-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 0.0.0.0	adx-dra-op-dbankcloud-com-dra.appacc.dbankedge.cn
@@ -2014,6 +2014,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	mon11-misc-lq.fqnovel.com
 0.0.0.0	mon3-misc.fqnovel.com
 0.0.0.0	mon3-misc-lf.fqnovel.com
+0.0.0.0	rtlog3-applog.fqnovel.com
 0.0.0.0	rtlog3-applog-hl.fqnovel.com
 0.0.0.0	rtlog3-applog-lf.fqnovel.com
 0.0.0.0	rtlog3-applog-lq.fqnovel.com
@@ -2170,7 +2171,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	gndrzx.cn
 0.0.0.0	i1.go2yd.com
 0.0.0.0	si1.go2yd.com
-0.0.0.0	gocye.com
 0.0.0.0	godloveme.cn
 0.0.0.0	goforandroid.com
 0.0.0.0	gojunkclean.cn
@@ -2867,6 +2867,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	jiankongbao.com
 0.0.0.0	tr.jianshu.com
 0.0.0.0	udiab1.jianshu.com
+0.0.0.0	jianyihang.com
 0.0.0.0	jiaopei.com
 0.0.0.0	v3.jiathis.com
 0.0.0.0	jieanguoji.com
@@ -2927,6 +2928,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	wuliao.juqingba.cn
 0.0.0.0	jusha.com
 0.0.0.0	1.jushtong.com
+0.0.0.0	watchmovies.just4umedia.com
 0.0.0.0	juzi.cn
 0.0.0.0	jwddpvu.cn
 0.0.0.0	jxdown.com
@@ -3413,17 +3415,13 @@ ff02::3	ip6-allhosts
 0.0.0.0	at.tv.global.mi.com
 0.0.0.0	au.tv.global.mi.com
 0.0.0.0	be.tv.global.mi.com
-0.0.0.0	br.tv.global.mi.com
 0.0.0.0	by.tv.global.mi.com
 0.0.0.0	ca.tv.global.mi.com
 0.0.0.0	ch.tv.global.mi.com
 0.0.0.0	cl.tv.global.mi.com
-0.0.0.0	cr.tv.global.mi.com
 0.0.0.0	d.g.mi.com
-0.0.0.0	de.tv.global.mi.com
 0.0.0.0	e.mi.com
 0.0.0.0	eg.tv.global.mi.com
-0.0.0.0	es.tv.global.mi.com
 0.0.0.0	fr.tv.global.mi.com
 0.0.0.0	gb.tv.global.mi.com
 0.0.0.0	gr.tv.global.mi.com
@@ -3440,13 +3438,11 @@ ff02::3	ip6-allhosts
 0.0.0.0	mivideo.g.mi.com
 0.0.0.0	mm.tv.global.mi.com
 0.0.0.0	mx.tv.global.mi.com
-0.0.0.0	my.tv.global.mi.com
 0.0.0.0	nl.tv.global.mi.com
 0.0.0.0	pandora.mi.com
 0.0.0.0	pl.tv.global.mi.com
 0.0.0.0	pt.tv.global.mi.com
 0.0.0.0	ru.tv.global.mi.com
-0.0.0.0	se.tv.global.mi.com
 0.0.0.0	sentry.d.mi.com
 0.0.0.0	stat.youpin.mi.com
 0.0.0.0	th.tv.global.mi.com
@@ -3779,6 +3775,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	open.oneplus.net
 0.0.0.0	onezapp.com
 0.0.0.0	online.sh.cn
+0.0.0.0	onlinedown.net
 0.0.0.0	onzj79fce.com
 0.0.0.0	ooniu.com
 0.0.0.0	analytics.ooofoo.com
@@ -3890,6 +3887,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	bdx.playnext.cn
 0.0.0.0	pmensrl.cn
 0.0.0.0	pmvlwjy.cn
+0.0.0.0	po1c0tw4b2.com
 0.0.0.0	dluat.pokerbros.net
 0.0.0.0	i.pokerbros.net
 0.0.0.0	polyfill-js.cn
@@ -4203,7 +4201,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	yun-hl.3g.qq.com
 0.0.0.0	dns.weixin.qq.com.cn
 0.0.0.0	wxaintpcos.wxqcloud.qq.com.cn
-0.0.0.0	qq2tdd0xx.com
 0.0.0.0	sdk-ab-config.qquanquan.com
 0.0.0.0	tracelog-debug.qquanquan.com
 0.0.0.0	f.qstatic.com
@@ -4379,6 +4376,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	hub5pn.wap.sandai.net
 0.0.0.0	hub5pnc.sandai.net
 0.0.0.0	hub5u.sandai.net
+0.0.0.0	hubstat.sandai.net
 0.0.0.0	idx.m.hub.sandai.net
 0.0.0.0	mcfg.sandai.net
 0.0.0.0	sandboxle.com.cn
@@ -4991,6 +4989,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	truly5-nulla49.cfd
 0.0.0.0	truly5-voluptates46.cfd
 0.0.0.0	truly6-sequi12.cfd
+0.0.0.0	truly7-perferendis75.cfd
 0.0.0.0	truly7-rerum96.cfd
 0.0.0.0	truly8-alias34.cfd
 0.0.0.0	truly8-aut75.cfd
@@ -5469,7 +5468,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	analytics.wangzhanmao.com
 0.0.0.0	analytics.wanmei.com
 0.0.0.0	analytics-gw.games.wanmei.com
-0.0.0.0	clientlog.wanmei.com
 0.0.0.0	dlog.wanmei.com
 0.0.0.0	log1.wanmei.com
 0.0.0.0	log2.wanmei.com
@@ -5528,7 +5526,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	w.whydqy.cn
 0.0.0.0	intl-sdklog.whyrtc.com
 0.0.0.0	log.wifi.com
-0.0.0.0	a.wifi33.com
 0.0.0.0	stats.wiirhan.top
 0.0.0.0	sentry.willand.com
 0.0.0.0	winads.cn
@@ -6080,7 +6077,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	v3-ad.video.yximgs.com
 0.0.0.0	ws-p2p-v2.pull.yximgs.com
 0.0.0.0	ws-p2p.pull.yximgs.com
-0.0.0.0	yxwg21lyyn.com
 0.0.0.0	1.yxzw.com.cn
 0.0.0.0	cloud-log.yy.com
 0.0.0.0	gt.yy.com

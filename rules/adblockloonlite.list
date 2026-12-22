@@ -7,8 +7,8 @@
 #!system=iOS, iPadOS
 #!system_version=
 #!loon_version=
-#!date=2026/12/21 12:53:53
-#!support=6252
+#!date=2026/12/22 01:44:14
+#!support=6248
 #!proxy-select=REJECT
 #
 DOMAIN-SUFFIX,kwflvcdn.000dn.com
@@ -213,6 +213,7 @@ DOMAIN-SUFFIX,stat.m.360.cn
 DOMAIN-SUFFIX,stat.sd.360.cn
 DOMAIN-SUFFIX,tf.360.cn
 DOMAIN-SUFFIX,tr.p.360.cn
+DOMAIN-SUFFIX,u.360.cn
 DOMAIN-SUFFIX,u.api.look.360.cn
 DOMAIN-SUFFIX,vconf.f.360.cn
 DOMAIN-SUFFIX,wan.360.cn
@@ -251,6 +252,7 @@ DOMAIN-SUFFIX,abody.39.net
 DOMAIN-SUFFIX,d-test.39.net
 DOMAIN-SUFFIX,thetestpage.39.net
 DOMAIN-SUFFIX,3975.com
+DOMAIN-SUFFIX,app.3987.com
 DOMAIN-SUFFIX,classic.39health.com
 DOMAIN-SUFFIX,fc.3dmgame.com
 DOMAIN-SUFFIX,ga1.3dmgame.com
@@ -1520,7 +1522,6 @@ DOMAIN-SUFFIX,events-dra.op.dbankcloud.cn
 DOMAIN-SUFFIX,events-drcn.op.dbankcloud.cn
 DOMAIN-SUFFIX,grs.dbankcloud.cn
 DOMAIN-SUFFIX,grs-iot.platform.dbankcloud.cn
-DOMAIN-SUFFIX,grs-pub.platform.dbankcloud.cn
 DOMAIN-SUFFIX,httpdns-browser.platform.dbankcloud.cn
 DOMAIN-SUFFIX,httpdns.platform.dbankcloud.cn
 DOMAIN-SUFFIX,hwpub-s01-drcn.cloud.dbankcloud.cn
@@ -1570,7 +1571,6 @@ DOMAIN-SUFFIX,connect-drru.hispace.dbankcloud.ru
 DOMAIN-SUFFIX,dnkeeper-drru.platform.dbankcloud.ru
 DOMAIN-SUFFIX,events-drru.op.dbankcloud.ru
 DOMAIN-SUFFIX,grs-iot.platform.dbankcloud.ru
-DOMAIN-SUFFIX,grs-pub.platform.dbankcloud.ru
 DOMAIN-SUFFIX,0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 DOMAIN-SUFFIX,0002-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
 DOMAIN-SUFFIX,adx-dra-op-dbankcloud-com-dra.appacc.dbankedge.cn
@@ -2003,6 +2003,7 @@ DOMAIN-SUFFIX,mon11-misc-lf.fqnovel.com
 DOMAIN-SUFFIX,mon11-misc-lq.fqnovel.com
 DOMAIN-SUFFIX,mon3-misc.fqnovel.com
 DOMAIN-SUFFIX,mon3-misc-lf.fqnovel.com
+DOMAIN-SUFFIX,rtlog3-applog.fqnovel.com
 DOMAIN-SUFFIX,rtlog3-applog-hl.fqnovel.com
 DOMAIN-SUFFIX,rtlog3-applog-lf.fqnovel.com
 DOMAIN-SUFFIX,rtlog3-applog-lq.fqnovel.com
@@ -2159,7 +2160,6 @@ DOMAIN-SUFFIX,channel-analysis-js.gmw.cn
 DOMAIN-SUFFIX,gndrzx.cn
 DOMAIN-SUFFIX,i1.go2yd.com
 DOMAIN-SUFFIX,si1.go2yd.com
-DOMAIN-SUFFIX,gocye.com
 DOMAIN-SUFFIX,godloveme.cn
 DOMAIN-SUFFIX,goforandroid.com
 DOMAIN-SUFFIX,gojunkclean.cn
@@ -2856,6 +2856,7 @@ DOMAIN-SUFFIX,ahm.jiankang123.net
 DOMAIN-SUFFIX,jiankongbao.com
 DOMAIN-SUFFIX,tr.jianshu.com
 DOMAIN-SUFFIX,udiab1.jianshu.com
+DOMAIN-SUFFIX,jianyihang.com
 DOMAIN-SUFFIX,jiaopei.com
 DOMAIN-SUFFIX,v3.jiathis.com
 DOMAIN-SUFFIX,jieanguoji.com
@@ -2916,6 +2917,7 @@ DOMAIN-SUFFIX,css.juqingba.cn
 DOMAIN-SUFFIX,wuliao.juqingba.cn
 DOMAIN-SUFFIX,jusha.com
 DOMAIN-SUFFIX,1.jushtong.com
+DOMAIN-SUFFIX,watchmovies.just4umedia.com
 DOMAIN-SUFFIX,juzi.cn
 DOMAIN-SUFFIX,jwddpvu.cn
 DOMAIN-SUFFIX,jxdown.com
@@ -3402,17 +3404,13 @@ DOMAIN-SUFFIX,api.jr.mi.com
 DOMAIN-SUFFIX,at.tv.global.mi.com
 DOMAIN-SUFFIX,au.tv.global.mi.com
 DOMAIN-SUFFIX,be.tv.global.mi.com
-DOMAIN-SUFFIX,br.tv.global.mi.com
 DOMAIN-SUFFIX,by.tv.global.mi.com
 DOMAIN-SUFFIX,ca.tv.global.mi.com
 DOMAIN-SUFFIX,ch.tv.global.mi.com
 DOMAIN-SUFFIX,cl.tv.global.mi.com
-DOMAIN-SUFFIX,cr.tv.global.mi.com
 DOMAIN-SUFFIX,d.g.mi.com
-DOMAIN-SUFFIX,de.tv.global.mi.com
 DOMAIN-SUFFIX,e.mi.com
 DOMAIN-SUFFIX,eg.tv.global.mi.com
-DOMAIN-SUFFIX,es.tv.global.mi.com
 DOMAIN-SUFFIX,fr.tv.global.mi.com
 DOMAIN-SUFFIX,gb.tv.global.mi.com
 DOMAIN-SUFFIX,gr.tv.global.mi.com
@@ -3429,13 +3427,11 @@ DOMAIN-SUFFIX,migc.g.mi.com
 DOMAIN-SUFFIX,mivideo.g.mi.com
 DOMAIN-SUFFIX,mm.tv.global.mi.com
 DOMAIN-SUFFIX,mx.tv.global.mi.com
-DOMAIN-SUFFIX,my.tv.global.mi.com
 DOMAIN-SUFFIX,nl.tv.global.mi.com
 DOMAIN-SUFFIX,pandora.mi.com
 DOMAIN-SUFFIX,pl.tv.global.mi.com
 DOMAIN-SUFFIX,pt.tv.global.mi.com
 DOMAIN-SUFFIX,ru.tv.global.mi.com
-DOMAIN-SUFFIX,se.tv.global.mi.com
 DOMAIN-SUFFIX,sentry.d.mi.com
 DOMAIN-SUFFIX,stat.youpin.mi.com
 DOMAIN-SUFFIX,th.tv.global.mi.com
@@ -3768,6 +3764,7 @@ DOMAIN-SUFFIX,apaff.oneplus.com
 DOMAIN-SUFFIX,open.oneplus.net
 DOMAIN-SUFFIX,onezapp.com
 DOMAIN-SUFFIX,online.sh.cn
+DOMAIN-SUFFIX,onlinedown.net
 DOMAIN-SUFFIX,onzj79fce.com
 DOMAIN-SUFFIX,ooniu.com
 DOMAIN-SUFFIX,analytics.ooofoo.com
@@ -3879,6 +3876,7 @@ DOMAIN-SUFFIX,open.play.cn
 DOMAIN-SUFFIX,bdx.playnext.cn
 DOMAIN-SUFFIX,pmensrl.cn
 DOMAIN-SUFFIX,pmvlwjy.cn
+DOMAIN-SUFFIX,po1c0tw4b2.com
 DOMAIN-SUFFIX,dluat.pokerbros.net
 DOMAIN-SUFFIX,i.pokerbros.net
 DOMAIN-SUFFIX,polyfill-js.cn
@@ -4192,7 +4190,6 @@ DOMAIN-SUFFIX,ysdk.qq.com
 DOMAIN-SUFFIX,yun-hl.3g.qq.com
 DOMAIN-SUFFIX,dns.weixin.qq.com.cn
 DOMAIN-SUFFIX,wxaintpcos.wxqcloud.qq.com.cn
-DOMAIN-SUFFIX,qq2tdd0xx.com
 DOMAIN-SUFFIX,sdk-ab-config.qquanquan.com
 DOMAIN-SUFFIX,tracelog-debug.qquanquan.com
 DOMAIN-SUFFIX,f.qstatic.com
@@ -4368,6 +4365,7 @@ DOMAIN-SUFFIX,hub5emu.sandai.net
 DOMAIN-SUFFIX,hub5pn.wap.sandai.net
 DOMAIN-SUFFIX,hub5pnc.sandai.net
 DOMAIN-SUFFIX,hub5u.sandai.net
+DOMAIN-SUFFIX,hubstat.sandai.net
 DOMAIN-SUFFIX,idx.m.hub.sandai.net
 DOMAIN-SUFFIX,mcfg.sandai.net
 DOMAIN-SUFFIX,sandboxle.com.cn
@@ -4980,6 +4978,7 @@ DOMAIN-SUFFIX,truly4-totam99.cfd
 DOMAIN-SUFFIX,truly5-nulla49.cfd
 DOMAIN-SUFFIX,truly5-voluptates46.cfd
 DOMAIN-SUFFIX,truly6-sequi12.cfd
+DOMAIN-SUFFIX,truly7-perferendis75.cfd
 DOMAIN-SUFFIX,truly7-rerum96.cfd
 DOMAIN-SUFFIX,truly8-alias34.cfd
 DOMAIN-SUFFIX,truly8-aut75.cfd
@@ -5458,7 +5457,6 @@ DOMAIN-SUFFIX,mlog.wangsu.com
 DOMAIN-SUFFIX,analytics.wangzhanmao.com
 DOMAIN-SUFFIX,analytics.wanmei.com
 DOMAIN-SUFFIX,analytics-gw.games.wanmei.com
-DOMAIN-SUFFIX,clientlog.wanmei.com
 DOMAIN-SUFFIX,dlog.wanmei.com
 DOMAIN-SUFFIX,log1.wanmei.com
 DOMAIN-SUFFIX,log2.wanmei.com
@@ -5517,7 +5515,6 @@ DOMAIN-SUFFIX,mtrace.wetvinfo.com
 DOMAIN-SUFFIX,w.whydqy.cn
 DOMAIN-SUFFIX,intl-sdklog.whyrtc.com
 DOMAIN-SUFFIX,log.wifi.com
-DOMAIN-SUFFIX,a.wifi33.com
 DOMAIN-SUFFIX,stats.wiirhan.top
 DOMAIN-SUFFIX,sentry.willand.com
 DOMAIN-SUFFIX,winads.cn
@@ -6069,7 +6066,6 @@ DOMAIN-SUFFIX,v2-ad.video.yximgs.com
 DOMAIN-SUFFIX,v3-ad.video.yximgs.com
 DOMAIN-SUFFIX,ws-p2p-v2.pull.yximgs.com
 DOMAIN-SUFFIX,ws-p2p.pull.yximgs.com
-DOMAIN-SUFFIX,yxwg21lyyn.com
 DOMAIN-SUFFIX,1.yxzw.com.cn
 DOMAIN-SUFFIX,cloud-log.yy.com
 DOMAIN-SUFFIX,gt.yy.com
