@@ -10,8 +10,8 @@
 #!system=iOS, iPadOS
 #!system_version=
 #!loon_version=
-#!date=2026/12/23 13:31:40
-#!support=6234
+#!date=2026/12/23 23:38:52
+#!support=6243
 #!proxy-select=REJECT
 #
 .kwflvcdn.000dn.com
@@ -575,7 +575,6 @@
 .metrics.airasia.com
 .smetrics.airasia.com
 .t.airasia.com
-.airmb.com
 .bws.airwallex.com
 .domain.aishengji.com
 .aisnj.cn
@@ -1286,10 +1285,12 @@
 .chinaciaf.org
 .feedbackstorage.blob.core.chinacloudapi.cn
 .pcmactivity.chinacloudsites.cn
+.analytics.webproxy.idc.chinamobile.com
 .sdkoptedge.chinanetcenter.com
 .a2put.chinaz.com
 .stats.chinaz.com
 .chiq-cloud.com
+.chixiatech.com
 .countly.dev.chnapss.com
 .cholor201015.cn
 .chshcms.net
@@ -1673,6 +1674,9 @@
 .vhs.wwstat.com.eo.dnse0.com
 .zhihu-web-analytics.zhihu.com.eo.dnse0.com
 .metrics-picture.dreport.meituan.net.eo.dnse1.com
+.collect-ca.moomoobull.com.eo.dnse2.com
+.collect-my.moomoobull.com.eo.dnse2.com
+.collect-sg.moomoobull.com.eo.dnse2.com
 .collect.moomoobull.com.eo.dnse2.com
 .tracking.ksztone.com.eo.dnse2.com
 .posthog.casinoplus.top.eo.dnse3.com
@@ -2402,6 +2406,7 @@
 .logservice-dra.platform.hicloud.com
 .logservice-dre.platform.hicloud.com
 .logservice1.hicloud.com
+.sdkserver-dra.op.hicloud.com
 .apm-ap.yun.hihonor.com
 .apm-eu.yun.hihonor.com
 .apm-ru.yun.hihonor.com
@@ -2545,14 +2550,6 @@
 .log.appstore3.huan.tv
 .monitor-ads-test.huan.tv
 .service.changhong.upgrade2.huan.tv
-.huangguo-ai1.cn
-.huangguo-go2.cn
-.huangguo-go9.cn
-.huangguo-hub7.cn
-.huangguo-max10.cn
-.huangguo-play1.cn
-.huangguo-plus8.cn
-.huangguo-tv7.cn
 .hy.huangye88.com.cn
 .hy.huangye88.net
 .huanle97.com
@@ -2569,6 +2566,7 @@
 .hwa.his.huawei.com
 .nebula-collector.huawei.com
 .httpdns.huaweicloud.com
+.uba.huaweicloud.com
 .inner-hw.huazirc.com
 .hubcloud.com.cn
 .download2.huduntech.com
@@ -2671,6 +2669,7 @@
 .igexin.com
 .ihclam.cn
 .appadapi.ihuman.com
+.umami.ihuyi.com
 .iimedia.cn
 .ijinshan.com
 .daima.ijq.tv
@@ -2882,6 +2881,7 @@
 .jollyspring.com
 .email-ap.joneslanglasalle.com.cn
 .telemetry.api.joox.com
+.sentry.joybest.com.cn
 .cactus.joybuy.com
 .clk-m.joybuy.com
 .h5log.joybuy.com
@@ -3123,7 +3123,6 @@
 .laiqukeji.com
 .lop.lamimi.cn
 .lamtinchina.com
-.lanfw.com
 .brc.languageclass.cc
 .zq.lansedir.com
 .laomaotao.net
@@ -3232,6 +3231,7 @@
 .liebaovip.com
 .log.liepin.com
 .analytics.likefont.com
+.lingd.cn
 .lingjunedu.com
 .ads.linkedin.cn
 .mid4.linkedin.com
@@ -3283,7 +3283,6 @@
 .lycjsix.cn
 .lydownload.net
 .yd.lyjt.cc
-.lymxj.com
 .lyszsz.cn
 .a.lz13.cn
 .m43ocq1uoj.com
@@ -3408,6 +3407,7 @@
 .de.tv.global.mi.com
 .e.mi.com
 .eg.tv.global.mi.com
+.es.tv.global.mi.com
 .fr.tv.global.mi.com
 .gb.tv.global.mi.com
 .gr.tv.global.mi.com
@@ -3422,7 +3422,9 @@
 .it.tv.global.mi.com
 .migc.g.mi.com
 .mivideo.g.mi.com
+.mm.tv.global.mi.com
 .mx.tv.global.mi.com
+.my.tv.global.mi.com
 .nl.tv.global.mi.com
 .pandora.mi.com
 .pl.tv.global.mi.com
@@ -3436,6 +3438,7 @@
 .tr.tv.global.mi.com
 .ua.tv.global.mi.com
 .us.tv.global.mi.com
+.video.kts.g.mi.com
 .vn.tv.global.mi.com
 .za.tv.global.mi.com
 .miam4.cn
@@ -3518,7 +3521,6 @@
 .data.sec.intl.miui.com
 .flash.sec.miui.com
 .flash.sec.intl.miui.com
-.gamebox.sec.miui.com
 .geofence.sys.miui.com
 .gtglobal.intl.miui.com
 .httpdns.browser.miui.com
@@ -3876,7 +3878,6 @@
 .dluat.pokerbros.net
 .i.pokerbros.net
 .polyfill-js.cn
-.stats-cdn.polyspeak.ai
 .pop800.com
 .i.popincdn.com
 .prod-uk-online-sentry.popmart.com
@@ -3976,7 +3977,6 @@
 .log.qiniuapi.com
 .kbae.qiqqh.cn
 .qishui-douyln.com.cn
-.qishui-vip.com.cn
 .qishui.bj.cn
 .log3.qishui.com
 .log5.qishui.com
@@ -4282,7 +4282,6 @@
 .rdbousn.cn
 .reachmax.cn
 .in-ilockcardf.realme.com
-.iot-cn-logser.realme.com
 .iot-eu-logser.realme.com
 .iot-in-logser.realme.com
 .iot-logser.realme.com
@@ -4497,6 +4496,7 @@
 .sjds.net
 .sjoy7rq.cn
 .ads.skktec.com
+.skwmw.cn
 .log.skyroam.com.cn
 .static-us-img.skywork.ai
 .analytics.skywt.cn
@@ -4556,6 +4556,7 @@
 .open.snssdk.com
 .pangolin.snssdk.com
 .pc-mon.snssdk.com
+.sdfp.snssdk.com
 .stream.snssdk.com
 .tbm.snssdk.com
 .tnc3-aliec2.snssdk.com
@@ -4628,6 +4629,7 @@
 .countubn.light.soufun.com
 .tongji.home.soufun.com
 .soufy.cn
+.ad-r.soulapp.cn
 .data-collector.soulapp.cn
 .roi.soulapp.cn
 .ad.southcn.com
@@ -4969,16 +4971,19 @@
 .truly4-sit45.cfd
 .truly4-totam99.cfd
 .truly5-nulla49.cfd
+.truly5-praesentium82.cfd
 .truly5-voluptates46.cfd
 .truly6-sequi12.cfd
 .truly7-perferendis75.cfd
 .truly7-rerum96.cfd
+.truly8-ad24.cfd
 .truly8-alias34.cfd
 .truly8-aut75.cfd
 .truly8-et66.cfd
 .truly9-blanditiis50.cfd
 .truly9-est42.cfd
 .truly9-id80.cfd
+.truly9-sit18.cfd
 .truly9-ut41.cfd
 .trustutn.org
 .ts166.net
@@ -4989,6 +4994,7 @@
 .go.tuev.cn
 .tuhzjrr.cn
 .tuia.cn
+.tulaoshi.com
 .lm1.tuliu.com
 .tumeite.cn
 .analy.tuniu.cn
@@ -5240,6 +5246,7 @@
 .cname-in-bom01-nginxpool03.vivoglobal.com
 .cname-in-ctdbonrt-stsdk.vivoglobal.com
 .cname-sin01-stsdk09.vivoglobal.com
+.co-album-api.vivoglobal.com
 .co-cota.vivoglobal.com
 .co-domaincfg.vivoglobal.com
 .co-onrt-stsdk.vivoglobal.com
@@ -5448,6 +5455,7 @@
 .analytics.wangzhanmao.com
 .analytics.wanmei.com
 .analytics-gw.games.wanmei.com
+.clientlog.wanmei.com
 .dlog.wanmei.com
 .log1.wanmei.com
 .log2.wanmei.com
@@ -5657,6 +5665,7 @@
 .cdn.xianchengyou.com
 .xianshangzixun.com
 .xianshangzixun.net
+.xiaobaixitong.com
 .cdn.xiaoduoai.com
 .adx.xiaodutv.com
 .nsclickvideo.xiaodutv.com
@@ -5692,6 +5701,7 @@
 .cdn-exp-sg-recommend.pt.xiaomi.com
 .cdn.exp.xiaomi.com
 .cdn.fds.api.xiaomi.com
+.data.game.xiaomi.com
 .de.pandora.xiaomi.com
 .dvb.pandora.xiaomi.com
 .global-ad-extranet-pri-azams.alb.xiaomi.com
@@ -5931,7 +5941,6 @@
 .logs.yiworld.com
 .wr.yiyouliao.com
 .js.yjbys.com
-.qpb1.sohu.com.cname209.yjs-cdn.com
 .l.ykimg.com
 .yklfg.cn
 .ykotyeo.cn
