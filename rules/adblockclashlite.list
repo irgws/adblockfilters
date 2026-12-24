@@ -3,9 +3,9 @@
 # Description: 适用于 Shadowrocket 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockclashlite.list
-# Version: 20261224133558-6fcfbba
-# Last modified: 2026/12/24 13:35:58
-# Blocked domains: 6242
+# Version: 20261224233310-6fcfbba
+# Last modified: 2026/12/24 23:33:10
+# Blocked domains: 6228
 #
 [Rule]
 DOMAIN-SUFFIX,kwflvcdn.000dn.com,REJECT-DROP
@@ -468,7 +468,6 @@ DOMAIN-SUFFIX,pubstr.chemistryjobs.acs.org,REJECT-DROP
 DOMAIN-SUFFIX,swebanalytics.acs.org,REJECT-DROP
 DOMAIN-SUFFIX,ad-plus.cn,REJECT-DROP
 DOMAIN-SUFFIX,ad-scope.com.cn,REJECT-DROP
-DOMAIN-SUFFIX,ad688.com,REJECT-DROP
 DOMAIN-SUFFIX,ad7.com,REJECT-DROP
 DOMAIN-SUFFIX,adanxing.com,REJECT-DROP
 DOMAIN-SUFFIX,adbxb.com,REJECT-DROP
@@ -1002,7 +1001,6 @@ DOMAIN-SUFFIX,znsv.baidu.com,REJECT-DROP
 DOMAIN-SUFFIX,httpdns.baidubce.com,REJECT-DROP
 DOMAIN-SUFFIX,baidustatic.com,REJECT-DROP
 DOMAIN-SUFFIX,baifendian.com,REJECT-DROP
-DOMAIN-SUFFIX,ad.baihemob.com,REJECT-DROP
 DOMAIN-SUFFIX,pic.baihuawen.cn,REJECT-DROP
 DOMAIN-SUFFIX,baihuwang.com,REJECT-DROP
 DOMAIN-SUFFIX,baixing.com,REJECT-DROP
@@ -1239,7 +1237,6 @@ DOMAIN-SUFFIX,ads.cecb2b.com,REJECT-DROP
 DOMAIN-SUFFIX,log.cece.com,REJECT-DROP
 DOMAIN-SUFFIX,tvuser-ch.cedock.com,REJECT-DROP
 DOMAIN-SUFFIX,stats.centbrowser.cn,REJECT-DROP
-DOMAIN-SUFFIX,ceremony79.com,REJECT-DROP
 DOMAIN-SUFFIX,cgigc.com.cn,REJECT-DROP
 DOMAIN-SUFFIX,chabeihu.hl.cn,REJECT-DROP
 DOMAIN-SUFFIX,ads.adagent.chacha.com,REJECT-DROP
@@ -1358,6 +1355,7 @@ DOMAIN-SUFFIX,ad.cnr.cn,REJECT-DROP
 DOMAIN-SUFFIX,phpstat.cntcm.com.cn,REJECT-DROP
 DOMAIN-SUFFIX,cnzz.cn,REJECT-DROP
 DOMAIN-SUFFIX,cnzz.com,REJECT-DROP
+DOMAIN-SUFFIX,codenow.cn,REJECT-DROP
 DOMAIN-SUFFIX,1.codesdq.com,REJECT-DROP
 DOMAIN-SUFFIX,reportwest-midas.codmwest.com,REJECT-DROP
 DOMAIN-SUFFIX,coletelor-fancorier.my,REJECT-DROP
@@ -1540,6 +1538,7 @@ DOMAIN-SUFFIX,adx-dra.op.dbankcloud.com,REJECT-DROP
 DOMAIN-SUFFIX,adx-dre.op.dbankcloud.com,REJECT-DROP
 DOMAIN-SUFFIX,adx-drru.op.dbankcloud.com,REJECT-DROP
 DOMAIN-SUFFIX,connect-dra.map.dbankcloud.com,REJECT-DROP
+DOMAIN-SUFFIX,connect-dre.map.dbankcloud.com,REJECT-DROP
 DOMAIN-SUFFIX,dnkeeper.dbankcloud.com,REJECT-DROP
 DOMAIN-SUFFIX,dnkeeper.platform.dbankcloud.com,REJECT-DROP
 DOMAIN-SUFFIX,events-dra.op.dbankcloud.com,REJECT-DROP
@@ -1634,7 +1633,6 @@ DOMAIN-SUFFIX,dhllrstoaw.cc,REJECT-DROP
 DOMAIN-SUFFIX,dhlrrstoaw.cc,REJECT-DROP
 DOMAIN-SUFFIX,dhlrsstoaw.cc,REJECT-DROP
 DOMAIN-SUFFIX,dhlrsttoaw.cc,REJECT-DROP
-DOMAIN-SUFFIX,dialogue32.com,REJECT-DROP
 DOMAIN-SUFFIX,diannaodian.com,REJECT-DROP
 DOMAIN-SUFFIX,catfront.dianping.com,REJECT-DROP
 DOMAIN-SUFFIX,dianru.com,REJECT-DROP
@@ -1780,6 +1778,7 @@ DOMAIN-SUFFIX,dz6xqe19d2.com,REJECT-DROP
 DOMAIN-SUFFIX,e-cte.cn,REJECT-DROP
 DOMAIN-SUFFIX,api.e-toys.cn,REJECT-DROP
 DOMAIN-SUFFIX,e818.com.cn,REJECT-DROP
+DOMAIN-SUFFIX,eagllwin.com,REJECT-DROP
 DOMAIN-SUFFIX,earmasterchina.cn,REJECT-DROP
 DOMAIN-SUFFIX,track.easeus.com,REJECT-DROP
 DOMAIN-SUFFIX,easou.com,REJECT-DROP
@@ -2154,9 +2153,7 @@ DOMAIN-SUFFIX,glwxw.net,REJECT-DROP
 DOMAIN-SUFFIX,cpux.gmud.top,REJECT-DROP
 DOMAIN-SUFFIX,ad.gmw.cn,REJECT-DROP
 DOMAIN-SUFFIX,channel-analysis-js.gmw.cn,REJECT-DROP
-DOMAIN-SUFFIX,gndrzx.cn,REJECT-DROP
 DOMAIN-SUFFIX,i1.go2yd.com,REJECT-DROP
-DOMAIN-SUFFIX,si1.go2yd.com,REJECT-DROP
 DOMAIN-SUFFIX,godloveme.cn,REJECT-DROP
 DOMAIN-SUFFIX,goforandroid.com,REJECT-DROP
 DOMAIN-SUFFIX,gojunkclean.cn,REJECT-DROP
@@ -2479,6 +2476,7 @@ DOMAIN-SUFFIX,hjpqt.cn,REJECT-DROP
 DOMAIN-SUFFIX,hkkeafj.cn,REJECT-DROP
 DOMAIN-SUFFIX,metrics.hktdc.com,REJECT-DROP
 DOMAIN-SUFFIX,live-api.hktvmall.com,REJECT-DROP
+DOMAIN-SUFFIX,hljbys.org.cn,REJECT-DROP
 DOMAIN-SUFFIX,hlstlyy.com,REJECT-DROP
 DOMAIN-SUFFIX,hly.com,REJECT-DROP
 DOMAIN-SUFFIX,ad.new.oe.hmgreat.com,REJECT-DROP
@@ -2506,7 +2504,6 @@ DOMAIN-SUFFIX,stat.house365.com,REJECT-DROP
 DOMAIN-SUFFIX,abtest-api-data-sg.hoyoverse.com,REJECT-DROP
 DOMAIN-SUFFIX,ad-log-upload-os.hoyoverse.com,REJECT-DROP
 DOMAIN-SUFFIX,apm-log-upload-os.hoyoverse.com,REJECT-DROP
-DOMAIN-SUFFIX,bh3-sdk-os-static.hoyoverse.com,REJECT-DROP
 DOMAIN-SUFFIX,devlog-upload-os.hoyoverse.com,REJECT-DROP
 DOMAIN-SUFFIX,hkrpg-log-upload-os.hoyoverse.com,REJECT-DROP
 DOMAIN-SUFFIX,hyg-log-upload-os.hoyoverse.com,REJECT-DROP
@@ -2595,7 +2592,6 @@ DOMAIN-SUFFIX,udblog.huya.com,REJECT-DROP
 DOMAIN-SUFFIX,va.huya.com,REJECT-DROP
 DOMAIN-SUFFIX,ylog.huya.com,REJECT-DROP
 DOMAIN-SUFFIX,trackingprd.hwwt8.com,REJECT-DROP
-DOMAIN-SUFFIX,hxgirl.cn,REJECT-DROP
 DOMAIN-SUFFIX,xuexi.hydcd.com,REJECT-DROP
 DOMAIN-SUFFIX,zuowen.hydcd.com,REJECT-DROP
 DOMAIN-SUFFIX,hyfyuan.com,REJECT-DROP
@@ -2708,7 +2704,6 @@ DOMAIN-SUFFIX,inping.com,REJECT-DROP
 DOMAIN-SUFFIX,libjs.inquirerjs.com,REJECT-DROP
 DOMAIN-SUFFIX,api-data-collection.insta360.cn,REJECT-DROP
 DOMAIN-SUFFIX,sentry-sg.insta360.com,REJECT-DROP
-DOMAIN-SUFFIX,institution2.com,REJECT-DROP
 DOMAIN-SUFFIX,instreet.cn,REJECT-DROP
 DOMAIN-SUFFIX,integrityoutpost.shop,REJECT-DROP
 DOMAIN-SUFFIX,cane.intel.cn,REJECT-DROP
@@ -3228,7 +3223,6 @@ DOMAIN-SUFFIX,analytics.likefont.com,REJECT-DROP
 DOMAIN-SUFFIX,lingd.cn,REJECT-DROP
 DOMAIN-SUFFIX,lingjunedu.com,REJECT-DROP
 DOMAIN-SUFFIX,ads.linkedin.cn,REJECT-DROP
-DOMAIN-SUFFIX,mid4.linkedin.com,REJECT-DROP
 DOMAIN-SUFFIX,linkhaitao.com,REJECT-DROP
 DOMAIN-SUFFIX,linkintec.cn,REJECT-DROP
 DOMAIN-SUFFIX,litchiads.com,REJECT-DROP
@@ -3397,6 +3391,7 @@ DOMAIN-SUFFIX,by.tv.global.mi.com,REJECT-DROP
 DOMAIN-SUFFIX,ca.tv.global.mi.com,REJECT-DROP
 DOMAIN-SUFFIX,ch.tv.global.mi.com,REJECT-DROP
 DOMAIN-SUFFIX,cl.tv.global.mi.com,REJECT-DROP
+DOMAIN-SUFFIX,cr.tv.global.mi.com,REJECT-DROP
 DOMAIN-SUFFIX,d.g.mi.com,REJECT-DROP
 DOMAIN-SUFFIX,de.tv.global.mi.com,REJECT-DROP
 DOMAIN-SUFFIX,e.mi.com,REJECT-DROP
@@ -3684,13 +3679,11 @@ DOMAIN-SUFFIX,ng2y405w3y.com,REJECT-DROP
 DOMAIN-SUFFIX,nh3q4ucdlb.com,REJECT-DROP
 DOMAIN-SUFFIX,ggdm1.nhaidu.net,REJECT-DROP
 DOMAIN-SUFFIX,nhcdn.cn,REJECT-DROP
-DOMAIN-SUFFIX,nhnsoh.cn,REJECT-DROP
 DOMAIN-SUFFIX,nhuk707eex.com,REJECT-DROP
 DOMAIN-SUFFIX,analytics.nike.com.cn,REJECT-DROP
 DOMAIN-SUFFIX,nike666.com,REJECT-DROP
 DOMAIN-SUFFIX,ninebox.cn,REJECT-DROP
 DOMAIN-SUFFIX,down.nishuoa.com,REJECT-DROP
-DOMAIN-SUFFIX,niuk12020gi.com,REJECT-DROP
 DOMAIN-SUFFIX,njzyjy.cn,REJECT-DROP
 DOMAIN-SUFFIX,nkscdn.com,REJECT-DROP
 DOMAIN-SUFFIX,ad.nmjsjs.com,REJECT-DROP
@@ -3702,7 +3695,6 @@ DOMAIN-SUFFIX,web.novogene.com,REJECT-DROP
 DOMAIN-SUFFIX,grow.nowcoder.com,REJECT-DROP
 DOMAIN-SUFFIX,a.nowscore.com,REJECT-DROP
 DOMAIN-SUFFIX,z.nowscore.com,REJECT-DROP
-DOMAIN-SUFFIX,npgjij.cn,REJECT-DROP
 DOMAIN-SUFFIX,nq6jitu4y.com,REJECT-DROP
 DOMAIN-SUFFIX,nrjzkj.cn,REJECT-DROP
 DOMAIN-SUFFIX,nryqr.cn,REJECT-DROP
@@ -3799,10 +3791,6 @@ DOMAIN-SUFFIX,oyz61nhz8.com,REJECT-DROP
 DOMAIN-SUFFIX,p0yixb3wfv.com,REJECT-DROP
 DOMAIN-SUFFIX,p2cdn.com,REJECT-DROP
 DOMAIN-SUFFIX,p74ugyuur.com,REJECT-DROP
-DOMAIN-SUFFIX,login.paddlewaver.com,REJECT-DROP
-DOMAIN-SUFFIX,static.paddlewaver.com,REJECT-DROP
-DOMAIN-SUFFIX,track.paddlewaver.com,REJECT-DROP
-DOMAIN-SUFFIX,xml-v4.paddlewaver.com,REJECT-DROP
 DOMAIN-SUFFIX,pagechoice.com,REJECT-DROP
 DOMAIN-SUFFIX,pagechoice.net,REJECT-DROP
 DOMAIN-SUFFIX,paime.com,REJECT-DROP
@@ -3830,6 +3818,7 @@ DOMAIN-SUFFIX,a8.jp.peacebird.com,REJECT-DROP
 DOMAIN-SUFFIX,eloqua.pearsonvue.com.cn,REJECT-DROP
 DOMAIN-SUFFIX,ad.data.peasun.net,REJECT-DROP
 DOMAIN-SUFFIX,adv.peasun.net,REJECT-DROP
+DOMAIN-SUFFIX,penaikaucmu.net,REJECT-DROP
 DOMAIN-SUFFIX,pengauto.cn,REJECT-DROP
 DOMAIN-SUFFIX,adver.pengyou.com,REJECT-DROP
 DOMAIN-SUFFIX,penxiangge.com,REJECT-DROP
@@ -3888,7 +3877,6 @@ DOMAIN-SUFFIX,as.aplus.pptv.com,REJECT-DROP
 DOMAIN-SUFFIX,de.as.pptv.com,REJECT-DROP
 DOMAIN-SUFFIX,jp.as.pptv.com,REJECT-DROP
 DOMAIN-SUFFIX,pp2.pptv.com,REJECT-DROP
-DOMAIN-SUFFIX,pub.aplus.pptv.com,REJECT-DROP
 DOMAIN-SUFFIX,pqjprom.cn,REJECT-DROP
 DOMAIN-SUFFIX,notify.pray.com,REJECT-DROP
 DOMAIN-SUFFIX,prdohgp.cn,REJECT-DROP
@@ -3907,7 +3895,6 @@ DOMAIN-SUFFIX,ptmind.com,REJECT-DROP
 DOMAIN-SUFFIX,ptzpaxq7bu.com,REJECT-DROP
 DOMAIN-SUFFIX,pufhzpt.cn,REJECT-DROP
 DOMAIN-SUFFIX,pig.pupuapi.com,REJECT-DROP
-DOMAIN-SUFFIX,purpose36.com,REJECT-DROP
 DOMAIN-SUFFIX,pushauction.com,REJECT-DROP
 DOMAIN-SUFFIX,smetrics.pwccn.com,REJECT-DROP
 DOMAIN-SUFFIX,target.pwccn.com,REJECT-DROP
@@ -4275,6 +4262,7 @@ DOMAIN-SUFFIX,ads.rctiplus.com,REJECT-DROP
 DOMAIN-SUFFIX,rdbousn.cn,REJECT-DROP
 DOMAIN-SUFFIX,reachmax.cn,REJECT-DROP
 DOMAIN-SUFFIX,in-ilockcardf.realme.com,REJECT-DROP
+DOMAIN-SUFFIX,iot-cn-logser.realme.com,REJECT-DROP
 DOMAIN-SUFFIX,iot-eu-logser.realme.com,REJECT-DROP
 DOMAIN-SUFFIX,iot-in-logser.realme.com,REJECT-DROP
 DOMAIN-SUFFIX,iot-logser.realme.com,REJECT-DROP
@@ -4390,7 +4378,6 @@ DOMAIN-SUFFIX,track.sgdmobile.com,REJECT-DROP
 DOMAIN-SUFFIX,sglyd.cn,REJECT-DROP
 DOMAIN-SUFFIX,w88.shanghaidisneyresort.com.cn,REJECT-DROP
 DOMAIN-SUFFIX,api.shanghailingye.cn,REJECT-DROP
-DOMAIN-SUFFIX,bid.shanghailingye.cn,REJECT-DROP
 DOMAIN-SUFFIX,js.shangxueba.com,REJECT-DROP
 DOMAIN-SUFFIX,shanhutech.cn,REJECT-DROP
 DOMAIN-SUFFIX,sharesdk.cn,REJECT-DROP
@@ -4495,7 +4482,6 @@ DOMAIN-SUFFIX,static-us-img.skywork.ai,REJECT-DROP
 DOMAIN-SUFFIX,analytics.skywt.cn,REJECT-DROP
 DOMAIN-SUFFIX,fpa-events.slate.com,REJECT-DROP
 DOMAIN-SUFFIX,track.slideshare.net,REJECT-DROP
-DOMAIN-SUFFIX,sm-tc.cn,REJECT-DROP
 DOMAIN-SUFFIX,c.sm.cn,REJECT-DROP
 DOMAIN-SUFFIX,hc-ssp.sm.cn,REJECT-DROP
 DOMAIN-SUFFIX,huichuan.sm.cn,REJECT-DROP
@@ -4793,7 +4779,6 @@ DOMAIN-SUFFIX,all.cnzz.com.danuoyi.tbcache.com,REJECT-DROP
 DOMAIN-SUFFIX,error.taobao.com.danuoyi.tbcache.com,REJECT-DROP
 DOMAIN-SUFFIX,httpdns.danuoyi.tbcache.com,REJECT-DROP
 DOMAIN-SUFFIX,g.tbcdn.cn,REJECT-DROP
-DOMAIN-SUFFIX,a1.tbuz.com.cn,REJECT-DROP
 DOMAIN-SUFFIX,tchkcc.cn,REJECT-DROP
 DOMAIN-SUFFIX,sg.tdatamaster.com,REJECT-DROP
 DOMAIN-SUFFIX,tdataspace.com,REJECT-DROP
@@ -4805,7 +4790,6 @@ DOMAIN-SUFFIX,tongji.techweb.com.cn,REJECT-DROP
 DOMAIN-SUFFIX,teddymobile.cn,REJECT-DROP
 DOMAIN-SUFFIX,lpbhnv.telemundolasvegas.com,REJECT-DROP
 DOMAIN-SUFFIX,data.tempersyi.com,REJECT-DROP
-DOMAIN-SUFFIX,inland-sdklog.trtc.tencent-cloud.com,REJECT-DROP
 DOMAIN-SUFFIX,apd-pcdnvodstat.teg.tencent-cloud.net,REJECT-DROP
 DOMAIN-SUFFIX,apd-pcdnwxlogin.teg.tencent-cloud.net,REJECT-DROP
 DOMAIN-SUFFIX,apd-pcdnwxnat.teg.tencent-cloud.net,REJECT-DROP
@@ -4956,11 +4940,15 @@ DOMAIN-SUFFIX,ta.trs.cn,REJECT-DROP
 DOMAIN-SUFFIX,truly0-nisi31.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly0-sit7.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly1-aut11.cfd,REJECT-DROP
+DOMAIN-SUFFIX,truly1-excepturi91.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly1-quam7.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly2-est68.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly3-dolores2.cfd,REJECT-DROP
+DOMAIN-SUFFIX,truly3-enim14.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly3-tempore86.cfd,REJECT-DROP
+DOMAIN-SUFFIX,truly4-aut93.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly4-enim72.cfd,REJECT-DROP
+DOMAIN-SUFFIX,truly4-modi90.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly4-sit45.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly4-totam99.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly5-nulla49.cfd,REJECT-DROP
@@ -4973,6 +4961,7 @@ DOMAIN-SUFFIX,truly8-ad24.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly8-alias34.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly8-aut75.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly8-et66.cfd,REJECT-DROP
+DOMAIN-SUFFIX,truly8-illum97.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly9-blanditiis50.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly9-est42.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly9-id80.cfd,REJECT-DROP
@@ -5067,7 +5056,6 @@ DOMAIN-SUFFIX,uhwnrfu.cn,REJECT-DROP
 DOMAIN-SUFFIX,uibjh29vqc.com,REJECT-DROP
 DOMAIN-SUFFIX,bdjs.uimg.cn,REJECT-DROP
 DOMAIN-SUFFIX,ujian.cc,REJECT-DROP
-DOMAIN-SUFFIX,countly.ulanzistudio.com,REJECT-DROP
 DOMAIN-SUFFIX,ultrapay.net,REJECT-DROP
 DOMAIN-SUFFIX,umeng.com,REJECT-DROP
 DOMAIN-SUFFIX,gf.umenglog.com,REJECT-DROP
@@ -5083,6 +5071,7 @@ DOMAIN-SUFFIX,ads.unitychina.cn,REJECT-DROP
 DOMAIN-SUFFIX,cdn.iads.unitychina.cn,REJECT-DROP
 DOMAIN-SUFFIX,unityads.unitychina.cn,REJECT-DROP
 DOMAIN-SUFFIX,b.unjs.com,REJECT-DROP
+DOMAIN-SUFFIX,unypud.cn,REJECT-DROP
 DOMAIN-SUFFIX,uodoo.com,REJECT-DROP
 DOMAIN-SUFFIX,uphzxdv.cn,REJECT-DROP
 DOMAIN-SUFFIX,upltv.com,REJECT-DROP
@@ -5139,7 +5128,6 @@ DOMAIN-SUFFIX,tc.vbnmhjlp.com,REJECT-DROP
 DOMAIN-SUFFIX,log.vcgame.cn,REJECT-DROP
 DOMAIN-SUFFIX,analytics.umetrip.com.c.vedcdnlb.com,REJECT-DROP
 DOMAIN-SUFFIX,g.analytics.versa-ai.com,REJECT-DROP
-DOMAIN-SUFFIX,vhgu5ivtew.com,REJECT-DROP
 DOMAIN-SUFFIX,web.m182.vhostgo.com,REJECT-DROP
 DOMAIN-SUFFIX,web.w300.vhostgo.com,REJECT-DROP
 DOMAIN-SUFFIX,vhwrju18p.com,REJECT-DROP
@@ -5780,6 +5768,7 @@ DOMAIN-SUFFIX,xinbo-lora.cn,REJECT-DROP
 DOMAIN-SUFFIX,ip.xindong.com,REJECT-DROP
 DOMAIN-SUFFIX,logc-sg.tsd.xindong.com,REJECT-DROP
 DOMAIN-SUFFIX,ichc1.xinglinpukang.com,REJECT-DROP
+DOMAIN-SUFFIX,www.xingpingmaoyi.cn,REJECT-DROP
 DOMAIN-SUFFIX,reactor.xingye.work,REJECT-DROP
 DOMAIN-SUFFIX,a2.xinhuanet.com,REJECT-DROP
 DOMAIN-SUFFIX,xinlimaoyi2.xinlimaoyi.cn,REJECT-DROP
@@ -5787,7 +5776,6 @@ DOMAIN-SUFFIX,tongji.xinmin.cn,REJECT-DROP
 DOMAIN-SUFFIX,hi.xiunm.cn,REJECT-DROP
 DOMAIN-SUFFIX,xiyouence.com,REJECT-DROP
 DOMAIN-SUFFIX,xjl2ts2q6a.com,REJECT-DROP
-DOMAIN-SUFFIX,xjx11221ts.com,REJECT-DROP
 DOMAIN-SUFFIX,xkmwxwy.cn,REJECT-DROP
 DOMAIN-SUFFIX,ad.xlgogo.com,REJECT-DROP
 DOMAIN-SUFFIX,pcdn.xmcdn.com,REJECT-DROP
@@ -5837,7 +5825,6 @@ DOMAIN-SUFFIX,adsp.xunlei.com,REJECT-DROP
 DOMAIN-SUFFIX,advertpay-vip-ssl.xunlei.com,REJECT-DROP
 DOMAIN-SUFFIX,advertpay.vip.xunlei.com,REJECT-DROP
 DOMAIN-SUFFIX,analytics-union.xunlei.com,REJECT-DROP
-DOMAIN-SUFFIX,dm.xiazaibao.xunlei.com,REJECT-DROP
 DOMAIN-SUFFIX,kkpgv2.xunlei.com,REJECT-DROP
 DOMAIN-SUFFIX,log-vip-ssl.xunlei.com,REJECT-DROP
 DOMAIN-SUFFIX,material.xl7.xunlei.com,REJECT-DROP
@@ -6076,7 +6063,6 @@ DOMAIN-SUFFIX,z9sab7vr0b.com,REJECT-DROP
 DOMAIN-SUFFIX,ad.zamae.cn,REJECT-DROP
 DOMAIN-SUFFIX,zamplus.com,REJECT-DROP
 DOMAIN-SUFFIX,zanox.com.cn,REJECT-DROP
-DOMAIN-SUFFIX,zantainet.com,REJECT-DROP
 DOMAIN-SUFFIX,d.zbusa.com,REJECT-DROP
 DOMAIN-SUFFIX,xue.zbyw.cn,REJECT-DROP
 DOMAIN-SUFFIX,log.zcool.com.cn,REJECT-DROP

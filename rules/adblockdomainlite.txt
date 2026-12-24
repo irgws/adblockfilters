@@ -3,9 +3,9 @@
 ! Description: 适用于 InviZible Pro、personalDNSfilter 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 ! Homepage: https://github.com/217heidai/adblockfilters
 ! Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdomainlite.txt
-! Version: 20261224133558-6fcfbba
-! Last modified: 2026/12/24 13:35:58
-! Blocked domains: 6242
+! Version: 20261224233309-6fcfbba
+! Last modified: 2026/12/24 23:33:09
+! Blocked domains: 6228
 !
 kwflvcdn.000dn.com
 008k.com
@@ -467,7 +467,6 @@ pubstr.chemistryjobs.acs.org
 swebanalytics.acs.org
 ad-plus.cn
 ad-scope.com.cn
-ad688.com
 ad7.com
 adanxing.com
 adbxb.com
@@ -1001,7 +1000,6 @@ znsv.baidu.com
 httpdns.baidubce.com
 baidustatic.com
 baifendian.com
-ad.baihemob.com
 pic.baihuawen.cn
 baihuwang.com
 baixing.com
@@ -1238,7 +1236,6 @@ ads.cecb2b.com
 log.cece.com
 tvuser-ch.cedock.com
 stats.centbrowser.cn
-ceremony79.com
 cgigc.com.cn
 chabeihu.hl.cn
 ads.adagent.chacha.com
@@ -1357,6 +1354,7 @@ ad.cnr.cn
 phpstat.cntcm.com.cn
 cnzz.cn
 cnzz.com
+codenow.cn
 1.codesdq.com
 reportwest-midas.codmwest.com
 coletelor-fancorier.my
@@ -1539,6 +1537,7 @@ adx-dra.op.dbankcloud.com
 adx-dre.op.dbankcloud.com
 adx-drru.op.dbankcloud.com
 connect-dra.map.dbankcloud.com
+connect-dre.map.dbankcloud.com
 dnkeeper.dbankcloud.com
 dnkeeper.platform.dbankcloud.com
 events-dra.op.dbankcloud.com
@@ -1633,7 +1632,6 @@ dhllrstoaw.cc
 dhlrrstoaw.cc
 dhlrsstoaw.cc
 dhlrsttoaw.cc
-dialogue32.com
 diannaodian.com
 catfront.dianping.com
 dianru.com
@@ -1779,6 +1777,7 @@ dz6xqe19d2.com
 e-cte.cn
 api.e-toys.cn
 e818.com.cn
+eagllwin.com
 earmasterchina.cn
 track.easeus.com
 easou.com
@@ -2153,9 +2152,7 @@ glwxw.net
 cpux.gmud.top
 ad.gmw.cn
 channel-analysis-js.gmw.cn
-gndrzx.cn
 i1.go2yd.com
-si1.go2yd.com
 godloveme.cn
 goforandroid.com
 gojunkclean.cn
@@ -2478,6 +2475,7 @@ hjpqt.cn
 hkkeafj.cn
 metrics.hktdc.com
 live-api.hktvmall.com
+hljbys.org.cn
 hlstlyy.com
 hly.com
 ad.new.oe.hmgreat.com
@@ -2505,7 +2503,6 @@ stat.house365.com
 abtest-api-data-sg.hoyoverse.com
 ad-log-upload-os.hoyoverse.com
 apm-log-upload-os.hoyoverse.com
-bh3-sdk-os-static.hoyoverse.com
 devlog-upload-os.hoyoverse.com
 hkrpg-log-upload-os.hoyoverse.com
 hyg-log-upload-os.hoyoverse.com
@@ -2594,7 +2591,6 @@ udblog.huya.com
 va.huya.com
 ylog.huya.com
 trackingprd.hwwt8.com
-hxgirl.cn
 xuexi.hydcd.com
 zuowen.hydcd.com
 hyfyuan.com
@@ -2707,7 +2703,6 @@ inping.com
 libjs.inquirerjs.com
 api-data-collection.insta360.cn
 sentry-sg.insta360.com
-institution2.com
 instreet.cn
 integrityoutpost.shop
 cane.intel.cn
@@ -3227,7 +3222,6 @@ analytics.likefont.com
 lingd.cn
 lingjunedu.com
 ads.linkedin.cn
-mid4.linkedin.com
 linkhaitao.com
 linkintec.cn
 litchiads.com
@@ -3396,6 +3390,7 @@ by.tv.global.mi.com
 ca.tv.global.mi.com
 ch.tv.global.mi.com
 cl.tv.global.mi.com
+cr.tv.global.mi.com
 d.g.mi.com
 de.tv.global.mi.com
 e.mi.com
@@ -3683,13 +3678,11 @@ ng2y405w3y.com
 nh3q4ucdlb.com
 ggdm1.nhaidu.net
 nhcdn.cn
-nhnsoh.cn
 nhuk707eex.com
 analytics.nike.com.cn
 nike666.com
 ninebox.cn
 down.nishuoa.com
-niuk12020gi.com
 njzyjy.cn
 nkscdn.com
 ad.nmjsjs.com
@@ -3701,7 +3694,6 @@ web.novogene.com
 grow.nowcoder.com
 a.nowscore.com
 z.nowscore.com
-npgjij.cn
 nq6jitu4y.com
 nrjzkj.cn
 nryqr.cn
@@ -3798,10 +3790,6 @@ oyz61nhz8.com
 p0yixb3wfv.com
 p2cdn.com
 p74ugyuur.com
-login.paddlewaver.com
-static.paddlewaver.com
-track.paddlewaver.com
-xml-v4.paddlewaver.com
 pagechoice.com
 pagechoice.net
 paime.com
@@ -3829,6 +3817,7 @@ a8.jp.peacebird.com
 eloqua.pearsonvue.com.cn
 ad.data.peasun.net
 adv.peasun.net
+penaikaucmu.net
 pengauto.cn
 adver.pengyou.com
 penxiangge.com
@@ -3887,7 +3876,6 @@ as.aplus.pptv.com
 de.as.pptv.com
 jp.as.pptv.com
 pp2.pptv.com
-pub.aplus.pptv.com
 pqjprom.cn
 notify.pray.com
 prdohgp.cn
@@ -3906,7 +3894,6 @@ ptmind.com
 ptzpaxq7bu.com
 pufhzpt.cn
 pig.pupuapi.com
-purpose36.com
 pushauction.com
 smetrics.pwccn.com
 target.pwccn.com
@@ -4274,6 +4261,7 @@ ads.rctiplus.com
 rdbousn.cn
 reachmax.cn
 in-ilockcardf.realme.com
+iot-cn-logser.realme.com
 iot-eu-logser.realme.com
 iot-in-logser.realme.com
 iot-logser.realme.com
@@ -4389,7 +4377,6 @@ track.sgdmobile.com
 sglyd.cn
 w88.shanghaidisneyresort.com.cn
 api.shanghailingye.cn
-bid.shanghailingye.cn
 js.shangxueba.com
 shanhutech.cn
 sharesdk.cn
@@ -4494,7 +4481,6 @@ static-us-img.skywork.ai
 analytics.skywt.cn
 fpa-events.slate.com
 track.slideshare.net
-sm-tc.cn
 c.sm.cn
 hc-ssp.sm.cn
 huichuan.sm.cn
@@ -4792,7 +4778,6 @@ all.cnzz.com.danuoyi.tbcache.com
 error.taobao.com.danuoyi.tbcache.com
 httpdns.danuoyi.tbcache.com
 g.tbcdn.cn
-a1.tbuz.com.cn
 tchkcc.cn
 sg.tdatamaster.com
 tdataspace.com
@@ -4804,7 +4789,6 @@ tongji.techweb.com.cn
 teddymobile.cn
 lpbhnv.telemundolasvegas.com
 data.tempersyi.com
-inland-sdklog.trtc.tencent-cloud.com
 apd-pcdnvodstat.teg.tencent-cloud.net
 apd-pcdnwxlogin.teg.tencent-cloud.net
 apd-pcdnwxnat.teg.tencent-cloud.net
@@ -4955,11 +4939,15 @@ ta.trs.cn
 truly0-nisi31.cfd
 truly0-sit7.cfd
 truly1-aut11.cfd
+truly1-excepturi91.cfd
 truly1-quam7.cfd
 truly2-est68.cfd
 truly3-dolores2.cfd
+truly3-enim14.cfd
 truly3-tempore86.cfd
+truly4-aut93.cfd
 truly4-enim72.cfd
+truly4-modi90.cfd
 truly4-sit45.cfd
 truly4-totam99.cfd
 truly5-nulla49.cfd
@@ -4972,6 +4960,7 @@ truly8-ad24.cfd
 truly8-alias34.cfd
 truly8-aut75.cfd
 truly8-et66.cfd
+truly8-illum97.cfd
 truly9-blanditiis50.cfd
 truly9-est42.cfd
 truly9-id80.cfd
@@ -5066,7 +5055,6 @@ uhwnrfu.cn
 uibjh29vqc.com
 bdjs.uimg.cn
 ujian.cc
-countly.ulanzistudio.com
 ultrapay.net
 umeng.com
 gf.umenglog.com
@@ -5082,6 +5070,7 @@ ads.unitychina.cn
 cdn.iads.unitychina.cn
 unityads.unitychina.cn
 b.unjs.com
+unypud.cn
 uodoo.com
 uphzxdv.cn
 upltv.com
@@ -5138,7 +5127,6 @@ tc.vbnmhjlp.com
 log.vcgame.cn
 analytics.umetrip.com.c.vedcdnlb.com
 g.analytics.versa-ai.com
-vhgu5ivtew.com
 web.m182.vhostgo.com
 web.w300.vhostgo.com
 vhwrju18p.com
@@ -5779,6 +5767,7 @@ xinbo-lora.cn
 ip.xindong.com
 logc-sg.tsd.xindong.com
 ichc1.xinglinpukang.com
+www.xingpingmaoyi.cn
 reactor.xingye.work
 a2.xinhuanet.com
 xinlimaoyi2.xinlimaoyi.cn
@@ -5786,7 +5775,6 @@ tongji.xinmin.cn
 hi.xiunm.cn
 xiyouence.com
 xjl2ts2q6a.com
-xjx11221ts.com
 xkmwxwy.cn
 ad.xlgogo.com
 pcdn.xmcdn.com
@@ -5836,7 +5824,6 @@ adsp.xunlei.com
 advertpay-vip-ssl.xunlei.com
 advertpay.vip.xunlei.com
 analytics-union.xunlei.com
-dm.xiazaibao.xunlei.com
 kkpgv2.xunlei.com
 log-vip-ssl.xunlei.com
 material.xl7.xunlei.com
@@ -6075,7 +6062,6 @@ z9sab7vr0b.com
 ad.zamae.cn
 zamplus.com
 zanox.com.cn
-zantainet.com
 d.zbusa.com
 xue.zbyw.cn
 log.zcool.com.cn
