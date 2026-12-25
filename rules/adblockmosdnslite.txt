@@ -3,9 +3,9 @@
 # Description: 适用于 MosDNS 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockmosdnslite.txt
-# Version: 20261225132330-d8fdb93
-# Last modified: 2026/12/25 13:23:30
-# Blocked domains: 6223
+# Version: 20261225233506-2433a55
+# Last modified: 2026/12/25 23:35:06
+# Blocked domains: 6252
 #
 kwflvcdn.000dn.com
 008k.com
@@ -467,6 +467,7 @@ pubstr.chemistryjobs.acs.org
 swebanalytics.acs.org
 ad-plus.cn
 ad-scope.com.cn
+ad688.com
 ad7.com
 adanxing.com
 adbxb.com
@@ -589,6 +590,11 @@ akrwi.cn
 akydw.com
 tracker-prd.aldi.com.cn
 smetrics.alfalaval.cn
+ali-vg-track.algogear.com
+alisg-agg-track.algogear.com
+fk-track.algogear.com
+gcpnl-track.algogear.com
+vg-track.algogear.com
 dsp.ali213.net
 jpay.aliapp.com
 cdn.ynuf.aliapp.org
@@ -634,6 +640,7 @@ adservice.aliexpress.com
 click.aliexpress.com
 fourier.aliexpress.com
 gtreus.aliexpress.com
+mbest.aliexpress.com
 moduleanalysis.aliexpress.com
 pcookie.aliexpress.com
 aemetrics.aliexpress.ru
@@ -843,6 +850,7 @@ azdxypf.cn
 azu0jytzgm.com
 collector.azure.cn
 dc.applicationinsights.azure.cn
+azxsrty.bond
 b1.b2b168.com
 b1.b2b168.net
 b4641y3dw.com
@@ -855,7 +863,6 @@ tjinit-event.babybus.com
 tjinit-global-register.babybus.com
 ime-ad-reporter.badambiz.com
 qmlog.baertt.com
-bagletantle.top
 advertise.baicizhan.com
 events.baicizhan.com
 a.baidinet.com
@@ -1000,6 +1007,7 @@ znsv.baidu.com
 httpdns.baidubce.com
 baidustatic.com
 baifendian.com
+ad.baihemob.com
 pic.baihuawen.cn
 baihuwang.com
 baixing.com
@@ -1057,6 +1065,7 @@ su.bdstatic.com
 zz.bdstatic.com
 ad1.beareyes.com.cn
 smetrics.beatsbydre.com.cn
+beautyplzhw.shop
 beelife.top
 beizi.biz
 smetrics.benefitcosmetics.com.cn
@@ -1113,6 +1122,7 @@ bjvvqu.cn
 bjzksj.com.cn
 bjzm365.com
 bkujqma.cn
+data.2ask.blue.com.hk
 gg.blueidea.com
 fpbbdx2.bmcx.com
 bncqucpia.com
@@ -1226,6 +1236,7 @@ v2-feed-ad.ap4r.com.w.cdngslb.com
 sgtm.dhgate.com.cdngtm.com
 httpdns.c.cdnhwc2.com
 httpdns1.cc.cdnhwc5.com
+adsimg.kompas.com.0d0007d9.cdnhwc8.cn
 ad.cdnjm.cn
 syh-imp.cdnjtzy.com
 cdnmaster.cn
@@ -1236,6 +1247,7 @@ ads.cecb2b.com
 log.cece.com
 tvuser-ch.cedock.com
 stats.centbrowser.cn
+ceroppse.click
 cgigc.com.cn
 chabeihu.hl.cn
 ads.adagent.chacha.com
@@ -1333,7 +1345,6 @@ dnlog.cmpassport.com
 log-h5.cmpassport.com
 log1.cmpassport.com
 log2.cmpassport.com
-senlog.cmpassport.com
 cmpxaup.cn
 ggc.cmvideo.cn
 ggx.cmvideo.cn
@@ -1634,6 +1645,7 @@ dhlrsstoaw.cc
 dhlrsttoaw.cc
 diannaodian.com
 catfront.dianping.com
+mlog.dianping.com
 dianru.com
 ad.didi-food.com
 ad-log.didiglobal.com
@@ -1940,6 +1952,7 @@ stat.fengniao.com
 fengshuijia.com.cn
 fengyixin.com
 fenshaolu.com.cn
+fentanylfacta.com
 fenxi.com
 img.ferlie.net
 ks.ferlytc.com
@@ -2039,6 +2052,7 @@ g4z8712756.com
 g5xu1dslr6.com
 gainifyads.com
 gameanalytics.com
+gamefortresi.com
 ng-vn-notice.gameitop.com
 ad.gameley.com
 ab3de9.gamersky.com
@@ -2194,7 +2208,6 @@ gridsum.com
 gridsumdissector.com
 countly.growatt.com
 growingio.com
-sentry.grtcloud.net
 event-log-api-data-platform-data-lake-prod.gryphline.com
 eventlog.gryphline.com
 native-log-collect.gryphline.com
@@ -2262,6 +2275,7 @@ hanlanad.com
 s1.hanlinzhijia.com
 as1.m.hao123.com
 mini.hao123.com
+api.haobird.site
 2.haoxue360.com
 haozhuangji.com
 happybao.com.cn
@@ -2503,6 +2517,7 @@ stat.house365.com
 abtest-api-data-sg.hoyoverse.com
 ad-log-upload-os.hoyoverse.com
 apm-log-upload-os.hoyoverse.com
+bh3-sdk-os-static.hoyoverse.com
 devlog-upload-os.hoyoverse.com
 hkrpg-log-upload-os.hoyoverse.com
 hyg-log-upload-os.hoyoverse.com
@@ -2591,6 +2606,7 @@ udblog.huya.com
 va.huya.com
 ylog.huya.com
 trackingprd.hwwt8.com
+hxgirl.cn
 xuexi.hydcd.com
 zuowen.hydcd.com
 hyfyuan.com
@@ -3509,6 +3525,7 @@ data.sec.miui.com
 data.sec.intl.miui.com
 flash.sec.miui.com
 flash.sec.intl.miui.com
+gamebox.sec.miui.com
 geofence.sys.miui.com
 gtglobal.intl.miui.com
 httpdns.browser.miui.com
@@ -3770,6 +3787,7 @@ orcaslicer.cn
 visit.oschina.net
 oshoplive.com
 ad.otomedream.com
+oupeng.com
 ad.ourgame.com
 ourl.cn
 ad.ourplay.com.cn
@@ -3785,6 +3803,7 @@ oyz61nhz8.com
 p0yixb3wfv.com
 p2cdn.com
 p74ugyuur.com
+paddlewaver.com
 pagechoice.com
 pagechoice.net
 paime.com
@@ -3871,6 +3890,7 @@ as.aplus.pptv.com
 de.as.pptv.com
 jp.as.pptv.com
 pp2.pptv.com
+pub.aplus.pptv.com
 pqjprom.cn
 notify.pray.com
 prdohgp.cn
@@ -3952,6 +3972,7 @@ kf.qingwk.com
 log.qiniuapi.com
 kbae.qiqqh.cn
 qishui-douyln.com.cn
+qishui-vip.com.cn
 qishui.bj.cn
 log3.qishui.com
 log5.qishui.com
@@ -4372,6 +4393,7 @@ track.sgdmobile.com
 sglyd.cn
 w88.shanghaidisneyresort.com.cn
 api.shanghailingye.cn
+bid.shanghailingye.cn
 js.shangxueba.com
 shanhutech.cn
 sharesdk.cn
@@ -4382,6 +4404,7 @@ shenshiads.com
 hm.e.shifen.com
 httpdns.n.shifen.com
 jpaasne.e.shifen.com
+mobads-logs.e.shifen.com
 shihuo-new.log.shihuocdn.cn
 shihuo.log.shihuocdn.cn
 statichf.shihuocdn.cn
@@ -4476,6 +4499,7 @@ static-us-img.skywork.ai
 analytics.skywt.cn
 fpa-events.slate.com
 track.slideshare.net
+sm-tc.cn
 c.sm.cn
 hc-ssp.sm.cn
 huichuan.sm.cn
@@ -4773,6 +4797,7 @@ all.cnzz.com.danuoyi.tbcache.com
 error.taobao.com.danuoyi.tbcache.com
 httpdns.danuoyi.tbcache.com
 g.tbcdn.cn
+a1.tbuz.com.cn
 tchkcc.cn
 sg.tdatamaster.com
 tdataspace.com
@@ -4782,8 +4807,8 @@ tdlop7tsme.com
 log.tec73.com
 tongji.techweb.com.cn
 teddymobile.cn
-lpbhnv.telemundolasvegas.com
 data.tempersyi.com
+inland-sdklog.trtc.tencent-cloud.com
 apd-pcdnvodstat.teg.tencent-cloud.net
 apd-pcdnwxlogin.teg.tencent-cloud.net
 apd-pcdnwxnat.teg.tencent-cloud.net
@@ -4962,6 +4987,7 @@ truly9-id80.cfd
 truly9-sit18.cfd
 truly9-ut41.cfd
 trustutn.org
+trxznvd.bond
 ts166.net
 m.tsgyg.cn
 ttdbh.com
@@ -5609,6 +5635,7 @@ xdrun.com
 imp.ad.xelements.cn
 mon.ad.xelements.cn
 v.ad.xelements.cn
+xfdgtsr.bond
 dt.xfyun.cn
 pics.xgo-img.com.cn
 imp.xgo.com.cn
@@ -5819,6 +5846,7 @@ adsp.xunlei.com
 advertpay-vip-ssl.xunlei.com
 advertpay.vip.xunlei.com
 analytics-union.xunlei.com
+dm.xiazaibao.xunlei.com
 kkpgv2.xunlei.com
 log-vip-ssl.xunlei.com
 material.xl7.xunlei.com
@@ -5915,6 +5943,7 @@ yiwk.com
 logs.yiworld.com
 wr.yiyouliao.com
 js.yjbys.com
+qpb1.sohu.com.cname209.yjs-cdn.com
 l.ykimg.com
 yklfg.cn
 ykotyeo.cn
@@ -6070,7 +6099,6 @@ api-analytics-us.zepp.com
 api-analytics-us3.zepp.com
 app-analytics-de.zepp.com
 zgbmw.com.cn
-zggxkj.com.cn
 zgisp.net
 yin1.zgpingshu.com
 zhangjiaqi.top
@@ -6214,6 +6242,7 @@ zuitie.cn
 zukddms.cn
 adtracking.zulong.com
 1.zuowenjun.com
+zvoeanf.bond
 m.zwda.com
 zwlpdo.cn
 tc.zxcvbnml.com
