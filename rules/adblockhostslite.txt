@@ -3,9 +3,9 @@
 # Description: 适用于 hosts 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockhostslite.txt
-# Version: 20261225233506-2433a55
-# Last modified: 2026/12/25 23:35:06
-# Blocked domains: 6252
+# Version: 20261226051229-2433a55
+# Last modified: 2026/12/26 05:12:29
+# Blocked domains: 6251
 #
 127.0.0.1	localhost
 127.0.0.1	localhost.localdomain
@@ -2315,7 +2315,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	fingerprint-upload.hellobike.com
 0.0.0.0	getsentry-api.hellotalk8.com
 0.0.0.0	wwce.hellowortnm.cn
-0.0.0.0	sober.hely.tech
 0.0.0.0	itv.hexun.com
 0.0.0.0	utrack.hexun.com
 0.0.0.0	appconf.heytapdownload.com
