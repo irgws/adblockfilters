@@ -3,9 +3,9 @@
 ! Description: 适用于 AdGuard、AdGuardHome 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 ! Homepage: https://github.com/217heidai/adblockfilters
 ! Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdnslite.txt
-! Version: 20261226132007-84a4655
-! Last modified: 2026/12/26 13:20:07
-! Blocked domains: 6247
+! Version: 20261226224722-a826f48
+! Last modified: 2026/12/26 22:47:22
+! Blocked domains: 6253
 ! unBlocked domains: 14
 !
 ||kwflvcdn.000dn.com^
@@ -311,7 +311,6 @@
 ||54kefu.net^
 ||55.la^
 ||555sq.com.cn^
-||5566333.cn^
 ||55726zubo56686.com^
 ||win.down.55kantu.com^
 ||acs.56.com^
@@ -564,6 +563,7 @@
 ||aihaoduo.cn^
 ||log.ailingmao.com^
 ||ailvgo.com^
+||ainb12251zh.com^
 ||atiws.aipai.com^
 ||mlog.aipai.com^
 ||metrics.airasia.com^
@@ -779,6 +779,7 @@
 ||app-analytics-services.com^
 ||app-measurement.com^
 ||mobile.appchina.com^
+||appdriver.cn^
 ||feedbackws.fe.apple-dns.cn^
 ||metrics.fe.apple-dns.cn^
 ||experiments.apple.com^
@@ -800,7 +801,6 @@
 ||asdyui16.cn^
 ||aspwg.cn^
 ||aswlx.cn^
-||asyn.cn^
 ||atessera.buzz^
 ||aiseet.aa.atianqi.com^
 ||atpanel.com^
@@ -1248,7 +1248,6 @@
 ||log.cece.com^
 ||tvuser-ch.cedock.com^
 ||stats.centbrowser.cn^
-||ceroppse.click^
 ||cgigc.com.cn^
 ||chabeihu.hl.cn^
 ||ads.adagent.chacha.com^
@@ -1346,6 +1345,7 @@
 ||log-h5.cmpassport.com^
 ||log1.cmpassport.com^
 ||log2.cmpassport.com^
+||senlog.cmpassport.com^
 ||cmpxaup.cn^
 ||ggc.cmvideo.cn^
 ||ggx.cmvideo.cn^
@@ -2168,6 +2168,7 @@
 ||ad.gmw.cn^
 ||channel-analysis-js.gmw.cn^
 ||i1.go2yd.com^
+||si1.go2yd.com^
 ||godloveme.cn^
 ||goforandroid.com^
 ||gojunkclean.cn^
@@ -2279,7 +2280,6 @@
 ||api.haobird.site^
 ||2.haoxue360.com^
 ||haozhuangji.com^
-||happybao.com.cn^
 ||log.dc.cn.happyelements.com^
 ||hapying.com^
 ||hashnest.com^
@@ -3238,6 +3238,7 @@
 ||lingd.cn^
 ||lingjunedu.com^
 ||ads.linkedin.cn^
+||ad.linkedin.com^
 ||linkhaitao.com^
 ||linkintec.cn^
 ||litchiads.com^
@@ -3743,6 +3744,7 @@
 ||obv3epx22d.com^
 ||analytics.oceanengine.com^
 ||lf-event-manager.oceanengine.com^
+||oeazxrs.bond^
 ||offerstrack.net^
 ||offie-wps.com.cn^
 ||ad.ofweek.com^
@@ -3847,6 +3849,7 @@
 ||smetrics.marketing.lighting.philips.com.cn^
 ||photozoomchina.com^
 ||phr3qfcmb.com^
+||pigewang.com.cn^
 ||adim.pinduoduo.com^
 ||dspsdk.pinduoduo.com^
 ||images.pinduoduo.com^
@@ -4326,6 +4329,7 @@
 ||rtbasia.com^
 ||rtbmax.com^
 ||rtbwave.com^
+||rtcxzso.bond^
 ||rua50s4es8.com^
 ||ds.ruanwengfa.com^
 ||rui61.cn^
@@ -4493,7 +4497,6 @@
 ||sjds.net^
 ||sjoy7rq.cn^
 ||ads.skktec.com^
-||skwmw.cn^
 ||log.skyroam.com.cn^
 ||static-us-img.skywork.ai^
 ||analytics.skywt.cn^
@@ -4612,6 +4615,7 @@
 ||yule.sohu.com^
 ||smetrics.solidigmtech.com.cn^
 ||smetrics.solidigmtechnology.cn^
+||solitaire47.com^
 ||rtb-uswest-ak.solomath.com^
 ||songlaoban.cn^
 ||gg.sonhoo.com^
@@ -4641,6 +4645,7 @@
 ||3.ssqzj.com^
 ||ssur.cc^
 ||star8.net^
+||img.starpc.cn^
 ||static-resources.workers.dev^
 ||staticfile.net^
 ||staticfile.org^
@@ -4989,7 +4994,6 @@
 ||trxznvd.bond^
 ||ts166.net^
 ||m.tsgyg.cn^
-||ttdbh.com^
 ||www.ttyyuuoo.com^
 ||ad.api.3g.tudou.com^
 ||go.tuev.cn^
@@ -5010,7 +5014,6 @@
 ||twzui6.com^
 ||txscn.cn^
 ||m.txtxr.com^
-||ty.cn^
 ||tzcfyre.cn^
 ||u7u9.com^
 ||u88.cn^
@@ -5433,6 +5436,7 @@
 ||vpsgu.cn^
 ||p.vq6nsu.cn^
 ||vrbrothers.com^
+||vrfgtsd.bond^
 ||vrr.name^
 ||c.vrrzmvb.cn^
 ||vsnoon.com^
@@ -5448,6 +5452,8 @@
 ||tongdun-fingerprint.walmartmobile.cn^
 ||wangsu-smetrics.redhat.com.edgekey.net.wanakadns.net^
 ||analytics.med.wanfangdata.com.cn^
+||medad.med.wanfangdata.com.cn^
+||wangbiaowangzhan.cn^
 ||mlog.wangsu.com^
 ||analytics.wangzhanmao.com^
 ||analytics.wanmei.com^
@@ -5597,6 +5603,7 @@
 ||wtsvzzk.cc^
 ||wttsvzk.cc^
 ||cdn-ad.wtzw.com^
+||cdn-new-ad.wtzw.com^
 ||wukongtongji.com^
 ||wumii.cn^
 ||wumii.com^
@@ -5826,7 +5833,6 @@
 ||ad.xtdrug.com^
 ||xtianqi.com.cn^
 ||xtjpdfr.cn^
-||xtwjx.cn^
 ||xuan5.com^
 ||ad.xuanheng03.cn^
 ||xueaaaw.cn^
