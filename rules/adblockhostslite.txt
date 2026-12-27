@@ -3,9 +3,9 @@
 # Description: 适用于 hosts 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockhostslite.txt
-# Version: 20261227035958-95cc641
-# Last modified: 2026/12/27 03:59:58
-# Blocked domains: 6253
+# Version: 20261227130625-8da5173
+# Last modified: 2026/12/27 13:06:25
+# Blocked domains: 6232
 #
 127.0.0.1	localhost
 127.0.0.1	localhost.localdomain
@@ -819,7 +819,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	aiseet.aa.atianqi.com
 0.0.0.0	atpanel.com
 0.0.0.0	attribuly.com
-0.0.0.0	auroramerchs.shop
 0.0.0.0	somni.aussiespecialist.cn
 0.0.0.0	omni.australia.cn
 0.0.0.0	somni.australia.cn
@@ -1383,7 +1382,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	codenow.cn
 0.0.0.0	1.codesdq.com
 0.0.0.0	reportwest-midas.codmwest.com
-0.0.0.0	coletelor-fancorier.my
 0.0.0.0	guif.coloros.com
 0.0.0.0	guif-eu.coloros.com
 0.0.0.0	icota-eu.coloros.com
@@ -1622,7 +1620,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	ddapp.cn
 0.0.0.0	trackercollect.ddxq.mobi
 0.0.0.0	trackerfeed.ddxq.mobi
-0.0.0.0	dealmart-eu.shop
 0.0.0.0	analytics.dealmoon.com
 0.0.0.0	dsh-otel-collector.deepseeksvc.com
 0.0.0.0	ads.deepzero.com
@@ -1830,27 +1827,19 @@ ff02::3	ip6-allhosts
 0.0.0.0	eclicktech.com.cn
 0.0.0.0	edgeone.app
 0.0.0.0	balanced-red-emhnkdfj-dp7g2kvqxx8n.edgeone.dev
-0.0.0.0	bth-inmotion-relay-dp0gttidu72m.edgeone.dev
-0.0.0.0	fedexexpressworldwide-dppndrdvej54.edgeone.dev
 0.0.0.0	flyaairlogis-dp1f8pq5osbp.edgeone.dev
 0.0.0.0	interiaplzerostore.edgeone.dev
 0.0.0.0	jge342-dp9vrjz24m7e.edgeone.dev
 0.0.0.0	limitlessdubai-dp8oxsl60kva.edgeone.dev
-0.0.0.0	logical-azure-prshdbmj.edgeone.dev
 0.0.0.0	moudhgsr-dp4lyapywtjw.edgeone.dev
 0.0.0.0	omo231-dpec6u22tol4.edgeone.dev
-0.0.0.0	outlookdformocummentorder-dpd1m72zp826.edgeone.dev
 0.0.0.0	portalportalportalportalportal.edgeone.dev
 0.0.0.0	profitable-pink-0y9btnew-dpk6vqe6eheo.edgeone.dev
-0.0.0.0	rdghjhktgn-dprbztzfr2ic.edgeone.dev
 0.0.0.0	suldan-dpgdx8ln8j5x.edgeone.dev
 0.0.0.0	sympathetic-harlequin-vakttgsh.edgeone.dev
 0.0.0.0	tame-yellow-8ck2chxh.edgeone.dev
 0.0.0.0	tisworldglobal-mercyglobals.edgeone.dev
-0.0.0.0	turbo-guacamole-dpb52cl90u4w.edgeone.dev
-0.0.0.0	very-silver-32kzr2mk.edgeone.dev
 0.0.0.0	ediuschina.com
-0.0.0.0	shy-breeze-a12b.edmundzola923udg3.workers.dev
 0.0.0.0	ee99654712225.com
 0.0.0.0	ee99678923512.com
 0.0.0.0	metrics.ef.com.cn
@@ -3703,7 +3692,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	vmonitor.ws.netease.com
 0.0.0.0	networkbench.com
 0.0.0.0	t.home.news.cn
-0.0.0.0	191126-luna-rentisto.newsingermany.com
 0.0.0.0	al.newxue.com
 0.0.0.0	livechat.nextop.com
 0.0.0.0	ng2y405w3y.com
@@ -4931,7 +4919,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	track.tom.com
 0.0.0.0	track.tomwx.net
 0.0.0.0	tongdun.net
-0.0.0.0	toolsonline-eu.shop
 0.0.0.0	ato.tooopen.com
 0.0.0.0	toponad.com
 0.0.0.0	toppdf.co
@@ -4974,32 +4961,24 @@ ff02::3	ip6-allhosts
 0.0.0.0	analysis.tratao.com
 0.0.0.0	ubt-sin.tripcdn.com
 0.0.0.0	ta.trs.cn
-0.0.0.0	truly0-nisi31.cfd
 0.0.0.0	truly0-sit7.cfd
-0.0.0.0	truly1-aut11.cfd
 0.0.0.0	truly1-excepturi91.cfd
 0.0.0.0	truly1-quam7.cfd
 0.0.0.0	truly2-est68.cfd
-0.0.0.0	truly3-dolores2.cfd
 0.0.0.0	truly3-enim14.cfd
 0.0.0.0	truly3-tempore86.cfd
 0.0.0.0	truly4-aut93.cfd
 0.0.0.0	truly4-enim72.cfd
 0.0.0.0	truly4-modi90.cfd
-0.0.0.0	truly4-sit45.cfd
-0.0.0.0	truly4-totam99.cfd
 0.0.0.0	truly5-nulla49.cfd
 0.0.0.0	truly5-praesentium82.cfd
 0.0.0.0	truly5-voluptates46.cfd
 0.0.0.0	truly6-sequi12.cfd
 0.0.0.0	truly7-perferendis75.cfd
-0.0.0.0	truly7-rerum96.cfd
 0.0.0.0	truly8-ad24.cfd
-0.0.0.0	truly8-alias34.cfd
 0.0.0.0	truly8-aut75.cfd
 0.0.0.0	truly8-et66.cfd
 0.0.0.0	truly8-illum97.cfd
-0.0.0.0	truly9-blanditiis50.cfd
 0.0.0.0	truly9-est42.cfd
 0.0.0.0	truly9-id80.cfd
 0.0.0.0	truly9-sit18.cfd

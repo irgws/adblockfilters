@@ -3,9 +3,9 @@
 # Description: 适用于 V2ray、Xray 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockv2raylite.txt
-# Version: 20261227035959-95cc641
-# Last modified: 2026/12/27 03:59:59
-# Blocked domains: 6253
+# Version: 20261227130626-8da5173
+# Last modified: 2026/12/27 13:06:26
+# Blocked domains: 6232
 #
 kwflvcdn.000dn.com @ads
 008k.com @ads
@@ -804,7 +804,6 @@ atessera.buzz @ads
 aiseet.aa.atianqi.com @ads
 atpanel.com @ads
 attribuly.com @ads
-auroramerchs.shop @ads
 somni.aussiespecialist.cn @ads
 omni.australia.cn @ads
 somni.australia.cn @ads
@@ -1368,7 +1367,6 @@ cnzz.com @ads
 codenow.cn @ads
 1.codesdq.com @ads
 reportwest-midas.codmwest.com @ads
-coletelor-fancorier.my @ads
 guif.coloros.com @ads
 guif-eu.coloros.com @ads
 icota-eu.coloros.com @ads
@@ -1607,7 +1605,6 @@ xcx.dcad01.com @ads
 ddapp.cn @ads
 trackercollect.ddxq.mobi @ads
 trackerfeed.ddxq.mobi @ads
-dealmart-eu.shop @ads
 analytics.dealmoon.com @ads
 dsh-otel-collector.deepseeksvc.com @ads
 ads.deepzero.com @ads
@@ -1815,27 +1812,19 @@ echarts.cn @ads
 eclicktech.com.cn @ads
 edgeone.app @ads
 balanced-red-emhnkdfj-dp7g2kvqxx8n.edgeone.dev @ads
-bth-inmotion-relay-dp0gttidu72m.edgeone.dev @ads
-fedexexpressworldwide-dppndrdvej54.edgeone.dev @ads
 flyaairlogis-dp1f8pq5osbp.edgeone.dev @ads
 interiaplzerostore.edgeone.dev @ads
 jge342-dp9vrjz24m7e.edgeone.dev @ads
 limitlessdubai-dp8oxsl60kva.edgeone.dev @ads
-logical-azure-prshdbmj.edgeone.dev @ads
 moudhgsr-dp4lyapywtjw.edgeone.dev @ads
 omo231-dpec6u22tol4.edgeone.dev @ads
-outlookdformocummentorder-dpd1m72zp826.edgeone.dev @ads
 portalportalportalportalportal.edgeone.dev @ads
 profitable-pink-0y9btnew-dpk6vqe6eheo.edgeone.dev @ads
-rdghjhktgn-dprbztzfr2ic.edgeone.dev @ads
 suldan-dpgdx8ln8j5x.edgeone.dev @ads
 sympathetic-harlequin-vakttgsh.edgeone.dev @ads
 tame-yellow-8ck2chxh.edgeone.dev @ads
 tisworldglobal-mercyglobals.edgeone.dev @ads
-turbo-guacamole-dpb52cl90u4w.edgeone.dev @ads
-very-silver-32kzr2mk.edgeone.dev @ads
 ediuschina.com @ads
-shy-breeze-a12b.edmundzola923udg3.workers.dev @ads
 ee99654712225.com @ads
 ee99678923512.com @ads
 metrics.ef.com.cn @ads
@@ -3688,7 +3677,6 @@ sigma-agentlog-mumusdk.proxima.nie.netease.com @ads
 vmonitor.ws.netease.com @ads
 networkbench.com @ads
 t.home.news.cn @ads
-191126-luna-rentisto.newsingermany.com @ads
 al.newxue.com @ads
 livechat.nextop.com @ads
 ng2y405w3y.com @ads
@@ -4916,7 +4904,6 @@ adsup.togothermany.cn @ads
 track.tom.com @ads
 track.tomwx.net @ads
 tongdun.net @ads
-toolsonline-eu.shop @ads
 ato.tooopen.com @ads
 toponad.com @ads
 toppdf.co @ads
@@ -4959,32 +4946,24 @@ transplantation.org.cn @ads
 analysis.tratao.com @ads
 ubt-sin.tripcdn.com @ads
 ta.trs.cn @ads
-truly0-nisi31.cfd @ads
 truly0-sit7.cfd @ads
-truly1-aut11.cfd @ads
 truly1-excepturi91.cfd @ads
 truly1-quam7.cfd @ads
 truly2-est68.cfd @ads
-truly3-dolores2.cfd @ads
 truly3-enim14.cfd @ads
 truly3-tempore86.cfd @ads
 truly4-aut93.cfd @ads
 truly4-enim72.cfd @ads
 truly4-modi90.cfd @ads
-truly4-sit45.cfd @ads
-truly4-totam99.cfd @ads
 truly5-nulla49.cfd @ads
 truly5-praesentium82.cfd @ads
 truly5-voluptates46.cfd @ads
 truly6-sequi12.cfd @ads
 truly7-perferendis75.cfd @ads
-truly7-rerum96.cfd @ads
 truly8-ad24.cfd @ads
-truly8-alias34.cfd @ads
 truly8-aut75.cfd @ads
 truly8-et66.cfd @ads
 truly8-illum97.cfd @ads
-truly9-blanditiis50.cfd @ads
 truly9-est42.cfd @ads
 truly9-id80.cfd @ads
 truly9-sit18.cfd @ads

@@ -3,9 +3,9 @@
 # Description: 适用于 DNSMasq 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdnsmasqlite.txt
-# Version: 20261227035958-95cc641
-# Last modified: 2026/12/27 03:59:58
-# Blocked domains: 6253
+# Version: 20261227130625-8da5173
+# Last modified: 2026/12/27 13:06:25
+# Blocked domains: 6232
 #
 local=/kwflvcdn.000dn.com/
 local=/008k.com/
@@ -804,7 +804,6 @@ local=/atessera.buzz/
 local=/aiseet.aa.atianqi.com/
 local=/atpanel.com/
 local=/attribuly.com/
-local=/auroramerchs.shop/
 local=/somni.aussiespecialist.cn/
 local=/omni.australia.cn/
 local=/somni.australia.cn/
@@ -1368,7 +1367,6 @@ local=/cnzz.com/
 local=/codenow.cn/
 local=/1.codesdq.com/
 local=/reportwest-midas.codmwest.com/
-local=/coletelor-fancorier.my/
 local=/guif.coloros.com/
 local=/guif-eu.coloros.com/
 local=/icota-eu.coloros.com/
@@ -1607,7 +1605,6 @@ local=/xcx.dcad01.com/
 local=/ddapp.cn/
 local=/trackercollect.ddxq.mobi/
 local=/trackerfeed.ddxq.mobi/
-local=/dealmart-eu.shop/
 local=/analytics.dealmoon.com/
 local=/dsh-otel-collector.deepseeksvc.com/
 local=/ads.deepzero.com/
@@ -1815,27 +1812,19 @@ local=/echarts.cn/
 local=/eclicktech.com.cn/
 local=/edgeone.app/
 local=/balanced-red-emhnkdfj-dp7g2kvqxx8n.edgeone.dev/
-local=/bth-inmotion-relay-dp0gttidu72m.edgeone.dev/
-local=/fedexexpressworldwide-dppndrdvej54.edgeone.dev/
 local=/flyaairlogis-dp1f8pq5osbp.edgeone.dev/
 local=/interiaplzerostore.edgeone.dev/
 local=/jge342-dp9vrjz24m7e.edgeone.dev/
 local=/limitlessdubai-dp8oxsl60kva.edgeone.dev/
-local=/logical-azure-prshdbmj.edgeone.dev/
 local=/moudhgsr-dp4lyapywtjw.edgeone.dev/
 local=/omo231-dpec6u22tol4.edgeone.dev/
-local=/outlookdformocummentorder-dpd1m72zp826.edgeone.dev/
 local=/portalportalportalportalportal.edgeone.dev/
 local=/profitable-pink-0y9btnew-dpk6vqe6eheo.edgeone.dev/
-local=/rdghjhktgn-dprbztzfr2ic.edgeone.dev/
 local=/suldan-dpgdx8ln8j5x.edgeone.dev/
 local=/sympathetic-harlequin-vakttgsh.edgeone.dev/
 local=/tame-yellow-8ck2chxh.edgeone.dev/
 local=/tisworldglobal-mercyglobals.edgeone.dev/
-local=/turbo-guacamole-dpb52cl90u4w.edgeone.dev/
-local=/very-silver-32kzr2mk.edgeone.dev/
 local=/ediuschina.com/
-local=/shy-breeze-a12b.edmundzola923udg3.workers.dev/
 local=/ee99654712225.com/
 local=/ee99678923512.com/
 local=/metrics.ef.com.cn/
@@ -3688,7 +3677,6 @@ local=/sigma-agentlog-mumusdk.proxima.nie.netease.com/
 local=/vmonitor.ws.netease.com/
 local=/networkbench.com/
 local=/t.home.news.cn/
-local=/191126-luna-rentisto.newsingermany.com/
 local=/al.newxue.com/
 local=/livechat.nextop.com/
 local=/ng2y405w3y.com/
@@ -4916,7 +4904,6 @@ local=/adsup.togothermany.cn/
 local=/track.tom.com/
 local=/track.tomwx.net/
 local=/tongdun.net/
-local=/toolsonline-eu.shop/
 local=/ato.tooopen.com/
 local=/toponad.com/
 local=/toppdf.co/
@@ -4959,32 +4946,24 @@ local=/transplantation.org.cn/
 local=/analysis.tratao.com/
 local=/ubt-sin.tripcdn.com/
 local=/ta.trs.cn/
-local=/truly0-nisi31.cfd/
 local=/truly0-sit7.cfd/
-local=/truly1-aut11.cfd/
 local=/truly1-excepturi91.cfd/
 local=/truly1-quam7.cfd/
 local=/truly2-est68.cfd/
-local=/truly3-dolores2.cfd/
 local=/truly3-enim14.cfd/
 local=/truly3-tempore86.cfd/
 local=/truly4-aut93.cfd/
 local=/truly4-enim72.cfd/
 local=/truly4-modi90.cfd/
-local=/truly4-sit45.cfd/
-local=/truly4-totam99.cfd/
 local=/truly5-nulla49.cfd/
 local=/truly5-praesentium82.cfd/
 local=/truly5-voluptates46.cfd/
 local=/truly6-sequi12.cfd/
 local=/truly7-perferendis75.cfd/
-local=/truly7-rerum96.cfd/
 local=/truly8-ad24.cfd/
-local=/truly8-alias34.cfd/
 local=/truly8-aut75.cfd/
 local=/truly8-et66.cfd/
 local=/truly8-illum97.cfd/
-local=/truly9-blanditiis50.cfd/
 local=/truly9-est42.cfd/
 local=/truly9-id80.cfd/
 local=/truly9-sit18.cfd/

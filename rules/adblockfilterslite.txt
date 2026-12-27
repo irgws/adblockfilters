@@ -3,9 +3,9 @@
 ! Description: 适用于 AdGuard 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 ! Homepage: https://github.com/217heidai/adblockfilters
 ! Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockfilterslite.txt
-! Version: 20261227035957-95cc641
-! Last modified: 2026/12/27 03:59:57
-! Blocked Filters: 41546
+! Version: 20261227130625-8da5173
+! Last modified: 2026/12/27 13:06:25
+! Blocked Filters: 41554
 !
 ###AC_ad
 ###AD_160
@@ -15332,6 +15332,7 @@ $script,xmlhttprequest,third-party,domain=00ksw.com|01zww.com|0biquge.com|114zw.
 .baidu.com/ecom
 .baidu.com/h.
 .baidu.com/union/
+.baitoru.com/c/*.gif
 .bbelements.com^$third-party
 .beacon.min.js
 .benchurl.com/c/o?$image
@@ -15724,6 +15725,7 @@ $script,xmlhttprequest,third-party,domain=00ksw.com|01zww.com|0biquge.com|114zw.
 .oculus.com/collect/
 .online.costco.com/t?$image
 .online/*/eeeekayresrsammicraaajkaschhoilsebadhiyakuchtanahiaayaajturuionmeebbat/$document
+.openbank.com//r/?id=$image
 .org/ad/$domain=~ylilauta.org
 .org/ads/$~xmlhttprequest
 .org/config/v7.js
@@ -15873,6 +15875,7 @@ $script,xmlhttprequest,third-party,domain=00ksw.com|01zww.com|0biquge.com|114zw.
 .vzbv.de/-open3/$image
 .warehousefashion.com/warehouse/e/$image
 .wasabisys.com/adsjf/
+.webcas.net/mail/u/l?
 .webex.com/q/
 .wix.com/_api/ping/
 .work/ads/
@@ -17944,6 +17947,7 @@ $script,xmlhttprequest,third-party,domain=00ksw.com|01zww.com|0biquge.com|114zw.
 /elqscr.js
 /elt.gif?
 /eluminate?
+/em.lycbiz.com/trk?$image
 /email-link.adtidy.org/open/*$image
 /email-pixel?
 /email.t.*/o/*$image
@@ -18308,6 +18312,7 @@ $script,xmlhttprequest,third-party,domain=00ksw.com|01zww.com|0biquge.com|114zw.
 /ggpic/*
 /ggtp/*
 /ghost-stats.min.js
+/gif.mb.softbank.jp/img.gif?cid=$image
 /gigyaGAIntegration.js
 /gingeranalytics.min.js
 /github.com/notifications/beacon=$image
@@ -19764,6 +19769,7 @@ $script,xmlhttprequest,third-party,domain=00ksw.com|01zww.com|0biquge.com|114zw.
 /quantcast.js
 /r.gif?
 /r.php?u=https$document
+/r.rakuten.co.jp/*.gif$image
 /r.rnc?
 /r/*?_r=$object,subdocument,third-party
 /r/collect?
@@ -20754,6 +20760,7 @@ $script,xmlhttprequest,third-party,domain=00ksw.com|01zww.com|0biquge.com|114zw.
 /umd/advertisingWebRenderer.min.js$script
 /umg-analytics.min.js
 /umg-analytics/umgaal.min.js
+/ums.jejuair.net/tms-msg-api/tracking?$image
 /umt.gif?
 /unagi.amazon.
 /unbxdAnalytics.js
@@ -21135,6 +21142,7 @@ $script,xmlhttprequest,third-party,domain=00ksw.com|01zww.com|0biquge.com|114zw.
 /wxh_asy.js
 /wxhfm.html?cid=
 /wysistat.js
+/x.com/scribe/ibis?
 /x.gif?
 /x0k461/e6c1b/xc9
 /x_track.php?
