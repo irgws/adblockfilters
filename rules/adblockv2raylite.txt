@@ -3,9 +3,9 @@
 # Description: 适用于 V2ray、Xray 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockv2raylite.txt
-# Version: 20261227130626-8da5173
-# Last modified: 2026/12/27 13:06:26
-# Blocked domains: 6232
+# Version: 20261227231257-1459c15
+# Last modified: 2026/12/27 23:12:57
+# Blocked domains: 6240
 #
 kwflvcdn.000dn.com @ads
 008k.com @ads
@@ -800,6 +800,7 @@ arpun.com @ads
 asdyui16.cn @ads
 aspwg.cn @ads
 aswlx.cn @ads
+asyn.cn @ads
 atessera.buzz @ads
 aiseet.aa.atianqi.com @ads
 atpanel.com @ads
@@ -845,6 +846,7 @@ cul.awwlrd.cn @ads
 awyyzx.com @ads
 axbdlox.cn @ads
 axvrtzk.top @ads
+axzrtlk.bond @ads
 azdxypf.cn @ads
 azu0jytzgm.com @ads
 collector.azure.cn @ads
@@ -1137,6 +1139,7 @@ boryin.net @ads
 noyvyv.bosonshop.com @ads
 bowo666.com @ads
 breitling.net.cn @ads
+brynvalorque-uk.com @ads
 bs2site.at @ads
 bsccdn.net @ads
 p9-ad-sign.byteimg.com.bsgslb.com @ads
@@ -1246,6 +1249,7 @@ ads.cecb2b.com @ads
 log.cece.com @ads
 tvuser-ch.cedock.com @ads
 stats.centbrowser.cn @ads
+ceoerap.click @ads
 cgigc.com.cn @ads
 chabeihu.hl.cn @ads
 ads.adagent.chacha.com @ads
@@ -1813,6 +1817,7 @@ eclicktech.com.cn @ads
 edgeone.app @ads
 balanced-red-emhnkdfj-dp7g2kvqxx8n.edgeone.dev @ads
 flyaairlogis-dp1f8pq5osbp.edgeone.dev @ads
+index-lic-dp0yrbvzncv7.edgeone.dev @ads
 interiaplzerostore.edgeone.dev @ads
 jge342-dp9vrjz24m7e.edgeone.dev @ads
 limitlessdubai-dp8oxsl60kva.edgeone.dev @ads
@@ -2198,6 +2203,7 @@ gridsum.com @ads
 gridsumdissector.com @ads
 countly.growatt.com @ads
 growingio.com @ads
+sentry.grtcloud.net @ads
 event-log-api-data-platform-data-lake-prod.gryphline.com @ads
 eventlog.gryphline.com @ads
 native-log-collect.gryphline.com @ads
@@ -2845,7 +2851,6 @@ tr.jianshu.com @ads
 udiab1.jianshu.com @ads
 jiaopei.com @ads
 v3.jiathis.com @ads
-jiayuwl.com @ads
 jieanguoji.com @ads
 jiedaibao.com @ads
 api.jietuhb.com @ads
@@ -2995,6 +3000,7 @@ sixinpicnew.ksapisrv.com @ads
 ulog.ksapisrv.com @ads
 ulog-hb1az1.v4.ksapisrv.com @ads
 ulog-hb1az3.v4.ksapisrv.com @ads
+ulog-sdk.ksapisrv.com @ads
 ulog.v6.ksapisrv.com @ads
 ulogjs.ksapisrv.com @ads
 ulogs1.ksapisrv.com @ads
@@ -3653,6 +3659,7 @@ fp.nanrenwo.net @ads
 nasimobi.com @ads
 tr.email.nauticexpo.com @ads
 nb4ds7c13d.com @ads
+ad.nbxskeji.com @ads
 v66-ad.ndcjl.com @ads
 fs.uc.nearme.com.cn @ads
 sdk.stat.foreign.nearme.com.cn @ads
@@ -3708,6 +3715,7 @@ ntfsformac.cn @ads
 log.ntyy888.com @ads
 ads.nubia.com @ads
 pdns.nudt.edu.cn @ads
+nuffnang.com.cn @ads
 c.nuhcpf.com @ads
 log.nuomi.com @ads
 metric.nuonuo.com @ads
@@ -4146,6 +4154,7 @@ tp2p.kg.qq.com @ads
 tpush.html5.qq.com @ads
 trace.qq.com @ads
 ugcup.music.qq.com @ads
+union.eff.qq.com @ads
 unitelogreport.reader.qq.com @ads
 up-hl.3g.qq.com @ads
 updatecenter.qq.com @ads
@@ -4385,6 +4394,7 @@ sglyd.cn @ads
 w88.shanghaidisneyresort.com.cn @ads
 api.shanghailingye.cn @ads
 bid.shanghailingye.cn @ads
+sdk-adx.shanghailingye.cn @ads
 js.shangxueba.com @ads
 shanhutech.cn @ads
 sharesdk.cn @ads
@@ -5431,7 +5441,6 @@ tongdun-fingerprint.walmartmobile.cn @ads
 wangsu-smetrics.redhat.com.edgekey.net.wanakadns.net @ads
 analytics.med.wanfangdata.com.cn @ads
 medad.med.wanfangdata.com.cn @ads
-wangbiaowangzhan.cn @ads
 mlog.wangsu.com @ads
 analytics.wangzhanmao.com @ads
 analytics.wanmei.com @ads
@@ -5581,7 +5590,6 @@ wtsvzy.click @ads
 wtsvzzk.cc @ads
 wttsvzk.cc @ads
 cdn-ad.wtzw.com @ads
-cdn-new-ad.wtzw.com @ads
 wukongtongji.com @ads
 wumii.cn @ads
 wumii.com @ads
