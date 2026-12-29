@@ -10,8 +10,8 @@
 #!system=iOS, iPadOS
 #!system_version=
 #!loon_version=
-#!date=2026/12/28 13:39:32
-#!support=6238
+#!date=2026/12/29 02:48:27
+#!support=6255
 #!proxy-select=REJECT
 #
 .kwflvcdn.000dn.com
@@ -55,6 +55,7 @@
 .bdad.123pan.cn
 .ent1.12584.cn
 .125jia.cn
+.126.cn
 .analytics.126.com
 .ir.mail.126.com
 .admusicpic.music.126.net
@@ -90,6 +91,7 @@
 .clientlog3.music.163.com
 .clientlogdep.music.163.com
 .clientlogsf.music.163.com
+.clientlogusf.music.163.com
 .count.mail.163.com
 .countly.mail.163.com
 .crash.163.com
@@ -135,7 +137,6 @@
 .1l1.cc
 .1mpi.com
 .1nevsf92q.com
-.ssp.1nmob.com
 .1o057bolbb.com
 .d1.1ppt.com
 .1rtb.cn
@@ -363,6 +364,7 @@
 .1.66law.cn
 .bj.ad.track.66mobi.com
 .sdk-track.66mobi.com
+.tstatic.66mobi.com
 .6711.com
 .kl.67it.com
 .68287zubo85737.com
@@ -656,13 +658,19 @@
 .acookie.alimama.com
 .alipansou.com
 .openmonitor.alipay-eco.com
+.adgw.alipay.com
 .amdc.alipay.com
+.amdc-thirdparty.alipay.com
 .collect.alipay.com
+.imdap-sea.alipay.com
 .loggw.alipay.com
 .loggw-ex.alipay.com
 .loggw-exsdk.alipay.com
 .openmonitor.alipay.com
 .ynuf.alipay.com
+.amdc.alipay.com.cn
+.amdc-sibling.alipay.com.cn
+.amdc-tb.alipay.com.cn
 .loggw.alipay.com.cn
 .loggw.alipaydns.com
 .alipaylog.com
@@ -698,6 +706,7 @@
 .log-cfg.oss-accelerate.aliyuncs.com
 .logl.oss-us-east-1.aliyuncs.com
 .logserversavedata-de.oss-eu-central-1.aliyuncs.com
+.mdap.mpaas.cn-hangzhou.aliyuncs.com
 .mm2027.oss-cn-hangzhou.aliyuncs.com
 .mmns.oss-me-east-1.aliyuncs.com
 .mobantong.oss-cn-hangzhou.aliyuncs.com
@@ -711,7 +720,6 @@
 .swwwxww.oss-cn-hangzhou.aliyuncs.com
 .tci.oss-ap-southeast-1.aliyuncs.com
 .tmea116.oss-cn-beijing.aliyuncs.com
-.union-record.oss-cn-zhangjiakou.aliyuncs.com
 .video231.oss-cn-beijing.aliyuncs.com
 .weco2.oss-me-east-1.aliyuncs.com
 .windo.oss-cn-hongkong.aliyuncs.com
@@ -759,7 +767,6 @@
 .sentry.amflowbikes.com
 .user-event-log.aminer.cn
 .amino-cn.com
-.3p.ampproject.net
 .aa.analog.com
 .abtest.analog.com
 .images.h.analog.com
@@ -770,6 +777,7 @@
 .bu.antutu.net
 .srtj.antutu.net
 .yanjiapi.antutu.net
+.event.anycubic.com
 .anysdk.com
 .aoqinglv.cn
 .wxhawk.aoscdn.com
@@ -881,7 +889,6 @@
 .adscdn.baidu.com
 .afd.baidu.com
 .afdconf.baidu.com
-.alltbcsp2p.baidu.com
 .als.baidu.com
 .anquan.baidu.com
 .antivirus.baidu.com
@@ -1078,7 +1085,6 @@
 .beizi.biz
 .smetrics.benefitcosmetics.com.cn
 .benyuanbaina.com
-.ads.bestads.com
 .bestnameshop.cn
 .bridge.beteen.tech
 .betterzipcn.com
@@ -1107,14 +1113,18 @@
 .dataflow.biliapi.com
 .ali-web-player-tracker.biliapi.net
 .hw-v2-web-player-tracker.biliapi.net
+.cm.bilibili.com
 .data.bilibili.com
 .interface.bilibili.com
 .miniapp.bilibili.com
 .tracker.chat.bilibili.com
 .l16-prod-all-sentry-trickcal-sgp.bilibiligame.net
 .l17-dev-all-sentry-ghost-sgp.bilibiligame.net
+.game-attribute.biligame.com
+.impression.biligame.com
 .line1-log.biligame.net
 .line3-adscore-api.biligame.net
+.data.biliintl.com
 .httpdns.bilivideo.com
 .mcdn.bilivideo.com
 .ai.bioon.com
@@ -1165,6 +1175,7 @@
 .opentelemetry.izzi1m3i.bybanking.com
 .byscy.cn
 .dm.bytedance.com
+.live-player-log-service.bytedance.com
 .mssdk.bytedance.com
 .mssdk-bu.bytedance.com
 .tnc3-aliec2.bytedance.com
@@ -1245,7 +1256,6 @@
 .sgtm.dhgate.com.cdngtm.com
 .httpdns.c.cdnhwc2.com
 .httpdns1.cc.cdnhwc5.com
-.adsimg.kompas.com.0d0007d9.cdnhwc8.cn
 .ad.cdnjm.cn
 .syh-imp.cdnjtzy.com
 .cdnmaster.cn
@@ -1373,6 +1383,7 @@
 .clickcount.cnool.net
 .ad.cnr.cn
 .phpstat.cntcm.com.cn
+.cnxad.com
 .cnzz.cn
 .cnzz.com
 .codenow.cn
@@ -1440,6 +1451,7 @@
 .cpc.cc
 .cpmoz.com
 .cbjg.cqnews.net
+.cradfgt.bond
 .crasheye.cn
 .crashlyticsreports-pa.googleapis.com
 .crf999.cn
@@ -1784,7 +1796,6 @@
 .rc.dxsvr.com
 .tls.dxsvr.com
 .u.dxsvr.com
-.report.dxunion.cn
 .adsdkapi.dxys.pro
 .fumiad.dxys.pro
 .dy886.cn
@@ -1934,6 +1945,7 @@
 .feet-clasp.shop
 .1.feihua.com
 .wmeng.feihuadns.com
+.feishu-app.com.cn
 .feitian001.com
 .data-api.fenbi.com
 .api-fp-retry-bj.fengkongcloud.com
@@ -2404,14 +2416,12 @@
 .events-dra.op.hicloud.com
 .events-dre.op.hicloud.com
 .events-drru.op.hicloud.com
-.events.op.hicloud.com
 .grs.hicloud.com
 .logbak.hicloud.com
 .logservice.hicloud.com
 .logservice-dra.platform.hicloud.com
 .logservice-dre.platform.hicloud.com
 .logservice1.hicloud.com
-.sdkserver-dra.op.hicloud.com
 .apm-ap.yun.hihonor.com
 .apm-eu.yun.hihonor.com
 .apm-ru.yun.hihonor.com
@@ -2768,7 +2778,6 @@
 .irs01.com
 .is16yobjh7.com
 .iscrv.com
-.ads.ishansong.com
 .168.it168.com
 .adshow.it168.com
 .adshownew.it168.com
@@ -2798,6 +2807,7 @@
 .search3-search.ixigua.com
 .search5-search.ixigua.com
 .search5-search-hl.ixigua.com
+.ssp.iytcdn.com
 .dev.iyuba.cn
 .wan.ngx.bdy.gray.jcss.iyunxiao.com
 .adapi.izuiyou.com
@@ -2978,6 +2988,7 @@
 .kxlogo.knet.cn
 .knie8wmsk.com
 .knliylh.cn
+.knlrfijhvch.com
 .knockknock.top
 .ofkqiy.knowfashionstyle.com
 .knowsafe.com
@@ -3340,6 +3351,7 @@
 .meinuovip.com
 .meiqia.com
 .sentry.meitu-int.com
+.api-1.data.meitu.com
 .api.data.meitu.com
 .corp.meitu.com
 .gg.meitu.com
@@ -3612,6 +3624,7 @@
 .adcs-ue.myappsget.com
 .umami.mybizbuddy.cn
 .mycleanmymac.com
+.trace.mydramawave.com
 .icons.mydrivers.com
 .ceshi127722.obs.cn-north-4.myhuaweicloud.com
 .hmdev.obs.cn-east-2.myhuaweicloud.com
@@ -3835,7 +3848,6 @@
 .eloqua.pearsonvue.com.cn
 .ad.data.peasun.net
 .adv.peasun.net
-.penaikaucmu.net
 .pengauto.cn
 .adver.pengyou.com
 .penxiangge.com
@@ -4313,6 +4325,7 @@
 .ad.richmob.cn
 .bi-tracker-global.rivergame.net
 .rkcfmfm97.com
+.rljjt.cn
 .rlri.cn
 .apm-fe.rnote.com
 .crash.rnote.com
@@ -4642,6 +4655,7 @@
 .spst2.com
 .srbzw.cn
 .srqxnvjdd.com
+.tracking.ssab.cn
 .data.ssports.com
 .show.ssports.com
 .3.ssqzj.com
@@ -4961,10 +4975,12 @@
 .analysis.tratao.com
 .ubt-sin.tripcdn.com
 .ta.trs.cn
+.truly0-corrupti55.cfd
 .truly0-sit7.cfd
 .truly1-excepturi91.cfd
 .truly1-quam7.cfd
 .truly2-est68.cfd
+.truly2-impedit23.cfd
 .truly3-enim14.cfd
 .truly3-tempore86.cfd
 .truly4-aut93.cfd
@@ -4973,6 +4989,7 @@
 .truly5-nulla49.cfd
 .truly5-praesentium82.cfd
 .truly5-voluptates46.cfd
+.truly6-natus22.cfd
 .truly6-sequi12.cfd
 .truly7-perferendis75.cfd
 .truly8-ad24.cfd
@@ -4983,10 +5000,12 @@
 .truly9-id80.cfd
 .truly9-sit18.cfd
 .truly9-ut41.cfd
+.truly9-veritatis44.cfd
 .trustutn.org
 .trxznvd.bond
 .ts166.net
 .m.tsgyg.cn
+.ttdbh.com
 .www.ttyyuuoo.com
 .ad.api.3g.tudou.com
 .go.tuev.cn
@@ -5230,6 +5249,7 @@
 .asia-vcode-or.vivoglobal.com
 .asia-vpushonrt-stsdk.vivoglobal.com
 .asia-vpushort-stsdk.vivoglobal.com
+.attr-asia.vivoglobal.com
 .br-p.vivoglobal.com
 .cl-vcode-api.vivoglobal.com
 .cname-asia-comonrt-stsdk.vivoglobal.com
@@ -5431,7 +5451,6 @@
 .vrbrothers.com
 .vrfgtsd.bond
 .vrr.name
-.c.vrrzmvb.cn
 .vsnoon.com
 .vujzkkz.cn
 .vungle.cn
@@ -5650,8 +5669,6 @@
 .ads-leona-s1.xhscdn.com
 .ads-splash-i1.xhscdn.com
 .ads-splash-i2.xhscdn.com
-.ads-splash-v1.xhscdn.com
-.ads-splash-v2.xhscdn.com
 .ads-v1.xhscdn.com
 .ads-video-al.xhscdn.com
 .ads-video-qc.xhscdn.com
@@ -5936,7 +5953,6 @@
 .logs.yiworld.com
 .wr.yiyouliao.com
 .js.yjbys.com
-.qpb1.sohu.com.cname209.yjs-cdn.com
 .l.ykimg.com
 .yklfg.cn
 .ykotyeo.cn
@@ -6236,6 +6252,7 @@
 .adtracking.zulong.com
 .1.zuowenjun.com
 .zvoeanf.bond
+.zvstrfk.bond
 .m.zwda.com
 .zwlpdo.cn
 .tc.zxcvbnml.com
