@@ -3,9 +3,9 @@
 # Description: 适用于 V2ray、Xray 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockv2raylite.txt
-# Version: 20261229024827-bb5af73
-# Last modified: 2026/12/29 02:48:27
-# Blocked domains: 6255
+# Version: 20261229143913-98eb236
+# Last modified: 2026/12/29 14:39:13
+# Blocked domains: 6251
 #
 kwflvcdn.000dn.com @ads
 008k.com @ads
@@ -1646,7 +1646,6 @@ sentry.dhgate.com @ads
 sgtm.dhgate.com @ads
 dhgdp.cn @ads
 dhilrstoaw.cc @ads
-dhl-pl.xyz @ads
 dhlecers.cc @ads
 dhlepicers.cc @ads
 dhlepscers.cc @ads
@@ -1829,15 +1828,12 @@ edgeone.app @ads
 balanced-red-emhnkdfj-dp7g2kvqxx8n.edgeone.dev @ads
 flyaairlogis-dp1f8pq5osbp.edgeone.dev @ads
 index-lic-dp0yrbvzncv7.edgeone.dev @ads
-interiaplzerostore.edgeone.dev @ads
 jge342-dp9vrjz24m7e.edgeone.dev @ads
 limitlessdubai-dp8oxsl60kva.edgeone.dev @ads
 moudhgsr-dp4lyapywtjw.edgeone.dev @ads
 omo231-dpec6u22tol4.edgeone.dev @ads
 portalportalportalportalportal.edgeone.dev @ads
 profitable-pink-0y9btnew-dpk6vqe6eheo.edgeone.dev @ads
-suldan-dpgdx8ln8j5x.edgeone.dev @ads
-sympathetic-harlequin-vakttgsh.edgeone.dev @ads
 tame-yellow-8ck2chxh.edgeone.dev @ads
 tisworldglobal-mercyglobals.edgeone.dev @ads
 ediuschina.com @ads
