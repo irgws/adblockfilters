@@ -3,9 +3,9 @@
 ! Description: 适用于 AdGuard 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。
 ! Homepage: https://github.com/217heidai/adblockfilters
 ! Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockfilters.txt
-! Version: 20261230002038-d95e655
-! Last modified: 2026/12/30 00:20:38
-! Blocked Filters: 104156
+! Version: 20261230134431-d74151a
+! Last modified: 2026/12/30 13:44:31
+! Blocked Filters: 104161
 !
 ###AC_ad
 ###AD_160
@@ -19313,6 +19313,7 @@ $~third-party,xmlhttprequest,script,redirect-rule=nooptext,domain=zertalious.xyz
 /infinity.js.aspx?$script
 /ingest/array/*/config.js
 /ingest/e/*$~third-party,xmlhttprequest
+/ingest/event?
 /ingest/i/v0/*
 /inhouse_ads/*$image
 /init?*&fallbackUserId=
@@ -29584,7 +29585,7 @@ $~third-party,xmlhttprequest,script,redirect-rule=nooptext,domain=zertalious.xyz
 @@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=video.ufreegames.com
 @@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=videonuz.ensonhaber.com
 @@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=videotarget.pl
-@@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=vidhigh-play.com|pornavhd.com|vidhigh-embed.com
+@@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=vidhigh-play.com|vidhigh-player.com|pornavhd.com|vidhigh-embed.com|cuevana3m.pro
 @@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=vidyome.com
 @@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=viki.com
 @@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=virgilio.it
@@ -51464,8 +51465,13 @@ gadgetsnow.com#?#.grid_wrapper > .col_m_6 > div[class] > div[id^="div-gpt-"]:upw
 gadgetsnow.com#?#.sidebar > .clearfix > div[class*=" "]:has(> div > div > div > a[onclick])
 gadgetsnow.com#?#div[data-articlebody] > div[class^="_"] > .colombia:upward(1)
 gadgetsnow.com,m.timesofindia.com,timesofindia.indiatimes.com##.gn-affiliate-box
+gadgetsnow.indiatimes.com###app > div > div:has(> .dfp)
+gadgetsnow.indiatimes.com##.mb20:has(> .dfp)
+gadgetsnow.indiatimes.com##.mb40:has(> .dfp)
 gadgetsnow.indiatimes.com##.mercwapper
 gadgetsnow.indiatimes.com##div[class]:has(> div[data-mode="thumbnails-mid"])
+gadgetsnow.indiatimes.com##div[style="min-height: 250px;"]:has(> .dfp)
+gadgetsnow.indiatimes.com,infosecurity-magazine.com##.dfp
 gagadget.com##.col-sm-6 > div.l-container:has(> div.col-sm-12 div#gagadget_sidebar_premium_uk > iframe[id^="google_ads_iframe"])
 gagadget.com##.l-inner_wide.l-inner
 gagadget.com##.l-page-wrapper > .l-container_wide[style*="min-height:"]
@@ -52469,6 +52475,7 @@ ghxi.com###respond + div
 ghxi.com##.ad_single_12
 ghxi.com##.entry-content > div[style^="position:"]
 ghxi.com##.widget_html_ad + div[style]
+ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; right: 0px; z-index: 99; background-color: rgb(204, 68, 68); color: rgb(255, 255, 255);']
 ghxi.com##a[href^="https://www.aipyaipy.com/"]
 ghxi.com##div[style^="padding:10px;position: fixed;bottom: 0;left: 0;right:0;z-index"]
 ghxi.com#$#.wpcom_ad_wrap { position: absolute !important; left: -3000px !important; }
@@ -56966,7 +56973,6 @@ infortechno.com#%#//scriptlet('prevent-fetch', 'pagead2.googlesyndication.com')
 inforum.com###origami
 inforum.com##.GoogleDfpAd-advertisement
 inforum.com##.origami
-infosecurity-magazine.com##.dfp
 infosecurity-magazine.com#@#.header-ad-row
 infosecurity24.pl##.page-builder > section.block:has(> .ad-banner)
 infosecurity24.pl##div[siteservice]:has(> a[target="_blank"] > span > figure > div > div > img[alt="Reklama"])
@@ -60339,8 +60345,7 @@ leeapk.com#$##acrp-adb-overlay { display: none !important; }
 leeapk.com#$##lxsa-wrap { display: none !important; }
 leeapk.com#$#.acrp-adb-blur { overflow: auto !important; pointer-events: auto !important; }
 leeapk.com#$#html, body { overflow: auto !important; }
-leeapk.com#%#//scriptlet('abort-current-inline-script', 'EventTarget.prototype.addEventListener', 'lxsa-wrap')
-leeapk.com#%#//scriptlet('abort-current-inline-script', 'document.cookie', 'lxsa-wrap')
+leeapk.com#%#//scriptlet('abort-current-inline-script', 'EventTarget.prototype.addEventListener', 'blocker')
 leeapk.com#%#//scriptlet('abort-on-property-write', '__lxCfg')
 leeapk.com,yrs.li,xurl.li,gameblog.in,cybermania.ws,irootapk.net,premierftp.net,xtremestream.xyz,osmanonline.me,ladkibahin.com,finnader.com,retireally.com,cryptomeloud.com,finveeally.com,finnanced.com,finviewvibes.com,moneysally.com,pikatees.com,itdmusics.com,mrfreemium.blogspot.com,userupload.in,xtremestream.co,pornleaks.in,viciante.com.br,zippyshare.cloud,note1s.com,coingraph.us,encurtareidog.top,casperhd.com,7hd.club,onehack.us,bitcotasks.com,itdmusic.com,bg-gledai.*,pepperlive.info,starlive.xyz,topsporter.net##body > style + div[id][class*=" "]
 leechall.com###overly
@@ -70616,8 +70621,6 @@ powerleagueprodigy.com#@#ins.adsbygoogle[data-ad-slot]
 poweroutage.us##.cta-inline
 powerpyx.com##.code-block-14
 powiatowa.info#?#.jm-title-wrap > .jm-title:contains(/^REKLAMA$/)
-powvideo.net###keepFloatin
-powvideo.net##iframe[src^="//wontent.powvideo.net/apw.hh"]
 powvideo.net,streamplay.to,uxstyle.com###overlay
 powwideo.*,povvldeo.*,pouvideo.*,povwideo.*,powv1deo.*#%#//scriptlet("prevent-window-open")
 powwideo.*,powcloud.*,powstream.*,povvldeo.*,steampiay.cc,pouvideo.cc###oly
@@ -72628,6 +72631,7 @@ rifurl.com#%#//scriptlet("prevent-window-open")
 right.com.cn###hd > div.wp > div.hdc > h2 img.boardlogo
 right.com.cn##.wp > .a_t:has(> table > tbody > tr > td > .adsbygoogle)
 right.com.cn##a[href^="https://jd.dangbei.com/"]
+right.com.cn##body > #enshan_grid_wrap
 right.com.cn#@##sitefocus.focus
 rightmove.co.uk###interstititalSlot-0
 rightmove.co.uk###interstititalSlot-1
@@ -82722,8 +82726,8 @@ videzz.net,vidoza.net,vidoza.org##.prevent-first-click
 vidfast.vc#%#//scriptlet("prevent-addEventListener", "mousedown", "shown_at")
 vidfast.vc,vidsrcme.ru,soap2night.site,5mio.org$$script:contains(HTMLAllCollection)
 vidhdthe.online#%#//scriptlet("abort-on-property-read", "JSON.parse")
-vidhigh-embed.com,vidhigh-play.com#%#//scriptlet('json-prune', 'stream.ads')
-vidhigh-embed.com,vidhigh-play.com#%#//scriptlet('trusted-replace-fetch-response', '"allow_adblock":false', '"allow_adblock":true', 'api/stream')
+vidhigh-embed.com,vidhigh-player.com,vidhigh-play.com#%#//scriptlet('json-prune', 'stream.ads')
+vidhigh-embed.com,vidhigh-player.com,vidhigh-play.com#%#//scriptlet('trusted-replace-fetch-response', '"allow_adblock":false', '"allow_adblock":true', 'api/stream')
 vidhub.*##.pwd
 vidhub.me,vidhub.tv##.promonk
 vidhub2.top,vidhub3.top,vidhub4.cc,vidhub.me,vidhub.tv##.player-info div[class]:has(> div[class][style] > img[onclick^="window.open"]:first-child + span[style]:last-child)
@@ -84759,7 +84763,7 @@ worldcrunch.com###wc_leaderboard
 worldcrunch.com##.newspack-placeholder
 worldcuplive.stream,strikeout.nu##.embed-responsive > .position-absolute > div
 worlddata.info##.adtg
-worldfree4u.associates,worldfree4u.*##.ffad-box
+worldfree4u.auction,worldfree4u.*##.ffad-box
 worldhistory.org##.pubexchange_module
 worldhistory.org#%#//scriptlet('set-constant', 'AHE.adsLoaded', 'true')
 worldjournal.com###wrapper > #popup-banner
@@ -85023,6 +85027,7 @@ ww2-weapons.com##[id*="media"]
 wwd.com##.wwd-subscribe-now-banner-ad-container
 wwe.com##.l-hybrid-col-frame_rail-wrap
 wweek.com##.pb-f-phanzu-phanzu-ad-code
+wweek.com#$#body { margin-top: 0 !important; }
 wwfoldschool.com##.wwfol-entity-placement
 wwitv.com#?##page-wrapper > center:has(> .adsbygoogle)
 wwitv.com#?#.panel > .panel-body:has(> center:contains(Sponsored links))
@@ -93871,6 +93876,7 @@ zzzyk.com###Tinfo
 ||hartgeld.com/cgi-sys/Count.cgi?
 ||hasbro.com/includes/js/metrics/
 ||hashflare.eu/banners/
+||hashvault.pro^$third-party
 ||haszon.hu/images/banners/
 ||hatarako.net/api/recommend/analyze_logger
 ||hatena.ne.jp/api/log?
@@ -98834,9 +98840,6 @@ zzzyk.com###Tinfo
 ||poweredbyeden.com/widget/tracker/
 ||powforums.com/js/hta.php
 ||powvibeo.*/ben/$subdocument,~third-party
-||powvideo.net/bon/exonat.html
-||powvideo.net/bun/$important
-||powvideo.net/js/pu*/pu*.min.js?v=
 ||poxiao.com/template/default/images/12345.js
 ||ppcdn.it/iol/tracklib.3.js
 ||ppcnt.*/go.php?id=$popup
@@ -102480,6 +102483,8 @@ zzzyk.com###Tinfo
 ||ustv123.com/images/axd.js
 ||utclient.utorrent.com/offers/mac-ut-adfree/i18n/en/offer.json
 ||util-*.simply-hentai.com^
+||utility.rogersmedia.com/utility.js$script,redirect=noopjs,domain=chfi.com|1067rock.ca|921citi.ca|q92sudbury.com|star959.ca|977rock.ca|979rock.ca|chez106.com|country1011.com|country1043.com|country1067.com|country1071.com|country1073.ca|country600.com|country933.com|country935.ca|easy1013.ca|jack1023.com|jack929.com|jack969.com|jack969.ca|krock1057.ca|sonic1029.com|sonicradio.ca|starfm.com|kiss1023.ca|kiss925.com|kissnorthbay.com|kissottawa.com|kissottawa.com|kisssudbury.com|kisstimmins.com|kiss917.com
+||utility.rogersmedia.com/wrapper.js
 ||utilitydive.com/static/js/prestitial.js
 ||utils.global-e.com/set?
 ||utlove02.com^$third-party
