@@ -3,9 +3,9 @@
 # Description: 适用于 MosDNS 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockmosdnslite.txt
-# Version: 20261229143913-98eb236
-# Last modified: 2026/12/29 14:39:13
-# Blocked domains: 6251
+# Version: 20261230002039-d95e655
+# Last modified: 2026/12/30 00:20:39
+# Blocked domains: 6293
 #
 kwflvcdn.000dn.com
 008k.com
@@ -186,7 +186,6 @@ aicleaner.shouji.360.cn
 c.mse.360.cn
 c.sayhi.360.cn
 care.help.360.cn
-commercial.shouji.360.cn
 crash.safe.360.cn
 dd.browser.360.cn
 eul.s.360.cn
@@ -558,7 +557,6 @@ ahui123.cn
 m.ahwczn.cn
 ahzxy.com
 ai-kit.cn
-ai-youdao.com.cn
 brc.aigrammar.net
 brc2.aigrammar.net
 aihaoduo.cn
@@ -663,6 +661,7 @@ openmonitor.alipay.com
 ynuf.alipay.com
 amdc.alipay.com.cn
 amdc-sibling.alipay.com.cn
+amdc-sibling-tb.alipay.com.cn
 amdc-tb.alipay.com.cn
 loggw.alipay.com.cn
 loggw.alipaydns.com
@@ -713,6 +712,7 @@ sogo-download.oss-cn-hongkong.aliyuncs.com
 swwwxww.oss-cn-hangzhou.aliyuncs.com
 tci.oss-ap-southeast-1.aliyuncs.com
 tmea116.oss-cn-beijing.aliyuncs.com
+union-record.oss-cn-zhangjiakou.aliyuncs.com
 video231.oss-cn-beijing.aliyuncs.com
 weco2.oss-me-east-1.aliyuncs.com
 windo.oss-cn-hongkong.aliyuncs.com
@@ -856,6 +856,7 @@ axbdlox.cn
 axvrtzk.top
 axzrtlk.bond
 azdxypf.cn
+azsxcty.bond
 azu0jytzgm.com
 collector.azure.cn
 dc.applicationinsights.azure.cn
@@ -882,6 +883,7 @@ adm.baidu.com
 adscdn.baidu.com
 afd.baidu.com
 afdconf.baidu.com
+alltbcsp2p.baidu.com
 als.baidu.com
 anquan.baidu.com
 antivirus.baidu.com
@@ -1078,6 +1080,7 @@ beelife.top
 beizi.biz
 smetrics.benefitcosmetics.com.cn
 benyuanbaina.com
+bestads.com
 bestnameshop.cn
 bridge.beteen.tech
 betterzipcn.com
@@ -1259,7 +1262,6 @@ ads.cecb2b.com
 log.cece.com
 tvuser-ch.cedock.com
 stats.centbrowser.cn
-ceoerap.click
 cgigc.com.cn
 chabeihu.hl.cn
 ads.adagent.chacha.com
@@ -1463,6 +1465,7 @@ statistic.csdn.net
 zhannei-dm.csdn.net
 kunpeng-sc.csdnimg.cn
 csjplatform.com
+logger.csslcloud.net
 ctags.cn
 ads-marketing-vivofs.vivo.com.cn.ctdns.cn
 doubleclick.ctfile.com
@@ -1655,6 +1658,7 @@ dhllrstoaw.cc
 dhlrrstoaw.cc
 dhlrsstoaw.cc
 dhlrsttoaw.cc
+dhsz.cn
 diannaodian.com
 catfront.dianping.com
 mlog.dianping.com
@@ -1788,6 +1792,7 @@ ak.dxsvr.com
 rc.dxsvr.com
 tls.dxsvr.com
 u.dxsvr.com
+report.dxunion.cn
 adsdkapi.dxys.pro
 fumiad.dxys.pro
 dy886.cn
@@ -1834,6 +1839,7 @@ moudhgsr-dp4lyapywtjw.edgeone.dev
 omo231-dpec6u22tol4.edgeone.dev
 portalportalportalportalportal.edgeone.dev
 profitable-pink-0y9btnew-dpk6vqe6eheo.edgeone.dev
+pureloginconfirmtiomtomovemessage-dpbwnbwn0obd.edgeone.dev
 tame-yellow-8ck2chxh.edgeone.dev
 tisworldglobal-mercyglobals.edgeone.dev
 ediuschina.com
@@ -1934,7 +1940,6 @@ fdhvczd.cn
 feet-clasp.shop
 1.feihua.com
 wmeng.feihuadns.com
-feishu-app.com.cn
 feitian001.com
 data-api.fenbi.com
 api-fp-retry-bj.fengkongcloud.com
@@ -1954,10 +1959,10 @@ stat.fengniao.com
 fengshuijia.com.cn
 fengyixin.com
 fenshaolu.com.cn
-fentanylfacta.com
 fenxi.com
 img.ferlie.net
 ks.ferlytc.com
+fgtkhlc.bond
 21.fh21static.com
 fhitagd.cn
 fileh.xyz
@@ -1974,7 +1979,6 @@ flash.cn
 flsfzr.cn
 flstudiochina.com
 stats.flyingcaraivideo.com
-api-flow.flyme.cn
 bro.flyme.cn
 t-e.flyme.cn
 t-flow.flyme.cn
@@ -2029,6 +2033,7 @@ smetrics.frontline.com.cn
 frp8r3le9c.com
 fsjjrbz.cn
 fsslg.com
+fsztrnk.bond
 fucnm.com
 fugetech.com
 fun88.com
@@ -2054,7 +2059,6 @@ g4z8712756.com
 g5xu1dslr6.com
 gainifyads.com
 gameanalytics.com
-gamefortresi.com
 ng-vn-notice.gameitop.com
 ad.gameley.com
 ab3de9.gamersky.com
@@ -2767,6 +2771,7 @@ logv2.ireader.com
 irs01.com
 is16yobjh7.com
 iscrv.com
+ads.ishansong.com
 168.it168.com
 adshow.it168.com
 adshownew.it168.com
@@ -2820,6 +2825,7 @@ chat1.jd.com
 cm.jd.com
 dns.jd.com
 dsp-x.jd.com
+ex.m.jd.com
 hermes.jd.com
 im-x.jd.com
 img-x.jd.com
@@ -2838,6 +2844,7 @@ nfa.jd.com
 orbit.jd.com
 policy.jd.com
 sgm-w.jd.com
+sh.jd.com
 skdisplay.jd.com
 stat.m.jd.com
 uranus.jd.com
@@ -2869,6 +2876,7 @@ wuliao.jingyanben.com
 adx-api.jinmo.tech
 www.jipinyouwu.com
 jiuyuntian3.cn
+stats.jj-space.cn
 jjyx.com
 jknrwe.cn
 email-cn.stage-ap.jll.cn
@@ -2883,6 +2891,7 @@ yqg.jobui.com
 stat.joinf.com
 jollyspring.com
 email-ap.joneslanglasalle.com.cn
+email-cm.joneslanglasalle.com.cn
 telemetry.api.joox.com
 sentry.joybest.com.cn
 cactus.joybuy.com
@@ -3171,6 +3180,8 @@ ld-analytics.ldycdn.com
 banana.le.com
 cherry.le.com
 stat.le.com
+ads-bid.leadmoad.com
+adsbid.leadmoad.com
 ld-analytics.leadongcdn.com
 ledger-nano.com
 ledger.net.cn
@@ -3221,6 +3232,7 @@ static.app.m.letv.com
 i0.letvimg.com
 i3.letvimg.com
 posthog.levacp.com
+dp-collect-silver.leyuansu.com
 lfjtiuy.cn
 lgygy.cn
 lhgwcvw.cn
@@ -3242,6 +3254,7 @@ ads.linkedin.cn
 ad.linkedin.com
 linkhaitao.com
 linkintec.cn
+adx-strategy-api.linksprox.com
 litchiads.com
 sdk-stats.litemob.net
 littlecdn.com
@@ -3501,6 +3514,7 @@ abroad.api.comm.intl.miui.com
 activity.browser.intl.miui.com
 adv.sec.miui.com
 adv.sec.intl.miui.com
+ams-howl.api.intl.miui.com
 api-rec.stellar.intl.miui.com
 api.accelerator.intl.miui.com
 api.aurogon.intl.miui.com
@@ -3547,6 +3561,7 @@ port.sec.intl.miui.com
 privacy.miui.com
 r.browser.miui.com
 security.browser.miui.com
+sgp-howl.api.intl.miui.com
 tracking.miui.com
 tracking.eu.miui.com
 tracking.intl.miui.com
@@ -3585,6 +3600,7 @@ app.moji001.com
 ugc.moji001.com
 cdn.moji002.com
 cdn2.moji002.com
+collect.sg.moomoo.com
 m.moomoo.com
 ad.moonton.cn
 moquanad.com
@@ -3684,6 +3700,7 @@ da.netease.com
 httpdns-sdk.n.netease.com
 httpdns.n.netease.com
 hubble.netease.com
+impression.update.netease.com
 mam.netease.com
 pr.nss.netease.com
 sentry.netease.com
@@ -3748,6 +3765,7 @@ obsworks.com
 obv3epx22d.com
 analytics.oceanengine.com
 lf-event-manager.oceanengine.com
+odsfhlz.bond
 oeazxrs.bond
 offerstrack.net
 offie-wps.com.cn
@@ -3823,6 +3841,7 @@ ads-monitoring.papegames.com
 analytics.partnerboost.com
 app.partnerboost.com
 passagethruindia.com
+pasurbanl.shop
 bt1.patexplorer.com
 pbaiyho.cn
 ipad.pc899.cn
@@ -3852,6 +3871,7 @@ pfqwbqs.cn
 smetrics.marketing.lighting.philips.com.cn
 photozoomchina.com
 phr3qfcmb.com
+log-global.picoxr.com
 pigewang.com.cn
 adim.pinduoduo.com
 dspsdk.pinduoduo.com
@@ -4107,6 +4127,7 @@ pingma.qq.com
 pingtas.qq.com
 pmir.3g.qq.com
 pms.mb.qq.com
+pr.map.qq.com
 ps2.gamedl.qq.com
 qappcenterv6.3g.qq.com
 qqdata.ab.qq.com
@@ -4197,6 +4218,7 @@ api-zhibo.qtfm.cn
 upload-up.qtfm.cn
 qtmdzsj.cn
 api.qttunion.com
+aa.qualcomm.cn
 saa.qualcomm.cn
 quality-ad.com
 quanmama.com
@@ -4279,6 +4301,7 @@ rabuagc.cn
 luaqxb.rainso.com
 eventv1.leidong.rayenergytech.com
 rayjump.com
+rbioclv.cn
 rcqmvmq.cn
 ads.rctiplus.com
 rdbousn.cn
@@ -4335,6 +4358,7 @@ rtbasia.com
 rtbmax.com
 rtbwave.com
 rtcxzso.bond
+rtsdfgk.bond
 rua50s4es8.com
 ds.ruanwengfa.com
 rui61.cn
@@ -4425,9 +4449,9 @@ sentry.shoplazza.com
 shoppkk.com
 ads-shopping.shouqianba.com
 colllog.shrkar.com
-shrobotics.cn
 shuiguo.com
 ad.shunchangzhixing.com
+report.shunchangzhixing.com
 js.shunqi.com
 shuzilm.cn
 ads-monitoring.shziyi.com
@@ -4715,6 +4739,7 @@ report.tantanapp.com
 sc-report.tantanapp.com
 seiya.tantanapp.com
 tanv.com
+bdlog.tanx.com
 cdn.tanx.com
 click.tanx.com
 cms.tanx.com
@@ -4805,6 +4830,7 @@ taqwahajjumrah.com
 gamelogs-ttxq.tataxingqiu.com
 all.cnzz.com.danuoyi.tbcache.com
 error.taobao.com.danuoyi.tbcache.com
+error.tmall.com.danuoyi.tbcache.com
 httpdns.danuoyi.tbcache.com
 g.tbcdn.cn
 a1.tbuz.com.cn
@@ -4858,6 +4884,7 @@ adexpo.tencentmusic.com
 adstats.tencentmusic.com
 report.tencentmusic.com
 beacon.tencentwm.com
+answers.teradata.cn
 answers.teradata.com.cn
 akamai-apigateway-gio-analytics.tesla.cn
 akamai-apigateway-sentry.tesla.cn
@@ -4967,7 +4994,9 @@ ta.trs.cn
 truly0-corrupti55.cfd
 truly0-sit7.cfd
 truly1-excepturi91.cfd
+truly1-numquam10.cfd
 truly1-quam7.cfd
+truly1-sapiente29.cfd
 truly2-est68.cfd
 truly2-impedit23.cfd
 truly3-enim14.cfd
@@ -4975,11 +5004,15 @@ truly3-tempore86.cfd
 truly4-aut93.cfd
 truly4-enim72.cfd
 truly4-modi90.cfd
+truly5-adipisci99.cfd
 truly5-nulla49.cfd
 truly5-praesentium82.cfd
 truly5-voluptates46.cfd
 truly6-natus22.cfd
 truly6-sequi12.cfd
+truly7-aliquam59.cfd
+truly7-itaque2.cfd
+truly7-molestiae31.cfd
 truly7-perferendis75.cfd
 truly8-ad24.cfd
 truly8-aut75.cfd
@@ -5015,6 +5048,7 @@ md.tvzhe.com
 twzui6.com
 txscn.cn
 m.txtxr.com
+ty.cn
 tzcfyre.cn
 u7u9.com
 u88.cn
@@ -5454,6 +5488,7 @@ tongdun-fingerprint.walmartmobile.cn
 wangsu-smetrics.redhat.com.edgekey.net.wanakadns.net
 analytics.med.wanfangdata.com.cn
 medad.med.wanfangdata.com.cn
+wangbiaowangzhan.cn
 mlog.wangsu.com
 analytics.wangzhanmao.com
 analytics.wanmei.com
@@ -5614,6 +5649,7 @@ vhs.wwstat.com
 1500020991.vodplayer.wxamedia.com
 1500022744.vodplayer.wxamedia.com
 1500026601.vodplayer.wxamedia.com
+report-online.sh.wxgateway.com
 wy213.com
 x4hu95mh0t.com
 xazbts.com
@@ -5658,6 +5694,8 @@ ads-img-qc.xhscdn.com
 ads-leona-s1.xhscdn.com
 ads-splash-i1.xhscdn.com
 ads-splash-i2.xhscdn.com
+ads-splash-v1.xhscdn.com
+ads-splash-v2.xhscdn.com
 ads-v1.xhscdn.com
 ads-video-al.xhscdn.com
 ads-video-qc.xhscdn.com
@@ -5672,6 +5710,7 @@ cdn.xiaoduoai.com
 adx.xiaodutv.com
 nsclickvideo.xiaodutv.com
 xda.xiaodutv.com
+ad.xiaohongshu.com
 apm-fe.xiaohongshu.com
 apm-native.xiaohongshu.com
 apm-track.xiaohongshu.com
@@ -6159,6 +6198,7 @@ applog.zijieapi.com
 feedback-c.zijieapi.com
 gecko3-lf.zijieapi.com
 gecko5-lf.zijieapi.com
+live-player-log.zijieapi.com
 log.zijieapi.com
 log-klink.zijieapi.com
 log5-applog-hl.zijieapi.com
@@ -6193,6 +6233,7 @@ polaris5-normal-lq.zijieapi.com
 polaris5-normal-xh.zijieapi.com
 polaris5-normal-zb.zijieapi.com
 saveu5-normal-lq.zijieapi.com
+scalpel-perf.zijieapi.com
 starkgame.zijieapi.com
 timon.zijieapi.com
 tnc0-aliec2.zijieapi.com
@@ -6230,6 +6271,7 @@ zowralr.cn
 mail.zp100.com
 zqmhl8lgj.com
 zsjxwj.com
+zsmobi.com
 zu9srbxg0t.com
 ad.zui.com
 ad.zuimeitianqi.com
