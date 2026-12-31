@@ -3,9 +3,9 @@
 # Description: 适用于 DNSMasq 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdnsmasqlite.txt
-# Version: 20261230235506-e8771ef
-# Last modified: 2026/12/30 23:55:06
-# Blocked domains: 6201
+# Version: 20261231085525-3921830
+# Last modified: 2026/12/31 08:55:25
+# Blocked domains: 6193
 #
 local=/kwflvcdn.000dn.com/
 local=/008k.com/
@@ -830,7 +830,6 @@ local=/miui-fxcse.avlyun.com/
 local=/sdkconf.avlyun.com/
 local=/astro.awwlrd.cn/
 local=/cul.awwlrd.cn/
-local=/axvrtzk.top/
 local=/axzrtlk.bond/
 local=/azdxypf.cn/
 local=/azsxcty.bond/
@@ -1369,8 +1368,6 @@ local=/gtm-server.combicomimpex-market.workers.dev/
 local=/trk.compair.com.cn/
 local=/strack.concur.cn/
 local=/track.concur.cn/
-local=/cu-cn-north00001.gala.convection.cn/
-local=/cu-cn-north00002.gala.convection.cn/
 local=/coocaatv.com/
 local=/coocent.com/
 local=/analytics.coodesker.com/
@@ -3270,7 +3267,6 @@ local=/umami.mao.fan/
 local=/ad.maoyan.com/
 local=/adx.maplehaze.cn/
 local=/sdk.markmedia.com.cn/
-local=/mathtype.cn/
 local=/metrics.mathworks.cn/
 local=/smetrics.mathworks.cn/
 local=/max3d.cc/
@@ -4644,7 +4640,6 @@ local=/ta7tfk0o2h.com/
 local=/taboola.com.cn/
 local=/mxana.tacool.com/
 local=/tagmanager.cn/
-local=/tagt-cl.lat/
 local=/tagtic.cn/
 local=/takjttz.cn/
 local=/takuad.com/
@@ -4942,10 +4937,7 @@ local=/truly8-ad24.cfd/
 local=/truly8-aut75.cfd/
 local=/truly8-et66.cfd/
 local=/truly8-illum97.cfd/
-local=/truly9-est42.cfd/
-local=/truly9-id80.cfd/
 local=/truly9-sit18.cfd/
-local=/truly9-ut41.cfd/
 local=/truly9-veritatis44.cfd/
 local=/trustutn.org/
 local=/trxznvd.bond/

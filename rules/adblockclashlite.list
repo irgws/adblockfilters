@@ -3,9 +3,9 @@
 # Description: 适用于 Shadowrocket 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists PRO mini、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockclashlite.list
-# Version: 20261230235507-e8771ef
-# Last modified: 2026/12/30 23:55:07
-# Blocked domains: 6201
+# Version: 20261231085525-3921830
+# Last modified: 2026/12/31 08:55:25
+# Blocked domains: 6193
 #
 [Rule]
 DOMAIN-SUFFIX,kwflvcdn.000dn.com,REJECT-DROP
@@ -831,7 +831,6 @@ DOMAIN-SUFFIX,miui-fxcse.avlyun.com,REJECT-DROP
 DOMAIN-SUFFIX,sdkconf.avlyun.com,REJECT-DROP
 DOMAIN-SUFFIX,astro.awwlrd.cn,REJECT-DROP
 DOMAIN-SUFFIX,cul.awwlrd.cn,REJECT-DROP
-DOMAIN-SUFFIX,axvrtzk.top,REJECT-DROP
 DOMAIN-SUFFIX,axzrtlk.bond,REJECT-DROP
 DOMAIN-SUFFIX,azdxypf.cn,REJECT-DROP
 DOMAIN-SUFFIX,azsxcty.bond,REJECT-DROP
@@ -1370,8 +1369,6 @@ DOMAIN-SUFFIX,gtm-server.combicomimpex-market.workers.dev,REJECT-DROP
 DOMAIN-SUFFIX,trk.compair.com.cn,REJECT-DROP
 DOMAIN-SUFFIX,strack.concur.cn,REJECT-DROP
 DOMAIN-SUFFIX,track.concur.cn,REJECT-DROP
-DOMAIN-SUFFIX,cu-cn-north00001.gala.convection.cn,REJECT-DROP
-DOMAIN-SUFFIX,cu-cn-north00002.gala.convection.cn,REJECT-DROP
 DOMAIN-SUFFIX,coocaatv.com,REJECT-DROP
 DOMAIN-SUFFIX,coocent.com,REJECT-DROP
 DOMAIN-SUFFIX,analytics.coodesker.com,REJECT-DROP
@@ -3271,7 +3268,6 @@ DOMAIN-SUFFIX,umami.mao.fan,REJECT-DROP
 DOMAIN-SUFFIX,ad.maoyan.com,REJECT-DROP
 DOMAIN-SUFFIX,adx.maplehaze.cn,REJECT-DROP
 DOMAIN-SUFFIX,sdk.markmedia.com.cn,REJECT-DROP
-DOMAIN-SUFFIX,mathtype.cn,REJECT-DROP
 DOMAIN-SUFFIX,metrics.mathworks.cn,REJECT-DROP
 DOMAIN-SUFFIX,smetrics.mathworks.cn,REJECT-DROP
 DOMAIN-SUFFIX,max3d.cc,REJECT-DROP
@@ -4645,7 +4641,6 @@ DOMAIN-SUFFIX,ta7tfk0o2h.com,REJECT-DROP
 DOMAIN-SUFFIX,taboola.com.cn,REJECT-DROP
 DOMAIN-SUFFIX,mxana.tacool.com,REJECT-DROP
 DOMAIN-SUFFIX,tagmanager.cn,REJECT-DROP
-DOMAIN-SUFFIX,tagt-cl.lat,REJECT-DROP
 DOMAIN-SUFFIX,tagtic.cn,REJECT-DROP
 DOMAIN-SUFFIX,takjttz.cn,REJECT-DROP
 DOMAIN-SUFFIX,takuad.com,REJECT-DROP
@@ -4943,10 +4938,7 @@ DOMAIN-SUFFIX,truly8-ad24.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly8-aut75.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly8-et66.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly8-illum97.cfd,REJECT-DROP
-DOMAIN-SUFFIX,truly9-est42.cfd,REJECT-DROP
-DOMAIN-SUFFIX,truly9-id80.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly9-sit18.cfd,REJECT-DROP
-DOMAIN-SUFFIX,truly9-ut41.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly9-veritatis44.cfd,REJECT-DROP
 DOMAIN-SUFFIX,trustutn.org,REJECT-DROP
 DOMAIN-SUFFIX,trxznvd.bond,REJECT-DROP
